@@ -1,0 +1,69 @@
+- generic [active] [ref=f37e1]:
+  - banner [ref=f37e2]:
+    - link "Глобал Фитнес — главная" [ref=f37e4] [cursor=pointer]:
+      - /url: ../index.html
+      - generic [ref=f37e5]: ГЛОБАЛ
+      - generic [ref=f37e6]: ФИТНЕС
+  - main [ref=f37e7]:
+    - generic [ref=f37e9]:
+      - heading "Профиль" [level=1] [ref=f37e10]
+      - generic [ref=f37e12]:
+        - article [ref=f37e13]:
+          - text: Абонемент
+          - heading "ПРОГРЕСС" [level=2] [ref=f37e14]
+          - paragraph [ref=f37e15]: Безлимит на 6 месяцев
+          - generic [ref=f37e16]:
+            - generic [ref=f37e17]: Осталось
+            - strong [ref=f37e18]: 60 дней
+        - generic [ref=f37e21]:
+          - heading "Мои записи" [level=2] [ref=f37e22]
+          - article [ref=f37e23]:
+            - strong [ref=f37e24]: ✳
+            - generic [ref=f37e25]:
+              - text: Hot Nuts Зал №1
+              - generic [ref=f37e26]: Сегодня в 15:30 - 17:00
+            - generic [ref=f37e27]: Дзямка Дарья Павловна
+          - article [ref=f37e28]:
+            - strong [ref=f37e29]: ✳
+            - generic [ref=f37e30]:
+              - text: Растяжка Зал №1
+              - generic [ref=f37e31]: 16.10.2026 11:00 - 12:00
+            - generic [ref=f37e32]: Дзямка Дарья Павловна
+          - article [ref=f37e33]:
+            - strong [ref=f37e34]: ✳
+            - generic [ref=f37e35]: Нет записи
+  - contentinfo [ref=f37e36]:
+    - generic [ref=f37e37]:
+      - generic [ref=f37e38]:
+        - heading "Готовы начать сегодня?" [level=2] [ref=f37e39]
+        - generic [ref=f37e40]:
+          - link "Записаться" [ref=f37e41] [cursor=pointer]:
+            - /url: ../index.html#booking
+          - link "Контакты" [ref=f37e42] [cursor=pointer]:
+            - /url: ../contacts.html
+      - generic [ref=f37e43]:
+        - link "Глобал фитнес" [ref=f37e44] [cursor=pointer]:
+          - /url: ../index.html
+          - generic [ref=f37e45]: ГЛОБАЛФИТНЕС
+        - paragraph [ref=f37e46]: "ИП Логутов Николай НиколаевичИНН: 700203780500"
+        - navigation "Ссылки сайта" [ref=f37e47]:
+          - link "Главная" [ref=f37e48] [cursor=pointer]:
+            - /url: ../index.html
+          - link "Клубные карты" [ref=f37e49] [cursor=pointer]:
+            - /url: ../membership.html
+          - link "Тренеры" [ref=f37e50] [cursor=pointer]:
+            - /url: ../trainers.html
+          - link "Контакты" [ref=f37e51] [cursor=pointer]:
+            - /url: ../contacts.html
+        - paragraph [ref=f37e52]: Политика конфиденциальностиПользовательское соглашение
+        - generic [ref=f37e53]:
+          - strong [ref=f37e54]: Напишите нам!
+          - link "+7 (913) 848-35-59" [ref=f37e55] [cursor=pointer]:
+            - /url: tel:+79138483559
+          - generic [ref=f37e56]:
+            - link "Telegram" [ref=f37e57] [cursor=pointer]:
+              - /url: "#telegram"
+            - link "WhatsApp" [ref=f37e58] [cursor=pointer]:
+              - /url: "#whatsapp"
+            - link "ВКонтакте" [ref=f37e59] [cursor=pointer]:
+              - /url: "#vk"

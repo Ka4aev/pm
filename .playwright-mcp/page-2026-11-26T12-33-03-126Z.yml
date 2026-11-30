@@ -1,0 +1,53 @@
+- generic [active] [ref=f86e1]:
+  - banner [ref=f86e2]:
+    - generic [ref=f86e3]:
+      - link "Глобал Фитнес — главная" [ref=f86e4] [cursor=pointer]:
+        - /url: ../index.html
+        - text: ГЛОБАЛ ФИТНЕС
+      - navigation "Основная навигация" [ref=f86e5]:
+        - link "Главная" [ref=f86e6] [cursor=pointer]:
+          - /url: ../index.html
+        - link "Абонемент" [ref=f86e7] [cursor=pointer]:
+          - /url: ../membership.html
+        - link "Тренеры" [ref=f86e8] [cursor=pointer]:
+          - /url: ../trainers.html
+        - link "Контакты" [ref=f86e9] [cursor=pointer]:
+          - /url: ../contacts.html
+      - link "Войти" [ref=f86e11] [cursor=pointer]:
+        - /url: ../auth/login.html
+  - main [ref=f86e12]:
+    - generic [ref=f86e13]:
+      - heading "Регистрация" [level=1] [ref=f86e14]
+      - generic [ref=f86e15]:
+        - generic [ref=f86e16]:
+          - text: Имя
+          - textbox "Имя" [ref=f86e17]:
+            - /placeholder: Введите имя
+        - generic [ref=f86e18]:
+          - text: Телефон
+          - textbox "Телефон" [ref=f86e19]:
+            - /placeholder: +7 (___) ___-__-__
+        - generic [ref=f86e20]:
+          - text: Электронная почта
+          - textbox "Электронная почта" [ref=f86e21]:
+            - /placeholder: Введите почту
+        - generic [ref=f86e22]:
+          - text: Пароль
+          - textbox "Пароль" [ref=f86e23]:
+            - /placeholder: Придумайте пароль
+        - generic [ref=f86e24]:
+          - checkbox "Запомнить меня" [ref=f86e25]
+          - generic [ref=f86e26]: Запомнить меня
+        - button "Зарегистрироваться" [ref=f86e27] [cursor=pointer]
+        - paragraph [ref=f86e28]:
+          - text: Уже есть аккаунт?
+          - link "Войти" [ref=f86e29] [cursor=pointer]:
+            - /url: login.html
+  - contentinfo [ref=f86e30]:
+    - generic [ref=f86e31]:
+      - link "Глобал Фитнес — главная" [ref=f86e32] [cursor=pointer]:
+        - /url: ../index.html
+        - text: ГЛОБАЛ ФИТНЕС
+      - paragraph [ref=f86e33]: © 2026 Global Fitness
+      - link "Контакты" [ref=f86e34] [cursor=pointer]:
+        - /url: ../contacts.html

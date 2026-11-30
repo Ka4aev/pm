@@ -1,0 +1,402 @@
+/*
+ * Global Fitness shared header.
+ * This is the single source of truth for .site-header across all pages.
+ */
+
+.page .site-header {
+    position: fixed;
+    top: 40px;
+    right: auto;
+    left: 50%;
+    z-index: 19;
+    width: min(1547px, calc(100% - 24px));
+    min-height: 75px;
+    margin: 0;
+    transform: translateX(-50%);
+    border-radius: 50px;
+    color: #000;
+    background: #fff;
+    box-shadow: 0 4px 17.8px rgba(0, 0, 0, 0.1);
+}
+
+.page:not(.page--home):not(.page--auth)::before {
+    display: block;
+    height: 115px;
+    flex: 0 0 115px;
+    content: "";
+}
+
+.page .site-header .site-header__inner {
+    display: flex;
+    width: 100%;
+    min-height: 75px;
+    align-items: center;
+    gap: 28px;
+    padding: 0 8px 0 34px;
+}
+
+.page .site-header .brand {
+    display: inline-flex;
+    flex: 0 0 280px;
+    align-items: center;
+    gap: 8px;
+    color: #000;
+    font-family: Roboto, sans-serif;
+    font-size: 36px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.page .site-header .brand__accent {
+    color: #ff8a2a;
+}
+
+.page .site-header .site-nav {
+    display: flex;
+    flex: 1 1 auto;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+}
+
+.page .site-header .site-nav a {
+    color: #000;
+    font-family: Roboto, sans-serif;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    transition: color 160ms ease;
+}
+
+.page .site-header .site-nav a:hover,
+.page .site-header .site-nav a:focus-visible {
+    color: #ff8a2a;
+}
+
+.page .site-header .site-header__actions {
+    display: flex;
+    flex: 0 0 auto;
+    align-items: center;
+    gap: 21px;
+    margin-left: 0;
+}
+
+.page .site-header .site-header__notification {
+    display: grid;
+    width: 42px;
+    height: 42px;
+    place-items: center;
+    color: #464646;
+}
+
+.page .site-header .site-header__bell {
+    display: block;
+    width: 43px;
+    max-width: none;
+    height: 42px;
+}
+
+.page .site-header .site-header__actions > .button--small {
+    width: 168px;
+    min-height: 62px;
+    padding: 10px 24px;
+    font-size: 24px;
+}
+
+/* ===== Authenticated header ===== */
+
+.page.page--authenticated .site-header .site-header__inner {
+    padding-right: 37px;
+}
+
+.page.page--authenticated .site-header .site-header__actions {
+    gap: 25px;
+}
+
+.page.page--authenticated .site-header .profile-menu__link {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    color: #000;
+    font-family: Roboto, sans-serif;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.page.page--authenticated .site-header .profile-menu__link img {
+    width: 47px;
+    height: 47px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* The home header overlays the hero artwork; other pages keep it in the flow. */
+.page--home .site-header {
+    position: fixed;
+    top: 40px;
+    right: auto;
+    left: 50%;
+    margin: 0;
+    transform: translateX(-50%);
+}
+
+/* Authentication screens use the same overlay treatment over their dark panel. */
+.page.page--auth .site-header {
+    position: fixed;
+    top: 40px;
+    right: auto;
+    left: 50%;
+    margin: 0;
+    transform: translateX(-50%);
+}
+
+@media (max-width: 1160px) {
+    .page .site-header .site-header__inner {
+        gap: 22px;
+        padding-left: 26px;
+    }
+
+    .page .site-header .brand {
+        flex-basis: auto;
+        font-size: 28px;
+    }
+
+    .page .site-header .site-nav {
+        gap: clamp(20px, 3vw, 36px);
+    }
+
+    .page .site-header .site-nav a {
+        font-size: 20px;
+    }
+
+    .page .site-header .site-header__actions {
+        gap: 12px;
+    }
+
+    .page .site-header .site-header__actions > .button--small {
+        width: 132px;
+        min-height: 52px;
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 900px) {
+    .page .site-header {
+        width: calc(100% - 48px);
+    }
+
+    .page .site-header .site-header__inner {
+        gap: 12px;
+        padding-right: 12px;
+        padding-left: 18px;
+    }
+
+    .page .site-header .brand {
+        flex-basis: 142px;
+        font-size: 18px;
+    }
+
+    .page .site-header .site-nav {
+        gap: 14px;
+    }
+
+    .page .site-header .site-nav a {
+        font-size: 13px;
+    }
+
+    .page .site-header .site-header__actions {
+        gap: 12px;
+    }
+
+    .page .site-header .site-header__notification,
+    .page .site-header .site-header__bell {
+        width: 30px;
+        height: 30px;
+    }
+
+    .page .site-header .site-header__actions > .button--small {
+        width: auto;
+        min-width: 86px;
+        min-height: 40px;
+        padding: 8px 14px;
+        font-size: 14px;
+    }
+
+    .page.page--authenticated .site-header .site-header__inner {
+        padding-right: 18px;
+    }
+
+    .page.page--authenticated .site-header .site-header__actions {
+        gap: 12px;
+    }
+
+    .page.page--authenticated .site-header .profile-menu__link {
+        gap: 10px;
+        font-size: 18px;
+    }
+
+    .page .site-header .profile-menu__link span {
+        display: none;
+    }
+
+    .page .site-header .profile-menu__link img {
+        width: 34px;
+        height: 34px;
+    }
+}
+
+@media (max-width: 1596px) and (width > 760px) {
+    :is(.page--home, .page--contacts).page .site-header {
+        width: min(var(--container-width), calc(100% - 64px));
+    }
+
+    :is(.page--home, .page--contacts).page .site-header .site-header__inner {
+        gap: clamp(10px, 1.4vw, 24px);
+        padding-inline: 20px;
+    }
+
+    :is(.page--home, .page--contacts).page .site-header .brand {
+        flex: 0 0 auto;
+        font-size: 30px;
+    }
+
+    :is(.page--home, .page--contacts).page .site-header .site-nav {
+        min-width: 0;
+        gap: clamp(10px, 1.5vw, 28px);
+    }
+
+    :is(.page--home, .page--contacts).page .site-header .site-nav a {
+        font-size: 20px;
+        white-space: nowrap;
+    }
+
+    :is(.page--home, .page--contacts).page .site-header .site-header__actions > .button--small {
+        width: auto;
+        min-width: 0;
+        min-height: 44px;
+        padding-inline: 20px;
+        font-size: 20px;
+    }
+
+    :is(.page--home, .page--contacts).page .site-header .profile-menu__link {
+        gap: 10px;
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 1200px) and (width > 760px) {
+    :is(.page--home, .page--contacts).page .site-header .brand {
+        font-size: 20px;
+    }
+
+    :is(.page--home, .page--contacts).page .site-header .site-nav a,
+    :is(.page--home, .page--contacts).page .site-header .site-header__actions > .button--small,
+    :is(.page--home, .page--contacts).page .site-header .profile-menu__link {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 760px) {
+    .page .site-header {
+        position: fixed;
+        top: 40px;
+        right: auto;
+        left: 50%;
+        width: min(350px, calc(100% - 40px));
+        min-height: 50px;
+        margin-top: 0;
+    }
+
+    .page:not(.page--home):not(.page--auth)::before {
+        height: 90px;
+        flex-basis: 90px;
+    }
+
+    .page .site-header .site-header__inner {
+        min-height: 50px;
+        gap: 10px;
+        padding: 0 12px 0 20px;
+    }
+
+    .page .site-header .brand {
+        min-width: 0;
+        flex: 1 1 auto;
+        overflow: hidden;
+        font-size: 16px;
+        font-weight: 500;
+        text-overflow: ellipsis;
+    }
+
+    .page .site-header .site-nav,
+    .page .site-header .site-header__actions > .button--small {
+        display: none;
+    }
+
+    .page .site-header .site-header__actions {
+        display: flex;
+        gap: 10px;
+    }
+
+    .page.page--home .site-header .site-header__notification,
+    .page.page--home .site-header .profile-menu__link {
+        display: none;
+    }
+
+    .page.page--authenticated .site-header .site-header__inner {
+        padding-right: 12px;
+    }
+
+    .page .site-header .site-header__notification {
+        width: 30px;
+        height: 30px;
+    }
+
+    .page .site-header .site-header__bell {
+        width: 30px;
+        height: 30px;
+    }
+
+    .page.page--authenticated .site-header .site-header__actions--with-drawer {
+        gap: 0;
+        margin-right: 0;
+    }
+
+    .site-header__actions--with-drawer {
+        margin-left: auto;
+    }
+
+    .page .site-header .site-header__actions--with-drawer .site-header__notification {
+        width: var(--touch-target);
+        height: var(--touch-target);
+    }
+
+    .page.page--authenticated .site-header__actions--with-drawer .profile-menu__link {
+        display: none;
+    }
+
+    .page.page--home .site-header {
+        position: fixed;
+        top: 40px;
+        right: auto;
+        left: 50%;
+        margin: 0;
+        transform: translateX(-50%);
+    }
+
+    .page.page--auth .site-header {
+        position: fixed;
+        top: 40px;
+        right: auto;
+        left: 50%;
+        margin: 0;
+        transform: translateX(-50%);
+    }
+    .site-header__notification {
+        display: none !important;
+    }
+}

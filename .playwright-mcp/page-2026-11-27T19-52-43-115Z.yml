@@ -1,0 +1,82 @@
+- generic [active] [ref=f38e1]:
+  - banner [ref=f38e2]:
+    - link "Глобал Фитнес — главная" [ref=f38e4] [cursor=pointer]:
+      - /url: ../index.html
+      - generic [ref=f38e5]: ГЛОБАЛ
+      - generic [ref=f38e6]: ФИТНЕС
+  - main [ref=f38e7]:
+    - generic [ref=f38e9]:
+      - heading "Профиль" [level=1] [ref=f38e10]
+      - generic [ref=f38e12]:
+        - heading "История посещений" [level=2] [ref=f38e13]
+        - generic [ref=f38e14]:
+          - button "Все" [ref=f38e15]
+          - button "Hot Nuts" [ref=f38e16]
+          - button "Растяжка" [ref=f38e17]
+          - button "Проблемные зоны" [ref=f38e18]
+          - button "Здоровая спина" [ref=f38e19]
+          - button "Индивидуальное занятие" [ref=f38e20]
+        - article [ref=f38e21]:
+          - strong [aria-hidden] [ref=f38e22]: ✱
+          - generic [ref=f38e23]:
+            - text: Растяжка Зал №1
+            - generic [ref=f38e24]: 16.10.2026 11:00 - 12:00
+          - generic [ref=f38e25]: Дзямка Дарья Павловна
+        - article [ref=f38e26]:
+          - strong [aria-hidden] [ref=f38e27]: ✱
+          - generic [ref=f38e28]:
+            - text: Свободное посещение
+            - generic [ref=f38e29]: 12.10.2026 11:00 - 12:00
+        - article [ref=f38e30]:
+          - strong [aria-hidden] [ref=f38e31]: ✱
+          - generic [ref=f38e32]:
+            - text: Hot Nuts Зал №1
+            - generic [ref=f38e33]: 07.09.2026 15:30 - 17:00
+          - generic [ref=f38e34]: Дзямка Дарья Павловна
+        - article [ref=f38e35]:
+          - strong [aria-hidden] [ref=f38e36]: ✱
+          - generic [ref=f38e37]:
+            - text: Свободное посещение
+            - generic [ref=f38e38]: 02.09.2026 11:00 - 12:00
+        - article [ref=f38e39]:
+          - strong [aria-hidden] [ref=f38e40]: ✱
+          - generic [ref=f38e41]:
+            - text: Индивидуальное занятие
+            - generic [ref=f38e42]: 31.08.2026 11:00 - 12:00
+          - generic [ref=f38e43]: Маслюк Богдан Олегович
+        - button "Показать еще⌄" [ref=f38e44] [cursor=pointer]
+  - contentinfo [ref=f38e45]:
+    - generic [ref=f38e46]:
+      - generic [ref=f38e47]:
+        - heading "Готовы начать сегодня?" [level=2] [ref=f38e48]
+        - generic [ref=f38e49]:
+          - link "Записаться" [ref=f38e50] [cursor=pointer]:
+            - /url: ../index.html#booking
+          - link "Контакты" [ref=f38e51] [cursor=pointer]:
+            - /url: ../contacts.html
+      - generic [ref=f38e52]:
+        - link "Глобал фитнес" [ref=f38e53] [cursor=pointer]:
+          - /url: ../index.html
+          - generic [ref=f38e54]: ГЛОБАЛФИТНЕС
+        - paragraph [ref=f38e55]: "ИП Логутов Николай НиколаевичИНН: 700203780500"
+        - navigation "Ссылки сайта" [ref=f38e56]:
+          - link "Главная" [ref=f38e57] [cursor=pointer]:
+            - /url: ../index.html
+          - link "Клубные карты" [ref=f38e58] [cursor=pointer]:
+            - /url: ../membership.html
+          - link "Тренеры" [ref=f38e59] [cursor=pointer]:
+            - /url: ../trainers.html
+          - link "Контакты" [ref=f38e60] [cursor=pointer]:
+            - /url: ../contacts.html
+        - paragraph [ref=f38e61]: Политика конфиденциальностиПользовательское соглашение
+        - generic [ref=f38e62]:
+          - strong [ref=f38e63]: Напишите нам!
+          - link "+7 (913) 848-35-59" [ref=f38e64] [cursor=pointer]:
+            - /url: tel:+79138483559
+          - generic [ref=f38e65]:
+            - link "Telegram" [ref=f38e66] [cursor=pointer]:
+              - /url: "#telegram"
+            - link "WhatsApp" [ref=f38e67] [cursor=pointer]:
+              - /url: "#whatsapp"
+            - link "ВКонтакте" [ref=f38e68] [cursor=pointer]:
+              - /url: "#vk"

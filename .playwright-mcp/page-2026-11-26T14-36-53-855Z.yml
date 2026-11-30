@@ -1,0 +1,52 @@
+- generic [active] [ref=f199e1]:
+  - banner [ref=f199e2]:
+    - generic [ref=f199e3]:
+      - link "Глобал Фитнес — главная" [ref=f199e4] [cursor=pointer]:
+        - /url: index.html
+        - text: ГЛОБАЛ ФИТНЕС
+      - navigation "Основная навигация" [ref=f199e5]:
+        - link "Главная" [ref=f199e6] [cursor=pointer]:
+          - /url: index.html
+        - link "Абонемент" [ref=f199e7] [cursor=pointer]:
+          - /url: membership.html
+        - link "Тренеры" [ref=f199e8] [cursor=pointer]:
+          - /url: trainers.html
+        - link "Контакты" [ref=f199e9] [cursor=pointer]:
+          - /url: contacts.html
+      - link "Войти" [ref=f199e11] [cursor=pointer]:
+        - /url: auth/login.html
+  - main [ref=f199e12]:
+    - heading "Контакты" [level=1] [ref=f199e15]
+    - generic [ref=f199e17]:
+      - generic [ref=f199e18]:
+        - article [ref=f199e19]:
+          - heading "Номер телефона:" [level=2] [ref=f199e20]
+          - paragraph [ref=f199e21]: +7 382 225-67-84
+          - paragraph [ref=f199e22]: +7 (913) 848-35-59
+        - article [ref=f199e23]:
+          - generic [ref=f199e24]:
+            - heading "Отзывы" [level=2] [ref=f199e25]
+            - strong [ref=f199e26]: 4,7
+          - img "4,7 из 5" [ref=f199e27]: ★★★★☆
+        - article [ref=f199e28]:
+          - heading "Время работы:" [level=2] [ref=f199e29]
+          - paragraph [ref=f199e30]: ПН-ПТ 7:30-22:30
+          - paragraph [ref=f199e31]: ВС-СБ 9:00-20:00
+        - generic [ref=f199e32]:
+          - generic [ref=f199e33]:
+            - heading "Посещаемость" [level=2] [ref=f199e34]
+            - generic [ref=f199e35]: 19:00 Обычно нормальная загруженность
+          - img "График посещаемости по часам" [ref=f199e36]
+      - generic [ref=f199e53]:
+        - generic [ref=f199e54]:
+          - generic [ref=f199e55]: Томск
+          - strong [ref=f199e56]: ул. Трифонова, 22
+        - paragraph [ref=f199e57]: Ул. Трифонова, 22, Томск, Томская Область, Россия, 634050
+  - contentinfo [ref=f199e58]:
+    - generic [ref=f199e59]:
+      - link "Глобал Фитнес — главная" [ref=f199e60] [cursor=pointer]:
+        - /url: index.html
+        - text: ГЛОБАЛ ФИТНЕС
+      - paragraph [ref=f199e61]: © 2026 Global Fitness
+      - link "Контакты" [ref=f199e62] [cursor=pointer]:
+        - /url: contacts.html

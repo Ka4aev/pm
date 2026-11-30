@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta name="theme-color" content="#202020" />
+        <title>Подтверждение почты — Global Fitness</title>
+        <link rel="stylesheet" href="../../css/main.css" />
+        <link rel="stylesheet" href="../../css/auth/shared.css" />
+        <link rel="stylesheet" href="../../css/mobile.css" />
+        <link rel="stylesheet" href="../../css/footer.css" />
+        <link rel="stylesheet" href="../../css/header.css" />
+        <link rel="stylesheet" href="../../css/button.css" />
+        <link rel="stylesheet" href="../../css/notifications.css" />
+    </head>
+    <body class="page page--auth page--email-confirmation">
+        <header class="site-header">
+            <div class="container site-header__inner">
+                <a class="brand" href="../index.html" aria-label="Глобал Фитнес — главная">
+                    <span>ГЛОБАЛ</span> <span class="brand__accent">ФИТНЕС</span>
+                </a>
+                <nav class="site-nav" aria-label="Основная навигация">
+                    <a href="../index.html">Главная</a>
+                    <a href="../membership.html">Абонемент</a>
+                    <a href="../trainers.html">Тренеры</a>
+                    <a href="../contacts.html">Контакты</a>
+                </nav>
+                <div class="site-header__actions site-header__actions--with-drawer">
+                    <a
+                        class="site-header__notification"
+                        href="#notifications"
+                        aria-label="Уведомления"
+                    >
+                        <img class="site-header__bell" src="../../icons/ring.svg" alt="" />
+                    </a>
+                    <a class="button button--small" href="../auth/login.html">Войти</a>
+                    <a
+                        class="mobile-menu-trigger"
+                        id="mobile-menu-trigger"
+                        href="#mobile-navigation"
+                        aria-label="Открыть меню"
+                        aria-controls="mobile-navigation"
+                    >
+                        <span class="mobile-menu-trigger__icon" aria-hidden="true"></span>
+                    </a>
+                </div>
+            </div>
+        </header>
+        <aside
+            class="mobile-menu--drawer mobile-menu--guest"
+            id="mobile-navigation"
+            aria-label="Мобильное меню"
+            tabindex="-1"
+        >
+            <a
+                class="mobile-menu__shade"
+                href="#mobile-menu-trigger"
+                aria-label="Закрыть меню"
+                tabindex="-1"
+            ></a>
+            <div class="mobile-menu__panel">
+
+                <div class="mobile-menu__identity">
+                    <a
+                        class="mobile-menu__notification"
+                        href="#mobile-notifications"
+                        aria-label="Уведомления"
+                    >
+                        <img src="../../icons/ring.svg" alt="" width="25" height="25" />
+                    </a>
+                    <a class="button mobile-menu__login" href="../auth/login.html">Войти</a>
+                </div>
+                <nav class="mobile-menu__links" aria-label="Основная навигация">
+                    <a href="../index.html">Главная</a>
+                    <a href="../membership.html">Абонемент</a>
+                    <a href="../trainers.html">Тренеры</a>
+                    <a href="../contacts.html">Контакты</a>
+                </nav>
+            </div>
+        </aside>
+        <main class="page-main">
+            <section class="auth-panel auth-panel--message">
+                <p class="eyebrow">Личный кабинет</p>
+                <h1>Подтверждение почты</h1>
+                <p class="auth-panel__description">Мы отправили код на вашу почту</p>
+                <form class="form-card" action="login.html">
+                    <div class="field auth-code-field">
+                        <span>Введите код из письма</span>
+                        <div class="auth-code-inputs" role="group" aria-label="Код из письма">
+                            <input inputmode="numeric" maxlength="1" aria-label="Цифра 1" />
+                            <input inputmode="numeric" maxlength="1" aria-label="Цифра 2" />
+                            <input inputmode="numeric" maxlength="1" aria-label="Цифра 3" />
+                            <input inputmode="numeric" maxlength="1" aria-label="Цифра 4" />
+                            <input inputmode="numeric" maxlength="1" aria-label="Цифра 5" />
+                            <input inputmode="numeric" maxlength="1" aria-label="Цифра 6" />
+                        </div>
+                    </div>
+                    ><button class="button" type="submit">Подтвердить</button>
+                </form>
+                <p class="form-card__note">
+                    Не пришёл код?<br /><a href="#resend">Отправить снова</a> (0:59)
+                </p>
+            </section>
+        </main>
+        <footer class="site-footer" id="contacts">
+            <div class="container">
+                <div class="footer-cta">
+                    <h2>Готовы начать сегодня?</h2>
+                    <div>
+                        <a class="button" href="../index.html#booking">Записаться</a>
+                        <a class="button button--outline" href="contacts.html">Контакты</a>
+                    </div>
+                </div>
+                <div class="footer-main">
+                    <a class="brand brand--footer" href="index.html" aria-label="Глобал фитнес">
+                        <span class="brand__name">ГЛОБАЛ<br />ФИТНЕС</span>
+                    </a>
+                    <p>ИП Логутов Николай Николаевич<br />ИНН: 700203780500</p>
+                    <nav aria-label="Ссылки сайта">
+                        <a href="index.html">Главная</a>
+                        <a href="membership.html">Клубные карты</a>
+                        <a href="trainers.html">Тренеры</a>
+                        <a href="contacts.html">Контакты</a>
+                    </nav>
+                    <p>
+                        <a href="#privacy">Политика конфиденциальности</a><br /><a href="#agreement"
+                            >Пользовательское соглашение</a
+                        >
+                    </p>
+                    <div>
+                        <strong>Напишите нам!</strong>
+                        <a class="footer-phone" href="tel:+79138483559">+7 (913) 848-35-59</a>
+                        <div class="social-links">
+                            <a href="#telegram" aria-label="Telegram"
+                                ><img src="../../icons/telegram.svg" alt=""
+                            /></a>
+                            <a href="#whatsapp" aria-label="WhatsApp"
+                                ><img src="../../icons/whatsapp.svg" alt=""
+                            /></a>
+                            <a href="#vk" aria-label="ВКонтакте"
+                                ><img src="../../icons/vk.svg" alt=""
+                            /></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <span class="notifications-return" id="mobile-notifications" tabindex="-1"></span>
+        <section
+            class="modal modal--notifications"
+            id="notifications"
+            aria-labelledby="notifications-title"
+        >
+            <a class="modal__backdrop" href="#" aria-label="Закрыть уведомления"></a>
+            <a
+                class="modal__backdrop notifications-modal__return"
+                href="#mobile-navigation"
+                aria-label="Вернуться в меню"
+                tabindex="-1"
+            ></a>
+            <div class="notifications-modal__panel" role="dialog" aria-modal="true">
+                <header class="notifications-modal__header">
+                    <h2 class="notifications-modal__title" id="notifications-title">Уведомления</h2>
+                    <a class="notifications-modal__close" href="#" aria-label="Закрыть уведомления">
+                        <img src="../../icons/cross.svg" alt="" />
+                    </a>
+                    <a
+                        class="notifications-modal__close notifications-modal__return"
+                        href="#mobile-navigation"
+                        aria-label="Вернуться в меню"
+                    >
+                        <img src="../../icons/cross.svg" alt="" />
+                    </a>
+                </header>
+                <div class="notifications-modal__list" tabindex="0">
+                    <article class="notification-card">
+                        <div class="notification-card__heading">
+                            <h3>Напоминание о тренировке</h3>
+                            <time datetime="2026-11-26T10:30">5 минут назад</time>
+                        </div>
+                        <p>
+                            Завтра у вас запланировано занятие: Дзямка Дарья Павловна, 11:00–12:00
+                            Растяжка, Зал №1
+                        </p>
+                    </article>
+                    <article class="notification-card">
+                        <div class="notification-card__heading">
+                            <h3>Новое событие клуба</h3>
+                            <time datetime="2026-11-26T08:35">2 часа назад</time>
+                        </div>
+                        <p>
+                            В спортивном клубе стартовало новое событие «Первопроходец». Чтобы
+                            узнать подробности перейдите в профиль или узнайте на стойке у
+                            менеджера.
+                        </p>
+                    </article>
+                    <article class="notification-card">
+                        <div class="notification-card__heading">
+                            <h3>Технические работы</h3>
+                            <time datetime="2026-11-21">5 дней назад</time>
+                        </div>
+                        <p>
+                            Уважаемые посетители! Сегодня с 23:00 до 02:00 в системе клуба будут
+                            проводиться технические работы. В это время личный кабинет и запись на
+                            занятия могут быть недоступны. Приносим извинения за временные
+                            неудобства.
+                        </p>
+                    </article>
+                    <article class="notification-card">
+                        <div class="notification-card__heading">
+                            <h3>Расписание обновлено</h3>
+                            <time datetime="2026-11-19">7 дней назад</time>
+                        </div>
+                        <p>
+                            Добавили новые занятия в вечернее расписание. Выберите удобное время и
+                            запишитесь в личном кабинете.
+                        </p>
+                    </article>
+                    <article class="notification-card">
+                        <div class="notification-card__heading">
+                            <h3>Специальное предложение</h3>
+                            <time datetime="2026-11-14">12 дней назад</time>
+                        </div>
+                        <p>
+                            Для участников клуба действует персональное предложение на продление
+                            абонемента до конца месяца.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </body>
+</html>

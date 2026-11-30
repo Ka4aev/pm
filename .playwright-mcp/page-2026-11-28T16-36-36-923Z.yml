@@ -1,0 +1,278 @@
+- generic [active] [ref=f760e1]:
+  - banner [ref=f760e2]:
+    - generic [ref=f760e3]:
+      - link "Глобал Фитнес — главная" [ref=f760e4] [cursor=pointer]:
+        - /url: index.html
+        - generic [ref=f760e5]: ГЛОБАЛ
+        - generic [ref=f760e6]: ФИТНЕС
+      - link "Уведомления" [ref=f760e8] [cursor=pointer]:
+        - /url: "#notifications"
+  - main [ref=f760e9]:
+    - heading "Тренеры" [level=1] [ref=f760e12]
+    - generic [ref=f760e14]:
+      - article [ref=f760e15]:
+        - img "Дарья Дзямка, тренер групповых программ" [ref=f760e16]
+        - heading "Дзямка Дарья Павловна" [level=2] [ref=f760e17]
+        - paragraph [ref=f760e18]:
+          - strong [ref=f760e19]: "Направление:"
+          - text: Групповые программы (растяжка, hot nuts, проблемные зоны, здоровая спина).
+          - strong [ref=f760e20]: "Опыт:"
+          - text: 6 лет преподавания. Сертифицированный инструктор по хатха-йоге и пилатесу. Работает над гибкостью, осанкой и восстановлением после тренировок. Проводит занятия для всех уровней подготовки.
+        - link "Записаться" [ref=f760e21] [cursor=pointer]:
+          - /url: "#booking"
+      - article [ref=f760e22]:
+        - img "Николай Логутов, персональный тренер" [ref=f760e23]
+        - heading "Логутов Николай Николаевич" [level=2] [ref=f760e24]
+        - paragraph [ref=f760e25]:
+          - strong [ref=f760e26]: "Направление:"
+          - text: Силовой тренинг, функциональный тренинг.
+          - strong [ref=f760e27]: "Опыт:"
+          - text: 8 лет тренерской работы. Мастер спорта по пауэрлифтингу. Специализируется на наборе мышечной массы, коррекции техники базовых упражнений и работе с новичками. Ведёт персональные и групповые занятия.
+        - link "Записаться" [ref=f760e28] [cursor=pointer]:
+          - /url: "#booking"
+      - article [ref=f760e29]:
+        - img "Юлия Кузьмина" [ref=f760e30]
+        - heading "Кузьмина Юлия Игоревна" [level=2] [ref=f760e31]
+        - paragraph [ref=f760e32]:
+          - strong [ref=f760e33]: "Направление:"
+          - text: Фитнес-бикини, силовой тренинг для женщин.
+          - strong [ref=f760e34]: "Опыт:"
+          - text: 5 лет тренерской работы. Призёр региональных соревнований по фитнес-бикини. Помогает выстроить тренировки и питание под цель — от похудения до подготовки к сцене. Работает с девушками любого уровня.
+        - link "Записаться" [ref=f760e35] [cursor=pointer]:
+          - /url: "#booking"
+      - article [ref=f760e36]:
+        - img "Богдан Маслюк" [ref=f760e37]
+        - heading "Маслюк Богдан Олегович" [level=2] [ref=f760e38]
+        - paragraph [ref=f760e39]:
+          - strong [ref=f760e40]: "Направление:"
+          - text: Бокс, кикбоксинг, единоборства.
+          - strong [ref=f760e41]: "Опыт:"
+          - text: 10 лет тренерской работы. Мастер спорта по боксу. Специализируется на постановке техники, работе с новичками и функциональной подготовке бойцов. Ведёт персональные и групповые занятия, готовит к любительским соревнованиям.
+        - link "Записаться" [ref=f760e42] [cursor=pointer]:
+          - /url: "#booking"
+      - article [ref=f760e43]:
+        - img "Игорь Чернов" [ref=f760e44]
+        - heading "Чернов Игорь Игоревич" [level=2] [ref=f760e45]
+        - paragraph [ref=f760e46]:
+          - strong [ref=f760e47]: "Направление:"
+          - text: Кроссфит, функциональный тренинг, работа с тяжестями.
+          - strong [ref=f760e48]: "Опыт:"
+          - text: 6 лет в фитнесе. Сертифицированный тренер по кроссфиту (Level 2). Специализируется на развитии силы и выносливости, подготовке к соревнованиям по кроссфиту. Любит сложные комплексы и умеет объяснить их по шагам.
+        - link "Записаться" [ref=f760e49] [cursor=pointer]:
+          - /url: "#booking"
+      - article [ref=f760e50]:
+        - img "Елизавета Уварова" [ref=f760e51]
+        - heading "Уварова Елизавета Алексеевна" [level=2] [ref=f760e52]
+        - paragraph [ref=f760e53]:
+          - strong [ref=f760e54]: "Направление:"
+          - text: Растяжка, мобильность, восстановление, йога для спортсменов.
+          - strong [ref=f760e55]: "Опыт:"
+          - text: 7 лет преподавания. Сертифицированный инструктор по стретчингу и йоге. Работает со спортсменами после травм, помогает вернуть подвижность суставов и снять зажимы.
+        - link "Записаться" [ref=f760e56] [cursor=pointer]:
+          - /url: "#booking"
+    - generic [ref=f760e58]:
+      - heading "Отзывы о тренерах" [level=2] [ref=f760e59]
+      - generic [ref=f760e60]:
+        - group [ref=f760e61]:
+          - generic "Милютина Мария 2 сентября 2026 Пришла к Дарье на растяжку полгода назад — была уверена, что гибкость это «не про меня». Она настолько спокойно и по шагам всё объясняет, что уже через месяц я села в наклон и заплакала." [ref=f760e62] [cursor=pointer]:
+            - generic [ref=f760e64]:
+              - strong [ref=f760e65]: Милютина Мария
+              - time [ref=f760e66]: 2 сентября 2026
+            - generic [ref=f760e67]: Пришла к Дарье на растяжку полгода назад — была уверена, что гибкость это «не про меня». Она настолько спокойно и по шагам всё объясняет, что уже через месяц я села в наклон и заплакала.
+        - group [ref=f760e68]:
+          - 'generic "Ксения Кохан 17 августа 2026 Хожу к Богдану на групповые занятия по боксу уже несколько месяцев. Он очень внимательный: видит каждого, поправляет технику ударов, следит, чтобы никто не травмировался. При этом атмосфера на тренировках дружелюбная — никакого «армейского» давления." [ref=f760e69] [cursor=pointer]':
+            - generic [ref=f760e71]:
+              - strong [ref=f760e72]: Ксения Кохан
+              - time [ref=f760e73]: 17 августа 2026
+            - generic [ref=f760e74]: "Хожу к Богдану на групповые занятия по боксу уже несколько месяцев. Он очень внимательный: видит каждого, поправляет технику ударов, следит, чтобы никто не травмировался. При этом атмосфера на тренировках дружелюбная — никакого «армейского» давления."
+  - contentinfo [ref=f760e75]:
+    - generic [ref=f760e76]:
+      - generic [ref=f760e77]:
+        - heading "Готовы начать сегодня?" [level=2] [ref=f760e78]
+        - generic [ref=f760e79]:
+          - link "Записаться" [ref=f760e80] [cursor=pointer]:
+            - /url: "#booking"
+          - link "Контакты" [ref=f760e81] [cursor=pointer]:
+            - /url: contacts.html
+      - generic [ref=f760e82]:
+        - link "Глобал фитнес" [ref=f760e83] [cursor=pointer]:
+          - /url: index.html
+          - generic [ref=f760e84]: ГЛОБАЛФИТНЕС
+        - paragraph [ref=f760e85]: "ИП Логутов Николай НиколаевичИНН: 700203780500"
+        - navigation "Ссылки сайта" [ref=f760e86]:
+          - link "Главная" [ref=f760e87] [cursor=pointer]:
+            - /url: index.html
+          - link "Клубные карты" [ref=f760e88] [cursor=pointer]:
+            - /url: membership.html
+          - link "Тренеры" [ref=f760e89] [cursor=pointer]:
+            - /url: trainers.html
+          - link "Контакты" [ref=f760e90] [cursor=pointer]:
+            - /url: contacts.html
+        - paragraph [ref=f760e91]:
+          - link "Политика конфиденциальности" [ref=f760e92] [cursor=pointer]:
+            - /url: "#privacy"
+          - link "Пользовательское соглашение" [ref=f760e93] [cursor=pointer]:
+            - /url: "#agreement"
+        - generic [ref=f760e94]:
+          - strong [ref=f760e95]: Напишите нам!
+          - link "+7 (913) 848-35-59" [ref=f760e96] [cursor=pointer]:
+            - /url: tel:+79138483559
+          - generic [ref=f760e97]:
+            - link "Telegram" [ref=f760e98] [cursor=pointer]:
+              - /url: "#telegram"
+            - link "WhatsApp" [ref=f760e99] [cursor=pointer]:
+              - /url: "#whatsapp"
+            - link "ВКонтакте" [ref=f760e100] [cursor=pointer]:
+              - /url: "#vk"
+  - region "Запись на занятие" [ref=f760e101]:
+    - link "Закрыть" [ref=f760e102] [cursor=pointer]:
+      - /url: "#"
+    - generic [ref=f760e103]:
+      - link "Закрыть" [ref=f760e104] [cursor=pointer]:
+        - /url: "#"
+        - text: ×
+      - heading "Запись на занятие" [level=2] [ref=f760e105]
+      - generic [ref=f760e106]:
+        - generic [ref=f760e107]:
+          - heading "Выберите желаемую дату" [level=3] [ref=f760e108]
+          - generic [aria-hidden] [ref=f760e109]:
+            - generic [ref=f760e110]: ПН
+            - generic [ref=f760e111]: ВТ
+            - generic [ref=f760e112]: СР
+            - generic [ref=f760e113]: ЧТ
+            - generic [ref=f760e114]: ПТ
+            - generic [ref=f760e115]: СБ
+            - generic [ref=f760e116]: ВС
+          - paragraph [ref=f760e117]: Ноябрь 2026
+          - radiogroup "Ноябрь 2026" [ref=f760e118]:
+            - generic [ref=f760e119]: "26"
+            - generic [ref=f760e120]: "27"
+            - generic [ref=f760e121]: "28"
+            - generic [ref=f760e122]: "29"
+            - generic [ref=f760e123]: "30"
+            - generic [ref=f760e124]: "31"
+            - generic [ref=f760e125] [cursor=pointer]:
+              - radio "1" [ref=f760e126]
+              - text: "1"
+            - generic [ref=f760e127] [cursor=pointer]:
+              - radio "2" [ref=f760e128]
+              - text: "2"
+            - generic [ref=f760e129] [cursor=pointer]:
+              - radio "3" [ref=f760e130]
+              - text: "3"
+            - generic [ref=f760e131] [cursor=pointer]:
+              - radio "4" [ref=f760e132]
+              - text: "4"
+            - generic [ref=f760e133] [cursor=pointer]:
+              - radio "5" [ref=f760e134]
+              - text: "5"
+            - generic [ref=f760e135] [cursor=pointer]:
+              - radio "6" [ref=f760e136]
+              - text: "6"
+            - generic [ref=f760e137] [cursor=pointer]:
+              - radio "7" [ref=f760e138]
+              - text: "7"
+            - generic [ref=f760e139] [cursor=pointer]:
+              - radio "8" [ref=f760e140]
+              - text: "8"
+            - generic [ref=f760e141] [cursor=pointer]:
+              - radio "9" [ref=f760e142]
+              - text: "9"
+            - generic [ref=f760e143] [cursor=pointer]:
+              - radio "10" [ref=f760e144]
+              - text: "10"
+            - generic [ref=f760e145] [cursor=pointer]:
+              - radio "11" [ref=f760e146]
+              - text: "11"
+            - generic [ref=f760e147] [cursor=pointer]:
+              - radio "12" [checked] [ref=f760e148]
+              - text: "12"
+            - generic [ref=f760e149] [cursor=pointer]:
+              - radio "13" [ref=f760e150]
+              - text: "13"
+            - generic [ref=f760e151] [cursor=pointer]:
+              - radio "14" [ref=f760e152]
+              - text: "14"
+            - generic [ref=f760e153] [cursor=pointer]:
+              - radio "15" [ref=f760e154]
+              - text: "15"
+            - generic [ref=f760e155] [cursor=pointer]:
+              - radio "16" [ref=f760e156]
+              - text: "16"
+            - generic [ref=f760e157] [cursor=pointer]:
+              - radio "17" [ref=f760e158]
+              - text: "17"
+            - generic [ref=f760e159] [cursor=pointer]:
+              - radio "18" [ref=f760e160]
+              - text: "18"
+            - generic [ref=f760e161] [cursor=pointer]:
+              - radio "19" [ref=f760e162]
+              - text: "19"
+            - generic [ref=f760e163] [cursor=pointer]:
+              - radio "20" [ref=f760e164]
+              - text: "20"
+            - generic [ref=f760e165] [cursor=pointer]:
+              - radio "21" [ref=f760e166]
+              - text: "21"
+            - generic [ref=f760e167] [cursor=pointer]:
+              - radio "22" [ref=f760e168]
+              - text: "22"
+            - generic [ref=f760e169] [cursor=pointer]:
+              - radio "23" [ref=f760e170]
+              - text: "23"
+            - generic [ref=f760e171] [cursor=pointer]:
+              - radio "24" [ref=f760e172]
+              - text: "24"
+            - generic [ref=f760e173] [cursor=pointer]:
+              - radio "25" [ref=f760e174]
+              - text: "25"
+            - generic [ref=f760e175] [cursor=pointer]:
+              - radio "26" [ref=f760e176]
+              - text: "26"
+            - generic [ref=f760e177] [cursor=pointer]:
+              - radio "27" [ref=f760e178]
+              - text: "27"
+            - generic [ref=f760e179] [cursor=pointer]:
+              - radio "28" [ref=f760e180]
+              - text: "28"
+            - generic [ref=f760e181] [cursor=pointer]:
+              - radio "29" [ref=f760e182]
+              - text: "29"
+            - generic [ref=f760e183] [cursor=pointer]:
+              - radio "30" [ref=f760e184]
+              - text: "30"
+        - generic [ref=f760e185]:
+          - heading "Выберите подходящее время" [level=3] [ref=f760e186]
+          - generic [ref=f760e187]:
+            - generic [ref=f760e188] [cursor=pointer]:
+              - radio "11:00" [ref=f760e189]
+              - text: 11:00
+            - generic [ref=f760e190] [cursor=pointer]:
+              - radio "12:00" [checked] [ref=f760e191]
+              - text: 12:00
+            - generic [ref=f760e192] [cursor=pointer]:
+              - radio "13:00" [ref=f760e193]
+              - text: 13:00
+            - generic [ref=f760e194] [cursor=pointer]:
+              - radio "15:00" [ref=f760e195]
+              - text: 15:00
+            - generic [ref=f760e196] [cursor=pointer]:
+              - radio "16:00" [ref=f760e197]
+              - text: 16:00
+            - generic [ref=f760e198] [cursor=pointer]:
+              - radio "17:00" [ref=f760e199]
+              - text: 17:00
+            - generic [ref=f760e200] [cursor=pointer]:
+              - radio "18:00" [ref=f760e201]
+              - text: 18:00
+          - generic [ref=f760e202]:
+            - text: Ваше имя
+            - textbox "Ваше имя" [ref=f760e203]:
+              - /placeholder: Имя
+          - generic [ref=f760e204]:
+            - text: Номер телефона
+            - textbox "Номер телефона" [ref=f760e205]
+          - generic [ref=f760e206]:
+            - checkbox "Согласие на обработку персональных данных." [ref=f760e207]
+            - generic [ref=f760e208]: Согласие на обработку персональных данных.
+          - button "Записаться" [ref=f760e209] [cursor=pointer]

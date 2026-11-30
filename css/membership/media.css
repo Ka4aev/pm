@@ -1,0 +1,67 @@
+@media (max-width: 760px) {
+  .page--membership .page-main {
+    padding-top: 10px;
+  }
+
+  .page--membership .card-grid--plans,
+  .membership-extra__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .membership-section .plan-card:nth-child(3),
+  .membership-section .plan-card:nth-child(4),
+  .membership-extra .plan-card:nth-child(3) {
+    grid-column: auto;
+    grid-row: auto;
+  }
+
+  .plan-card {
+    height: auto;
+    min-height: 270px;
+    padding: 22px;
+  }
+
+  .plan-card--featured::before {
+    top: -42px;
+    right: 0;
+    width: 220px;
+    height: 94px;
+    padding-top: 10px;
+    font-size: 17px;
+  }
+
+  .membership-extra .membership-extra__card--student::before {
+    top: -25px !important;
+    right: auto;
+    left: 20px;
+    width: auto !important;
+    padding: 4px 12px !important;
+
+    clip-path: none;
+    font-weight: 500;
+    border-radius: 10px !important;
+    font-size: 15px !important;
+  }
+
+  .plan-card h2 {
+    font-size: 24px;
+  }
+
+  .plan-card__price {
+    font-size: 22px;
+  }
+
+  .plan-card ul {
+    font-size: 12px;
+  }
+
+  .training-row {
+    min-height: 74px;
+    padding: 16px 20px;
+    font-size: 17px;
+  }
+
+  .training-row strong {
+    font-size: 20px;
+  }
+}

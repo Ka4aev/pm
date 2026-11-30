@@ -1,0 +1,118 @@
+- generic [active] [ref=f293e1]:
+  - banner [ref=f293e2]:
+    - generic [ref=f293e3]:
+      - link "Глобал Фитнес — главная" [ref=f293e4] [cursor=pointer]:
+        - /url: index.html
+        - text: ГЛОБАЛ ФИТНЕС
+      - navigation "Основная навигация" [ref=f293e5]:
+        - link "Главная" [ref=f293e6] [cursor=pointer]:
+          - /url: index.html
+        - link "Абонемент" [ref=f293e7] [cursor=pointer]:
+          - /url: membership.html
+        - link "Тренеры" [ref=f293e8] [cursor=pointer]:
+          - /url: trainers.html
+        - link "Контакты" [ref=f293e9] [cursor=pointer]:
+          - /url: contacts.html
+      - generic [ref=f293e10]:
+        - link "Уведомления" [ref=f293e11] [cursor=pointer]:
+          - /url: "#notifications"
+        - link "Личный кабинет Марии" [ref=f293e13] [cursor=pointer]:
+          - /url: profile/index.html
+          - generic [ref=f293e14]: Мария
+  - main [ref=f293e15]:
+    - region "Начни сегодня" [ref=f293e16]:
+      - generic [ref=f293e17]:
+        - generic [ref=f293e18]:
+          - heading "Начни сегодня" [level=1] [ref=f293e19]
+          - paragraph [ref=f293e20]: Тренажёрный зал в центре Томска
+        - generic [ref=f293e21]:
+          - link "Выбрать карту" [ref=f293e22] [cursor=pointer]:
+            - /url: membership.html
+          - link "Как доехать" [ref=f293e23] [cursor=pointer]:
+            - /url: "#contacts"
+    - region "О нас" [ref=f293e24]:
+      - generic [ref=f293e25]:
+        - heading "О нас" [level=2] [ref=f293e26]
+        - generic [ref=f293e27]:
+          - img "Занятия в групповом зале" [ref=f293e28]
+          - img "Гантели в тренажёрном зале" [ref=f293e29]
+          - paragraph [ref=f293e30]: Тренажёрный зал, кардиозона, зона групповых занятий — всё, что нужно для тренировок любого уровня.
+          - paragraph [ref=f293e31]: Работаем с раннего утра до позднего вечера — тренируйся тогда, когда удобно тебе.
+          - img "Атлет во время тренировки" [ref=f293e32]
+          - img "Персональная тренировка" [ref=f293e33]
+          - img "Упражнение на баланс" [ref=f293e34]
+          - paragraph [ref=f293e35]: Расположены в самом центре города, рядом с удобными подъездными путями. Для автовладельцев — своя парковка.
+          - img "Растяжка после тренировки" [ref=f293e36]
+          - paragraph [ref=f293e37]: "Больше активности — больше бонусов: участвуй в челленджах и событиях клуба."
+    - region "Отзывы" [ref=f293e38]:
+      - generic [ref=f293e39]:
+        - heading "Отзывы" [level=2] [ref=f293e40]
+        - generic [ref=f293e41]:
+          - article [ref=f293e42]:
+            - generic [ref=f293e44]:
+              - strong [ref=f293e45]: Никита Качев
+              - generic [ref=f293e46]: 25 сентября 2026
+            - paragraph [ref=f293e47]: Удачное расположение, приветливый персонал, чистота и свежесть, несколько качественных разнонаправленных тренировочных зон, душ-фен, кофе-коктейли, отличный плейлист, - что ещё нужно для хорошей тренировки? Правильно - обязательная разминка. Там очень хорошо ;) Особенно нравится, что в зале всегда чисто, а тренажёры в хорошем состоянии. После тренировки приятно выпить кофе и спокойно восстановиться.
+          - article [ref=f293e48]:
+            - generic [ref=f293e50]:
+              - strong [ref=f293e51]: Кристина Мейдер
+              - generic [ref=f293e52]: 15 августа 2026
+            - paragraph [ref=f293e53]: Очень позитивное впечатление оставил фитнесс клуб. Сочные цвета, улыбчивый персонал, светлое помещение с большим количеством окон, что радует на фоне кучи переделанных под залы подвалов. Администраторы всегда рады, никакого напускного пафоса, помогут, объяснят, покажут. Отдельное спасибо хочется сказать администраторам за внимание к каждому посетителю и тренерам за понятные рекомендации. Благодаря этому здесь комфортно и новичкам, и тем, кто тренируется давно. С удовольствием возвращаюсь сюда каждую неделю.
+    - region "Зоны клуба" [ref=f293e54]:
+      - generic [ref=f293e55]:
+        - heading "Зоны клуба" [level=2] [ref=f293e56]
+        - generic [ref=f293e57]:
+          - link "Зона групповых занятий" [ref=f293e58] [cursor=pointer]:
+            - /url: trainers.html
+          - link "Фито-бар" [ref=f293e60] [cursor=pointer]:
+            - /url: contacts.html
+          - link "Тренажёрный зал" [ref=f293e62] [cursor=pointer]:
+            - /url: membership.html
+          - link "Кардиозона" [ref=f293e64] [cursor=pointer]:
+            - /url: membership.html
+    - region "Вопрос — ответ" [ref=f293e66]:
+      - generic [ref=f293e67]:
+        - heading "Вопрос — ответ" [level=2] [ref=f293e68]
+        - generic [ref=f293e69]:
+          - group [ref=f293e70]:
+            - generic "Где вы находитесь?" [ref=f293e71] [cursor=pointer]
+            - paragraph [ref=f293e72]: Мы в центре Томска — улица Трифонова, 22.
+          - group [ref=f293e73]:
+            - generic "Что входит в клубную карту?" [ref=f293e74] [cursor=pointer]
+          - group [ref=f293e75]:
+            - generic "Что такое заморозка клубной карты?" [ref=f293e76] [cursor=pointer]
+  - contentinfo [ref=f293e77]:
+    - generic [ref=f293e78]:
+      - generic [ref=f293e79]:
+        - heading "Готовы начать сегодня?" [level=2] [ref=f293e80]
+        - generic [ref=f293e81]:
+          - link "Записаться" [ref=f293e82] [cursor=pointer]:
+            - /url: "#booking"
+          - link "Контакты" [ref=f293e83] [cursor=pointer]:
+            - /url: contacts.html
+      - generic [ref=f293e84]:
+        - link "Глобал фитнес" [ref=f293e85] [cursor=pointer]:
+          - /url: index.html
+          - generic [ref=f293e86]: ГЛОБАЛФИТНЕС
+        - paragraph [ref=f293e87]: "ИП Погутов НиколайНиколаевичИНН: 700203780500"
+        - navigation "Ссылки сайта" [ref=f293e88]:
+          - link "Главная" [ref=f293e89] [cursor=pointer]:
+            - /url: index.html
+          - link "Клубные карты" [ref=f293e90] [cursor=pointer]:
+            - /url: membership.html
+          - link "Тренеры" [ref=f293e91] [cursor=pointer]:
+            - /url: trainers.html
+          - link "Контакты" [ref=f293e92] [cursor=pointer]:
+            - /url: contacts.html
+        - paragraph [ref=f293e93]: Политика конфиденциальностиПользовательское соглашение
+        - generic [ref=f293e94]:
+          - strong [ref=f293e95]: Напишите нам!
+          - link "+7 (913) 848-35-59" [ref=f293e96] [cursor=pointer]:
+            - /url: tel:+79138483559
+          - generic [ref=f293e97]:
+            - link "Telegram" [ref=f293e98] [cursor=pointer]:
+              - /url: "#telegram"
+            - link "WhatsApp" [ref=f293e99] [cursor=pointer]:
+              - /url: "#whatsapp"
+            - link "ВКонтакте" [ref=f293e100] [cursor=pointer]:
+              - /url: "#vk"

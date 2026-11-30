@@ -1,0 +1,142 @@
+- generic [ref=f99e1]:
+  - banner [ref=f99e2]:
+    - generic [ref=f99e3]:
+      - link "Глобал Фитнес — главная" [ref=f99e4] [cursor=pointer]:
+        - /url: index.html
+        - generic [ref=f99e5]: ГЛОБАЛ
+        - generic [ref=f99e6]: ФИТНЕС
+      - navigation "Основная навигация" [ref=f99e7]:
+        - link "Главная" [ref=f99e8] [cursor=pointer]:
+          - /url: index.html
+        - link "Абонемент" [ref=f99e9] [cursor=pointer]:
+          - /url: membership.html
+        - link "Тренеры" [ref=f99e10] [cursor=pointer]:
+          - /url: trainers.html
+        - link "Контакты" [ref=f99e11] [cursor=pointer]:
+          - /url: contacts.html
+      - generic [ref=f99e12]:
+        - link "Уведомления" [ref=f99e13] [cursor=pointer]:
+          - /url: home-authenticated.html#notifications
+        - link "Личный кабинет Марии" [ref=f99e15] [cursor=pointer]:
+          - /url: profile/index.html
+          - generic [ref=f99e16]: Мария
+  - main [ref=f99e17]:
+    - generic [ref=f99e19]:
+      - paragraph [ref=f99e20]: Команда клуба
+      - heading "Тренеры" [level=1] [ref=f99e21]
+      - paragraph [ref=f99e22]: Профессионалы, которые помогут прийти к результату.
+    - generic [ref=f99e24]:
+      - article [ref=f99e25]:
+        - img "Дарья Дзямка, тренер групповых программ" [ref=f99e26]
+        - heading "Дзямка Дарья Павловна" [level=2] [ref=f99e27]
+        - paragraph [ref=f99e28]:
+          - strong [ref=f99e29]: "Направление:"
+          - text: Групповые программы (растяжка, hot nuts, проблемные зоны, здоровая спина).
+          - strong [ref=f99e30]: "Опыт:"
+          - text: 6 лет преподавания. Сертифицированный инструктор по хатха-йоге и пилатесу. Работает над гибкостью, осанкой и восстановлением после тренировок. Проводит занятия для всех уровней подготовки.
+        - link "Записаться" [ref=f99e31] [cursor=pointer]:
+          - /url: "#booking"
+      - article [ref=f99e32]:
+        - img "Николай Логутов, персональный тренер" [ref=f99e33]
+        - heading "Логутов Николай Николаевич" [level=2] [ref=f99e34]
+        - paragraph [ref=f99e35]:
+          - strong [ref=f99e36]: "Направление:"
+          - text: Силовой тренинг, функциональный тренинг.
+          - strong [ref=f99e37]: "Опыт:"
+          - text: 8 лет тренерской работы. Мастер спорта по пауэрлифтингу, специалист в наборе мышечной массы и коррекции техники.
+        - link "Записаться" [ref=f99e38] [cursor=pointer]:
+          - /url: "#booking"
+      - article [ref=f99e39]:
+        - img "Юлия Кузьмина" [ref=f99e40]
+        - heading "Кузьмина Юлия Игоревна" [level=2] [ref=f99e41]
+        - paragraph [ref=f99e42]:
+          - strong [ref=f99e43]: "Направление:"
+          - text: Фитнес-бикини, силовой тренинг для женщин.
+          - strong [ref=f99e44]: "Опыт:"
+          - text: 5 лет тренерской работы.
+        - link "Записаться" [ref=f99e45] [cursor=pointer]:
+          - /url: "#booking"
+      - article [ref=f99e46]:
+        - img "Богдан Маслюк" [ref=f99e47]
+        - heading "Маслюк Богдан Олегович" [level=2] [ref=f99e48]
+        - paragraph [ref=f99e49]:
+          - strong [ref=f99e50]: "Направление:"
+          - text: Бокс, кикбоксинг, единоборства.
+          - strong [ref=f99e51]: "Опыт:"
+          - text: 10 лет тренерской работы.
+        - link "Записаться" [ref=f99e52] [cursor=pointer]:
+          - /url: "#booking"
+      - article [ref=f99e53]:
+        - img "Игорь Чернов" [ref=f99e54]
+        - heading "Чернов Игорь Игоревич" [level=2] [ref=f99e55]
+        - paragraph [ref=f99e56]:
+          - strong [ref=f99e57]: "Направление:"
+          - text: Кроссфит, функциональный тренинг, работа с тяжестями.
+          - strong [ref=f99e58]: "Опыт:"
+          - text: 6 лет в фитнесе. Сертифицированный тренер по кроссфиту.
+        - link "Записаться" [ref=f99e59] [cursor=pointer]:
+          - /url: "#booking"
+      - article [ref=f99e60]:
+        - img "Елизавета Уварова" [ref=f99e61]
+        - heading "Уварова Елизавета Алексеевна" [level=2] [ref=f99e62]
+        - paragraph [ref=f99e63]:
+          - strong [ref=f99e64]: "Направление:"
+          - text: Растяжка, мобильность, восстановление, йога для спортсменов.
+        - link "Записаться" [ref=f99e65] [cursor=pointer]:
+          - /url: "#booking"
+    - generic [ref=f99e67]:
+      - heading "Отзывы о тренерах" [level=2] [ref=f99e68]
+      - generic [ref=f99e69]:
+        - article [ref=f99e70]:
+          - generic [ref=f99e71]:
+            - img "Милютина Мария" [ref=f99e72]
+            - generic [ref=f99e73]:
+              - strong [ref=f99e74]: Милютина Мария
+              - generic [ref=f99e75]: 2 сентября 2026
+          - paragraph [ref=f99e76]: Пришла к Дарье на растяжку полгода назад — была уверена, что гибкость это «не про меня». Она настолько спокойно и по шагам всё объясняет, что уже через месяц я села в наклон и заплакала.
+        - article [ref=f99e77]:
+          - generic [ref=f99e78]:
+            - img "Ксения Кохан" [ref=f99e79]
+            - generic [ref=f99e80]:
+              - strong [ref=f99e81]: Ксения Кохан
+              - generic [ref=f99e82]: 17 августа 2026
+          - paragraph [ref=f99e83]: "Хожу к Богдану на групповые занятия по боксу уже несколько месяцев. Он очень внимательный: видит каждого, поправляет технику ударов, следит, чтобы никто не травмировался. При этом атмосфера на тренировках дружелюбная — никакого «армейского» давления."
+  - contentinfo [ref=f99e84]:
+    - generic [ref=f99e85]:
+      - generic [ref=f99e86]:
+        - heading "Готовы начать сегодня?" [level=2] [ref=f99e87]
+        - generic [ref=f99e88]:
+          - link "Записаться" [ref=f99e89] [cursor=pointer]:
+            - /url: index.html#booking
+          - link "Контакты" [ref=f99e90] [cursor=pointer]:
+            - /url: contacts.html
+      - generic [ref=f99e91]:
+        - link "Глобал фитнес" [ref=f99e92] [cursor=pointer]:
+          - /url: index.html
+          - generic [ref=f99e93]: ГЛОБАЛФИТНЕС
+        - paragraph [ref=f99e94]: "ИП Логутов Николай НиколаевичИНН: 700203780500"
+        - navigation "Ссылки сайта" [ref=f99e95]:
+          - link "Главная" [ref=f99e96] [cursor=pointer]:
+            - /url: index.html
+          - link "Клубные карты" [ref=f99e97] [cursor=pointer]:
+            - /url: membership.html
+          - link "Тренеры" [ref=f99e98] [cursor=pointer]:
+            - /url: trainers.html
+          - link "Контакты" [ref=f99e99] [cursor=pointer]:
+            - /url: contacts.html
+        - paragraph [ref=f99e100]:
+          - link "Политика конфиденциальности" [ref=f99e101] [cursor=pointer]:
+            - /url: "#privacy"
+          - link "Пользовательское соглашение" [ref=f99e102] [cursor=pointer]:
+            - /url: "#agreement"
+        - generic [ref=f99e103]:
+          - strong [ref=f99e104]: Напишите нам!
+          - link "+7 (913) 848-35-59" [ref=f99e105] [cursor=pointer]:
+            - /url: tel:+79138483559
+          - generic [ref=f99e106]:
+            - link "Telegram" [ref=f99e107] [cursor=pointer]:
+              - /url: "#telegram"
+            - link "WhatsApp" [ref=f99e108] [cursor=pointer]:
+              - /url: "#whatsapp"
+            - link "ВКонтакте" [ref=f99e109] [cursor=pointer]:
+              - /url: "#vk"

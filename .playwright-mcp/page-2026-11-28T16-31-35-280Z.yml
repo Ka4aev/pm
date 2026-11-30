@@ -1,0 +1,262 @@
+- generic [active] [ref=f749e1]:
+  - banner [ref=f749e2]:
+    - generic [ref=f749e3]:
+      - link "Глобал Фитнес — главная" [ref=f749e4] [cursor=pointer]:
+        - /url: home-authenticated.html
+        - generic [ref=f749e5]: ГЛОБАЛ
+        - generic [ref=f749e6]: ФИТНЕС
+      - navigation "Основная навигация" [ref=f749e7]:
+        - link "Главная" [ref=f749e8] [cursor=pointer]:
+          - /url: index.html
+        - link "Абонемент" [ref=f749e9] [cursor=pointer]:
+          - /url: membership.html
+        - link "Тренеры" [ref=f749e10] [cursor=pointer]:
+          - /url: trainers.html
+        - link "Контакты" [ref=f749e11] [cursor=pointer]:
+          - /url: contacts.html
+      - generic [ref=f749e12]:
+        - link "Уведомления" [ref=f749e13] [cursor=pointer]:
+          - /url: "#notifications"
+        - link "Мария" [ref=f749e14] [cursor=pointer]:
+          - /url: profile/index.html
+  - main [ref=f749e16]:
+    - region "Начни сегодня" [ref=f749e17]:
+      - generic [ref=f749e18]:
+        - generic [ref=f749e19]:
+          - heading "Начни сегодня" [level=1] [ref=f749e20]
+          - paragraph [ref=f749e21]: Тренажерный зал в центре Томска
+        - generic [ref=f749e22]:
+          - link "Выбрать карту" [ref=f749e23] [cursor=pointer]:
+            - /url: membership.html
+          - link "Как доехать" [ref=f749e24] [cursor=pointer]:
+            - /url: "#contacts"
+    - region "О нас" [ref=f749e25]:
+      - generic [ref=f749e26]:
+        - heading "О нас" [level=2] [ref=f749e27]
+        - generic [ref=f749e28]:
+          - img "Занятия в групповом зале" [ref=f749e29]
+          - img "Гантели в тренажёрном зале" [ref=f749e30]
+          - paragraph [ref=f749e31]: Тренажёрный зал, кардиозона, зона групповых занятий — всё, что нужно для тренировок любого уровня.
+          - paragraph [ref=f749e32]: Работаем с раннего утра до позднего вечера — тренируйся тогда, когда удобно тебе.
+          - img "Атлет во время тренировки" [ref=f749e33]
+          - img "Персональная тренировка" [ref=f749e34]
+          - img "Упражнение на баланс" [ref=f749e35]
+          - paragraph [ref=f749e36]: Расположены в самом центре города, рядом с удобными подъездными путями. Для автовладельцев — своя парковка.
+          - img "Растяжка после тренировки" [ref=f749e37]
+          - paragraph [ref=f749e38]: "Больше активности — больше бонусов: участвуй в челленджах и событиях клуба."
+    - region "Отзывы" [ref=f749e40]:
+      - generic [ref=f749e41]:
+        - heading "Отзывы" [level=2] [ref=f749e42]
+        - generic [ref=f749e43]:
+          - group [ref=f749e44]:
+            - generic "Кобяков Кобяк 25 сентября 2026 Удачное расположение, приветливый персонал, чистота и свежесть, несколько качественных разнонаправленных тренировочных зон, душ-фен, кофе-коктейли, отличный плейлист, - что ещё нужно для хорошей тренировки? Правильно - обязательная разминка." [ref=f749e45] [cursor=pointer]:
+              - generic [ref=f749e47]:
+                - strong [ref=f749e48]: Кобяков Кобяк
+                - time [ref=f749e49]: 25 сентября 2026
+              - generic [ref=f749e50]: Удачное расположение, приветливый персонал, чистота и свежесть, несколько качественных разнонаправленных тренировочных зон, душ-фен, кофе-коктейли, отличный плейлист, - что ещё нужно для хорошей тренировки? Правильно - обязательная разминка.
+          - group [ref=f749e51]:
+            - generic "Кристина Мейдер 15 августа 2026 Очень позитивное впечатление оставил фитнесс клуб. Сочные цвета, улыбчивый персонал, светлое помещение с большим количеством окон, что радует на фоне кучи переделанных под залы подвалов. Администраторы всегда рады, никакого напускного пафоса, помогут." [ref=f749e52] [cursor=pointer]:
+              - generic [ref=f749e54]:
+                - strong [ref=f749e55]: Кристина Мейдер
+                - time [ref=f749e56]: 15 августа 2026
+              - generic [ref=f749e57]: Очень позитивное впечатление оставил фитнесс клуб. Сочные цвета, улыбчивый персонал, светлое помещение с большим количеством окон, что радует на фоне кучи переделанных под залы подвалов. Администраторы всегда рады, никакого напускного пафоса, помогут.
+    - region "Зоны клуба" [ref=f749e58]:
+      - generic [ref=f749e59]:
+        - heading "Зоны клуба" [level=2] [ref=f749e60]
+        - generic [ref=f749e61]:
+          - generic [ref=f749e62]: Зона групповых занятий
+          - generic [ref=f749e64]: Фито-бар
+          - generic [ref=f749e66]: Тренажёрный зал
+          - generic [ref=f749e68]: Кардиозона
+    - region "Вопрос — ответ" [ref=f749e70]:
+      - generic [ref=f749e71]:
+        - heading "Вопрос — ответ" [level=2] [ref=f749e72]
+        - generic [ref=f749e73]:
+          - group [ref=f749e74]:
+            - generic "Где вы находитесь?" [ref=f749e75] [cursor=pointer]
+            - paragraph [ref=f749e76]: Мы в центре Томска — улица Трифонова, 22.
+          - group [ref=f749e77]:
+            - generic "Что входит в клубную карту?" [ref=f749e78] [cursor=pointer]
+          - group [ref=f749e79]:
+            - generic "Что такое заморозка клубной карты?" [ref=f749e80] [cursor=pointer]
+  - contentinfo [ref=f749e81]:
+    - generic [ref=f749e82]:
+      - generic [ref=f749e83]:
+        - heading "Готовы начать сегодня?" [level=2] [ref=f749e84]
+        - generic [ref=f749e85]:
+          - link "Записаться" [ref=f749e86] [cursor=pointer]:
+            - /url: "#booking"
+          - link "Контакты" [ref=f749e87] [cursor=pointer]:
+            - /url: contacts.html
+      - generic [ref=f749e88]:
+        - link "Глобал фитнес" [ref=f749e89] [cursor=pointer]:
+          - /url: index.html
+          - generic [ref=f749e90]: ГЛОБАЛФИТНЕС
+        - paragraph [ref=f749e91]: "ИП Логутов Николай НиколаевичИНН: 700203780500"
+        - navigation "Ссылки сайта" [ref=f749e92]:
+          - link "Главная" [ref=f749e93] [cursor=pointer]:
+            - /url: index.html
+          - link "Клубные карты" [ref=f749e94] [cursor=pointer]:
+            - /url: membership.html
+          - link "Тренеры" [ref=f749e95] [cursor=pointer]:
+            - /url: trainers.html
+          - link "Контакты" [ref=f749e96] [cursor=pointer]:
+            - /url: contacts.html
+        - paragraph [ref=f749e97]:
+          - link "Политика конфиденциальности" [ref=f749e98] [cursor=pointer]:
+            - /url: "#privacy"
+          - link "Пользовательское соглашение" [ref=f749e99] [cursor=pointer]:
+            - /url: "#agreement"
+        - generic [ref=f749e100]:
+          - strong [ref=f749e101]: Напишите нам!
+          - link "+7 (913) 848-35-59" [ref=f749e102] [cursor=pointer]:
+            - /url: tel:+79138483559
+          - generic [ref=f749e103]:
+            - link "Telegram" [ref=f749e104] [cursor=pointer]:
+              - /url: "#telegram"
+            - link "WhatsApp" [ref=f749e105] [cursor=pointer]:
+              - /url: "#whatsapp"
+            - link "ВКонтакте" [ref=f749e106] [cursor=pointer]:
+              - /url: "#vk"
+  - region "Запись на занятие" [ref=f749e107]:
+    - link "Закрыть" [ref=f749e108] [cursor=pointer]:
+      - /url: "#"
+    - generic [ref=f749e109]:
+      - link "Закрыть" [ref=f749e110] [cursor=pointer]:
+        - /url: "#"
+        - text: ×
+      - heading "Запись на занятие" [level=2] [ref=f749e111]
+      - generic [ref=f749e112]:
+        - generic [ref=f749e113]:
+          - heading "Выберите желаемую дату" [level=3] [ref=f749e114]
+          - generic [aria-hidden] [ref=f749e115]:
+            - generic [ref=f749e116]: ПН
+            - generic [ref=f749e117]: ВТ
+            - generic [ref=f749e118]: СР
+            - generic [ref=f749e119]: ЧТ
+            - generic [ref=f749e120]: ПТ
+            - generic [ref=f749e121]: СБ
+            - generic [ref=f749e122]: ВС
+          - paragraph [ref=f749e123]: Ноябрь 2026
+          - radiogroup "Ноябрь 2026" [ref=f749e124]:
+            - generic [ref=f749e125]: "26"
+            - generic [ref=f749e126]: "27"
+            - generic [ref=f749e127]: "28"
+            - generic [ref=f749e128]: "29"
+            - generic [ref=f749e129]: "30"
+            - generic [ref=f749e130]: "31"
+            - generic [ref=f749e131] [cursor=pointer]:
+              - radio "1" [ref=f749e132]
+              - text: "1"
+            - generic [ref=f749e133] [cursor=pointer]:
+              - radio "2" [ref=f749e134]
+              - text: "2"
+            - generic [ref=f749e135] [cursor=pointer]:
+              - radio "3" [ref=f749e136]
+              - text: "3"
+            - generic [ref=f749e137] [cursor=pointer]:
+              - radio "4" [ref=f749e138]
+              - text: "4"
+            - generic [ref=f749e139] [cursor=pointer]:
+              - radio "5" [ref=f749e140]
+              - text: "5"
+            - generic [ref=f749e141] [cursor=pointer]:
+              - radio "6" [ref=f749e142]
+              - text: "6"
+            - generic [ref=f749e143] [cursor=pointer]:
+              - radio "7" [ref=f749e144]
+              - text: "7"
+            - generic [ref=f749e145] [cursor=pointer]:
+              - radio "8" [ref=f749e146]
+              - text: "8"
+            - generic [ref=f749e147] [cursor=pointer]:
+              - radio "9" [ref=f749e148]
+              - text: "9"
+            - generic [ref=f749e149] [cursor=pointer]:
+              - radio "10" [ref=f749e150]
+              - text: "10"
+            - generic [ref=f749e151] [cursor=pointer]:
+              - radio "11" [ref=f749e152]
+              - text: "11"
+            - generic [ref=f749e153] [cursor=pointer]:
+              - radio "12" [checked] [ref=f749e154]
+              - text: "12"
+            - generic [ref=f749e155] [cursor=pointer]:
+              - radio "13" [ref=f749e156]
+              - text: "13"
+            - generic [ref=f749e157] [cursor=pointer]:
+              - radio "14" [ref=f749e158]
+              - text: "14"
+            - generic [ref=f749e159] [cursor=pointer]:
+              - radio "15" [ref=f749e160]
+              - text: "15"
+            - generic [ref=f749e161] [cursor=pointer]:
+              - radio "16" [ref=f749e162]
+              - text: "16"
+            - generic [ref=f749e163] [cursor=pointer]:
+              - radio "17" [ref=f749e164]
+              - text: "17"
+            - generic [ref=f749e165] [cursor=pointer]:
+              - radio "18" [ref=f749e166]
+              - text: "18"
+            - generic [ref=f749e167] [cursor=pointer]:
+              - radio "19" [ref=f749e168]
+              - text: "19"
+            - generic [ref=f749e169] [cursor=pointer]:
+              - radio "20" [ref=f749e170]
+              - text: "20"
+            - generic [ref=f749e171] [cursor=pointer]:
+              - radio "21" [ref=f749e172]
+              - text: "21"
+            - generic [ref=f749e173] [cursor=pointer]:
+              - radio "22" [ref=f749e174]
+              - text: "22"
+            - generic [ref=f749e175] [cursor=pointer]:
+              - radio "23" [ref=f749e176]
+              - text: "23"
+            - generic [ref=f749e177] [cursor=pointer]:
+              - radio "24" [ref=f749e178]
+              - text: "24"
+            - generic [ref=f749e179] [cursor=pointer]:
+              - radio "25" [ref=f749e180]
+              - text: "25"
+            - generic [ref=f749e181] [cursor=pointer]:
+              - radio "26" [ref=f749e182]
+              - text: "26"
+            - generic [ref=f749e183] [cursor=pointer]:
+              - radio "27" [ref=f749e184]
+              - text: "27"
+            - generic [ref=f749e185] [cursor=pointer]:
+              - radio "28" [ref=f749e186]
+              - text: "28"
+            - generic [ref=f749e187] [cursor=pointer]:
+              - radio "29" [ref=f749e188]
+              - text: "29"
+            - generic [ref=f749e189] [cursor=pointer]:
+              - radio "30" [ref=f749e190]
+              - text: "30"
+        - generic [ref=f749e191]:
+          - heading "Выберите подходящее время" [level=3] [ref=f749e192]
+          - generic [ref=f749e193]:
+            - generic [ref=f749e194] [cursor=pointer]:
+              - radio "11:00" [ref=f749e195]
+              - text: 11:00
+            - generic [ref=f749e196] [cursor=pointer]:
+              - radio "12:00" [checked] [ref=f749e197]
+              - text: 12:00
+            - generic [ref=f749e198] [cursor=pointer]:
+              - radio "13:00" [ref=f749e199]
+              - text: 13:00
+            - generic [ref=f749e200] [cursor=pointer]:
+              - radio "15:00" [ref=f749e201]
+              - text: 15:00
+            - generic [ref=f749e202] [cursor=pointer]:
+              - radio "16:00" [ref=f749e203]
+              - text: 16:00
+            - generic [ref=f749e204] [cursor=pointer]:
+              - radio "17:00" [ref=f749e205]
+              - text: 17:00
+            - generic [ref=f749e206] [cursor=pointer]:
+              - radio "18:00" [ref=f749e207]
+              - text: 18:00
+          - button "Подтвердить" [ref=f749e208] [cursor=pointer]

@@ -1,0 +1,145 @@
+/* ===== Membership page ===== */
+
+.page--my-membership .profile-area {
+    padding-bottom: 151px;
+}
+
+.page--my-membership .membership-dashboard {
+    grid-template-columns: minmax(0, 450fr) minmax(0, 763fr);
+    grid-template-rows: minmax(255px, auto) minmax(369px, auto);
+    gap: 20px;
+}
+
+.page--my-membership .membership-current {
+    grid-column: 2;
+    grid-row: 1;
+    min-height: 0;
+    padding: 24px 26px;
+    border-radius: 20px;
+    background: var(--color-accent-soft);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.08);
+}
+
+.page--my-membership .membership-current > span,
+.page--my-membership .membership-current p,
+.page--my-membership .membership-current__remaining {
+    color: #000;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.page--my-membership .membership-current > span {
+    font-size: 16px;
+}
+
+.page--my-membership .membership-current h2 {
+    margin: 28px 0 0;
+    color: #000;
+    font-size: 30px;
+    font-weight: 500;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.page--my-membership .membership-current p {
+    margin-bottom: 40px;
+}
+
+.page--my-membership .membership-current__remaining {
+    align-items: center;
+}
+
+.page--my-membership .membership-current__remaining strong {
+    font-weight: 400;
+}
+
+.page--my-membership .membership-current__progress {
+    height: 4px;
+    margin-top: 10px;
+    margin-bottom: 15px;
+}
+
+.page--my-membership .membership-decoration {
+    position: relative;
+    grid-column: 1;
+    grid-row: 1;
+    align-self: stretch;
+    width: 62%;
+    height: auto;
+    margin-left: auto;
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+.page--my-membership .membership-decoration__image {
+    position: absolute;
+    top: -27.7%;
+    left: -29.75%;
+    width: 181.9%;
+    max-width: none;
+    height: 191.3%;
+}
+
+.page--my-membership .appointment-list {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    min-height: 0;
+    padding: 28px 21px 23px 26px;
+    border-radius: 20px;
+    background: var(--color-card-blue);
+    box-shadow: none;
+}
+
+.page--my-membership .appointment-list h2 {
+    margin-bottom: 26px;
+    color: #000;
+    font-size: 24px;
+    font-weight: 400;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.page--my-membership .appointment-list__item {
+    display: grid;
+    align-items: center;
+    grid-template-columns: 47px minmax(0, 1fr) auto;
+    gap: 16px;
+    margin-top: 20px;
+    padding: 10px 42px 10px 27px;
+    border: 0;
+    border-radius: 999px;
+    background: #fff;
+    font-size: 20px;
+    line-height: normal;
+}
+
+.page--my-membership .appointment-list__icon {
+    width: 47px;
+    height: 47px;
+    object-fit: contain;
+}
+
+.page--my-membership .appointment-list__item > span {
+    display: grid;
+    color: #000;
+    font-weight: 400;
+}
+
+.page--my-membership .appointment-list__item small {
+    color: #000;
+}
+
+.page--my-membership .appointment-list__item small {
+    font-size: 20px;
+    line-height: normal;
+}
+.appointment-list__fio{
+    display: none !important;
+}
+@media (max-width: 1023px) {
+    .page--my-membership .membership-dashboard {
+        grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.25fr);
+    }
+}
+

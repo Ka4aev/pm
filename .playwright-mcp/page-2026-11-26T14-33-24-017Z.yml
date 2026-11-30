@@ -1,0 +1,71 @@
+- generic [active] [ref=f38e1]:
+  - banner [ref=f38e2]:
+    - generic [ref=f38e3]:
+      - link "Глобал Фитнес — главная" [ref=f38e4] [cursor=pointer]:
+        - /url: ../index.html
+        - text: ГЛОБАЛ ФИТНЕС
+      - link "Личный кабинет" [ref=f38e6] [cursor=pointer]:
+        - /url: ../profile/index.html
+  - main [ref=f38e7]:
+    - generic [ref=f38e9]:
+      - heading "Профиль" [level=1] [ref=f38e10]
+      - generic [ref=f38e12]:
+        - article [ref=f38e13]:
+          - text: Абонемент
+          - heading "ПРОГРЕСС" [level=2] [ref=f38e14]
+          - paragraph [ref=f38e15]: Безлимит на 6 месяцев
+          - generic [ref=f38e16]:
+            - generic [ref=f38e17]: Осталось
+            - strong [ref=f38e18]: 60 дней
+        - generic [ref=f38e21]:
+          - heading "Мои записи" [level=2] [ref=f38e22]
+          - article [ref=f38e23]:
+            - strong [ref=f38e24]: ✳
+            - generic [ref=f38e25]:
+              - text: Hot Nuts Зал №1
+              - generic [ref=f38e26]: Сегодня в 15:30 - 17:00
+            - generic [ref=f38e27]: Дзямка Дарья Павловна
+          - article [ref=f38e28]:
+            - strong [ref=f38e29]: ✳
+            - generic [ref=f38e30]:
+              - text: Растяжка Зал №1
+              - generic [ref=f38e31]: 16.10.2026 11:00 - 12:00
+            - generic [ref=f38e32]: Дзямка Дарья Павловна
+          - article [ref=f38e33]:
+            - strong [ref=f38e34]: ✳
+            - generic [ref=f38e35]: Нет записи
+  - contentinfo [ref=f38e36]:
+    - generic [ref=f38e37]:
+      - generic [ref=f38e38]:
+        - heading "Готовы начать сегодня?" [level=2] [ref=f38e39]
+        - generic [ref=f38e40]:
+          - link "Записаться" [ref=f38e41] [cursor=pointer]:
+            - /url: ../index.html#booking
+          - link "Контакты" [ref=f38e42] [cursor=pointer]:
+            - /url: ../contacts.html
+      - generic [ref=f38e43]:
+        - link "Глобал фитнес" [ref=f38e44] [cursor=pointer]:
+          - /url: ../index.html
+          - generic [ref=f38e45]: ГЛОБАЛФИТНЕС
+        - paragraph [ref=f38e46]: "ИП Погутов НиколайНиколаевичИНН: 700203780500"
+        - navigation "Ссылки сайта" [ref=f38e47]:
+          - link "Главная" [ref=f38e48] [cursor=pointer]:
+            - /url: ../index.html
+          - link "Клубные карты" [ref=f38e49] [cursor=pointer]:
+            - /url: ../membership.html
+          - link "Тренеры" [ref=f38e50] [cursor=pointer]:
+            - /url: ../trainers.html
+          - link "Контакты" [ref=f38e51] [cursor=pointer]:
+            - /url: ../contacts.html
+        - paragraph [ref=f38e52]: Политика конфиденциальностиПользовательское соглашение
+        - generic [ref=f38e53]:
+          - strong [ref=f38e54]: Напишите нам!
+          - link "+7 (913) 848-35-59" [ref=f38e55] [cursor=pointer]:
+            - /url: tel:+79138483559
+          - generic [ref=f38e56]:
+            - link "Telegram" [ref=f38e57] [cursor=pointer]:
+              - /url: "#telegram"
+            - link "WhatsApp" [ref=f38e58] [cursor=pointer]:
+              - /url: "#whatsapp"
+            - link "ВКонтакте" [ref=f38e59] [cursor=pointer]:
+              - /url: "#vk"

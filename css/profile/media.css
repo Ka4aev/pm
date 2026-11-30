@@ -1,0 +1,136 @@
+@media (max-width: 1279px) {
+    .page--profile .profile-dashboard {
+        grid-template-rows: auto auto;
+    }
+
+    .page--profile .profile-identity,
+    .page--profile .invite-card,
+    .page--profile .profile-event {
+        min-height: 299px;
+        padding: 34px;
+    }
+
+    .page--profile .profile-identity {
+        gap: 24px;
+    }
+
+    .page--profile .profile-identity__avatar {
+        width: 170px;
+        height: 170px;
+    }
+
+    .page--profile .achievement-list img {
+        width: 96px;
+        height: 96px;
+    }
+}
+
+@media (max-width: 1023px) {
+    .page--profile .profile-layout {
+        grid-template-columns: 240px minmax(0, 1fr);
+    }
+
+    .page--profile .profile-sidebar {
+        padding: 20px 14px;
+    }
+
+    .page--profile .profile-dashboard {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .profile-decoration-wrap {
+        display: none;
+    }
+}
+
+@media (max-width: 767px) {
+    .page--profile .profile-area {
+        padding: 36px 0 50px;
+    }
+
+    .page--profile .profile-heading {
+        margin-bottom: 30px;
+        font-size: 20px;
+        line-height: 23px;
+    }
+
+    .page--profile .profile-layout {
+        display: block;
+    }
+
+    .page--profile .profile-sidebar {
+        display: none;
+    }
+
+    .page--profile .profile-dashboard {
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-rows: auto;
+        gap: 10px;
+    }
+
+    .page--profile .profile-identity,
+    .page--profile .invite-card,
+    .page--profile .profile-event {
+        min-height: 0;
+        padding: 20px 21px;
+        border-radius: 20px;
+
+    }
+
+    .page--profile .profile-identity {
+        min-height: 183px;
+        flex-direction: row;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .page--profile .profile-identity__avatar {
+        width: 128px;
+        height: 128px;
+        flex: 0 0 128px;
+    }
+
+    .page--profile .profile-identity__details > strong,
+    .page--profile .profile-identity__details > span {
+        font-size: 14px;
+    }
+
+    .page--profile .achievement-list {
+        gap: 8px;
+        margin-top: 8px;
+    }
+
+    .page--profile .achievement-list img {
+        width: 78px;
+        height: 78px;
+    }
+
+    .page--profile .invite-card h2,
+    .page--profile .profile-event h2 {
+        font-size: 16px;
+    }
+
+    .page--profile .invite-card p,
+    .page--profile .profile-event p {
+        font-size: 14px;
+        line-height: 1.35;
+    }
+
+    .page--profile .invite-card__code {
+        gap: 8px;
+        margin-top: 20px;
+        font-size: 16px;
+    }
+
+    .page--profile .invite-card__code > div {
+        min-height: 50px;
+        padding: 8px 16px;
+        border-radius: 25px;
+        font-size: 16px;
+    }
+
+    .page--profile .profile-event > span {
+        margin-top: 10px;
+        font-size: 14px;
+    }
+}

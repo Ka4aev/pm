@@ -1,0 +1,70 @@
+- generic [active] [ref=f162e1]:
+  - banner [ref=f162e2]:
+    - generic [ref=f162e3]:
+      - link "Глобал Фитнес — главная" [ref=f162e4] [cursor=pointer]:
+        - /url: ../index.html
+        - text: ГЛОБАЛ ФИТНЕС
+      - link "Войти" [ref=f162e6] [cursor=pointer]:
+        - /url: ../auth/login.html
+  - main [ref=f162e7]:
+    - generic [ref=f162e8]:
+      - heading "Сброс пароля" [level=1] [ref=f162e9]
+      - paragraph [ref=f162e10]: На вашу почту отправлено письмо с кодом для восстановления пароля.
+      - generic [ref=f162e11]:
+        - generic [ref=f162e12]:
+          - text: Введите код из письма
+          - group "Код из письма" [ref=f162e13]:
+            - textbox "Цифра 1" [ref=f162e14]
+            - textbox "Цифра 2" [ref=f162e15]
+            - textbox "Цифра 3" [ref=f162e16]
+            - textbox "Цифра 4" [ref=f162e17]
+            - textbox "Цифра 5" [ref=f162e18]
+            - textbox "Цифра 6" [ref=f162e19]
+        - button "Подтвердить" [ref=f162e20] [cursor=pointer]
+        - paragraph [ref=f162e21]:
+          - text: Не пришёл код?
+          - link "Отправить снова" [ref=f162e22] [cursor=pointer]:
+            - /url: "#resend"
+          - text: (0:59)
+        - paragraph [ref=f162e23]:
+          - link "Вернуться ко входу" [ref=f162e24] [cursor=pointer]:
+            - /url: login.html
+  - contentinfo [ref=f162e25]:
+    - generic [ref=f162e26]:
+      - generic [ref=f162e27]:
+        - heading "Готовы начать сегодня?" [level=2] [ref=f162e28]
+        - generic [ref=f162e29]:
+          - link "Записаться" [ref=f162e30] [cursor=pointer]:
+            - /url: ../index.html#booking
+          - link "Контакты" [ref=f162e31] [cursor=pointer]:
+            - /url: ../contacts.html
+      - generic [ref=f162e32]:
+        - link "Глобал фитнес" [ref=f162e33] [cursor=pointer]:
+          - /url: ../index.html
+          - generic [ref=f162e34]: ГЛОБАЛФИТНЕС
+        - paragraph [ref=f162e35]: "ИП Погутов НиколайНиколаевичИНН: 700203780500"
+        - navigation "Ссылки сайта" [ref=f162e36]:
+          - link "Главная" [ref=f162e37] [cursor=pointer]:
+            - /url: ../index.html
+          - link "Клубные карты" [ref=f162e38] [cursor=pointer]:
+            - /url: ../membership.html
+          - link "Тренеры" [ref=f162e39] [cursor=pointer]:
+            - /url: ../trainers.html
+          - link "Контакты" [ref=f162e40] [cursor=pointer]:
+            - /url: ../contacts.html
+        - paragraph [ref=f162e41]:
+          - link "Политика конфиденциальности" [ref=f162e42] [cursor=pointer]:
+            - /url: "#privacy"
+          - link "Пользовательское соглашение" [ref=f162e43] [cursor=pointer]:
+            - /url: "#agreement"
+        - generic [ref=f162e44]:
+          - strong [ref=f162e45]: Напишите нам!
+          - link "+7 (913) 848-35-59" [ref=f162e46] [cursor=pointer]:
+            - /url: tel:+79138483559
+          - generic [ref=f162e47]:
+            - link "Telegram" [ref=f162e48] [cursor=pointer]:
+              - /url: "#telegram"
+            - link "WhatsApp" [ref=f162e49] [cursor=pointer]:
+              - /url: "#whatsapp"
+            - link "ВКонтакте" [ref=f162e50] [cursor=pointer]:
+              - /url: "#vk"

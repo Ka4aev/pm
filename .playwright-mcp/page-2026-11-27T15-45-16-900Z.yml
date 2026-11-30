@@ -1,0 +1,71 @@
+- generic [active] [ref=f80e1]:
+  - banner [ref=f80e2]:
+    - generic [ref=f80e3]:
+      - link "Глобал Фитнес — главная" [ref=f80e4] [cursor=pointer]:
+        - /url: ../index.html
+        - generic [ref=f80e5]: ГЛОБАЛ
+        - generic [ref=f80e6]: ФИТНЕС
+      - navigation "Основная навигация" [ref=f80e7]:
+        - link "Главная" [ref=f80e8] [cursor=pointer]:
+          - /url: ../index.html
+        - link "Абонемент" [ref=f80e9] [cursor=pointer]:
+          - /url: ../membership.html
+        - link "Тренеры" [ref=f80e10] [cursor=pointer]:
+          - /url: ../trainers.html
+        - link "Контакты" [ref=f80e11] [cursor=pointer]:
+          - /url: ../contacts.html
+      - link "Войти" [ref=f80e13] [cursor=pointer]:
+        - /url: ../auth/login.html
+  - main [ref=f80e14]:
+    - generic [ref=f80e15]:
+      - heading "Восстановление пароля" [level=1] [ref=f80e16]
+      - paragraph [ref=f80e17]: Придумайте новый пароль для своего аккаунта.
+      - generic [ref=f80e18]:
+        - generic [ref=f80e19]:
+          - text: Новый пароль
+          - textbox "Новый пароль" [ref=f80e20]:
+            - /placeholder: Введите новый пароль
+        - generic [ref=f80e21]:
+          - text: Повторите пароль
+          - textbox "Повторите пароль" [ref=f80e22]:
+            - /placeholder: Повторите новый пароль
+        - button "Сохранить пароль" [ref=f80e23] [cursor=pointer]
+  - contentinfo [ref=f80e24]:
+    - generic [ref=f80e25]:
+      - generic [ref=f80e26]:
+        - heading "Готовы начать сегодня?" [level=2] [ref=f80e27]
+        - generic [ref=f80e28]:
+          - link "Записаться" [ref=f80e29] [cursor=pointer]:
+            - /url: ../index.html#booking
+          - link "Контакты" [ref=f80e30] [cursor=pointer]:
+            - /url: ../contacts.html
+      - generic [ref=f80e31]:
+        - link "Глобал фитнес" [ref=f80e32] [cursor=pointer]:
+          - /url: ../index.html
+          - generic [ref=f80e33]: ГЛОБАЛФИТНЕС
+        - paragraph [ref=f80e34]: "ИП Погутов НиколайНиколаевичИНН: 700203780500"
+        - navigation "Ссылки сайта" [ref=f80e35]:
+          - link "Главная" [ref=f80e36] [cursor=pointer]:
+            - /url: ../index.html
+          - link "Клубные карты" [ref=f80e37] [cursor=pointer]:
+            - /url: ../membership.html
+          - link "Тренеры" [ref=f80e38] [cursor=pointer]:
+            - /url: ../trainers.html
+          - link "Контакты" [ref=f80e39] [cursor=pointer]:
+            - /url: ../contacts.html
+        - paragraph [ref=f80e40]:
+          - link "Политика конфиденциальности" [ref=f80e41] [cursor=pointer]:
+            - /url: "#privacy"
+          - link "Пользовательское соглашение" [ref=f80e42] [cursor=pointer]:
+            - /url: "#agreement"
+        - generic [ref=f80e43]:
+          - strong [ref=f80e44]: Напишите нам!
+          - link "+7 (913) 848-35-59" [ref=f80e45] [cursor=pointer]:
+            - /url: tel:+79138483559
+          - generic [ref=f80e46]:
+            - link "Telegram" [ref=f80e47] [cursor=pointer]:
+              - /url: "#telegram"
+            - link "WhatsApp" [ref=f80e48] [cursor=pointer]:
+              - /url: "#whatsapp"
+            - link "ВКонтакте" [ref=f80e49] [cursor=pointer]:
+              - /url: "#vk"

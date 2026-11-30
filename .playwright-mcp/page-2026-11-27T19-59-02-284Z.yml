@@ -1,0 +1,151 @@
+- generic [active] [ref=f89e1]:
+  - banner [ref=f89e2]:
+    - generic [ref=f89e3]:
+      - link "Глобал Фитнес — главная" [ref=f89e4] [cursor=pointer]:
+        - /url: index.html
+        - generic [ref=f89e5]: ГЛОБАЛ
+        - generic [ref=f89e6]: ФИТНЕС
+      - navigation "Основная навигация" [ref=f89e7]:
+        - link "Главная" [ref=f89e8] [cursor=pointer]:
+          - /url: index.html
+        - link "Абонемент" [ref=f89e9] [cursor=pointer]:
+          - /url: membership.html
+        - link "Тренеры" [ref=f89e10] [cursor=pointer]:
+          - /url: trainers.html
+        - link "Контакты" [ref=f89e11] [cursor=pointer]:
+          - /url: contacts.html
+      - generic [ref=f89e12]:
+        - link "Уведомления" [ref=f89e13] [cursor=pointer]:
+          - /url: home-authenticated.html#notifications
+        - link "Личный кабинет Марии" [ref=f89e15] [cursor=pointer]:
+          - /url: profile/index.html
+          - generic [ref=f89e16]: Мария
+      - button "Открыть меню" [ref=f89e17]
+  - main [ref=f89e18]:
+    - heading "Контакты" [level=1] [ref=f89e21]
+    - generic [ref=f89e23]:
+      - generic [ref=f89e24]:
+        - article [ref=f89e25]:
+          - heading "Номер телефона:" [level=2] [ref=f89e26]
+          - paragraph [ref=f89e27]: +7 382 225-67-84
+          - paragraph [ref=f89e28]: +7 (913) 848-35-59
+        - article [ref=f89e29]:
+          - generic [ref=f89e30]:
+            - heading "Отзывы" [level=2] [ref=f89e31]
+            - generic [aria-hidden] [ref=f89e32]: ›
+          - generic [ref=f89e33]:
+            - strong [ref=f89e34]: 4,7
+            - img "4,7 из 5" [ref=f89e35]
+        - article [ref=f89e36]:
+          - heading "Время работы:" [level=2] [ref=f89e37]
+          - paragraph [ref=f89e38]: ПН-ПТ 7:30-22:30
+          - paragraph [ref=f89e39]: ВС-СБ 9:00-20:00
+        - generic [ref=f89e40]:
+          - generic [ref=f89e41]:
+            - heading "Посещаемость" [level=2] [ref=f89e42]
+            - generic [ref=f89e43]:
+              - strong [ref=f89e44]: 19:00
+              - text: Обычно нормальная загруженность
+          - generic [aria-hidden] [ref=f89e45]:
+            - generic [ref=f89e46]: ПН
+            - generic [ref=f89e47]: ВТ
+            - generic [ref=f89e48]: СР
+            - generic [ref=f89e49]: ЧТ
+            - generic [ref=f89e50]: ПТ
+            - generic [ref=f89e51]: СБ
+            - generic [ref=f89e52]: ВС
+          - img "График посещаемости по часам" [ref=f89e53]
+          - generic [aria-hidden] [ref=f89e70]:
+            - generic [ref=f89e71]: "9"
+            - generic [ref=f89e72]: "12"
+            - generic [ref=f89e73]: "15"
+            - generic [ref=f89e74]: "18"
+            - generic [ref=f89e75]: "21"
+      - generic [ref=f89e76]:
+        - iframe [ref=f89e77]:
+          - generic [ref=f90e2]:
+            - generic:
+              - region "Map" [ref=f90e3]
+              - button "Map marker" [ref=f90e4]
+            - generic:
+              - generic [ref=f90e8]:
+                - button "Zoom In" [ref=f90e9] [cursor=pointer]
+                - button "Zoom Out" [ref=f90e11] [cursor=pointer]
+              - group [ref=f90e13]:
+                - generic [ref=f90e14]:
+                  - text: ©
+                  - link "OpenStreetMap contributors" [ref=f90e15] [cursor=pointer]:
+                    - /url: /copyright
+                  - text: ♥️
+                  - link "Make a Donation" [ref=f90e16] [cursor=pointer]:
+                    - /url: https://supporting.openstreetmap.org
+                  - text: .
+                  - link "Website and API terms" [ref=f90e17] [cursor=pointer]:
+                    - /url: https://wiki.osmfoundation.org/wiki/Terms_of_Use
+        - paragraph [ref=f89e78]: Ул. Трифонова, 22, Томск, Томская Область, Россия, 634050
+  - contentinfo [ref=f89e79]:
+    - generic [ref=f89e80]:
+      - generic [ref=f89e81]:
+        - heading "Готовы начать сегодня?" [level=2] [ref=f89e82]
+        - generic [ref=f89e83]:
+          - link "Записаться" [ref=f89e84] [cursor=pointer]:
+            - /url: index.html#booking
+          - link "Контакты" [ref=f89e85] [cursor=pointer]:
+            - /url: contacts.html
+      - generic [ref=f89e86]:
+        - link "Глобал фитнес" [ref=f89e87] [cursor=pointer]:
+          - /url: index.html
+          - generic [ref=f89e88]: ГЛОБАЛФИТНЕС
+        - paragraph [ref=f89e89]: "ИП Логутов Николай НиколаевичИНН: 700203780500"
+        - navigation "Ссылки сайта" [ref=f89e90]:
+          - link "Главная" [ref=f89e91] [cursor=pointer]:
+            - /url: index.html
+          - link "Клубные карты" [ref=f89e92] [cursor=pointer]:
+            - /url: membership.html
+          - link "Тренеры" [ref=f89e93] [cursor=pointer]:
+            - /url: trainers.html
+          - link "Контакты" [ref=f89e94] [cursor=pointer]:
+            - /url: contacts.html
+        - paragraph [ref=f89e95]: Политика конфиденциальностиПользовательское соглашение
+        - generic [ref=f89e96]:
+          - strong [ref=f89e97]: Напишите нам!
+          - link "+7 (913) 848-35-59" [ref=f89e98] [cursor=pointer]:
+            - /url: tel:+79138483559
+          - generic [ref=f89e99]:
+            - link "Telegram" [ref=f89e100] [cursor=pointer]:
+              - /url: "#telegram"
+            - link "WhatsApp" [ref=f89e101] [cursor=pointer]:
+              - /url: "#whatsapp"
+            - link "ВКонтакте" [ref=f89e102] [cursor=pointer]:
+              - /url: "#vk"
+  - complementary [aria-hidden] [ref=f89e103]:
+    - button [ref=f89e104]: ×
+    - generic [ref=f89e105]:
+      - link [ref=f89e106] [cursor=pointer]:
+        - /url: profile/index.html
+        - generic [ref=f89e107]:
+          - strong [ref=f89e108]: Мария
+          - text: Вы с нами уже год!
+      - navigation [ref=f89e109]:
+        - link [ref=f89e110] [cursor=pointer]:
+          - /url: profile/visit-history.html
+          - text: История посещений
+        - link [ref=f89e111] [cursor=pointer]:
+          - /url: profile/index.html
+          - text: Профиль
+        - link [ref=f89e112] [cursor=pointer]:
+          - /url: profile/settings.html
+          - text: Настройки
+      - navigation [ref=f89e113]:
+        - link [ref=f89e114] [cursor=pointer]:
+          - /url: index.html
+          - text: Главная
+        - link [ref=f89e115] [cursor=pointer]:
+          - /url: membership.html
+          - text: Абонемент
+        - link [ref=f89e116] [cursor=pointer]:
+          - /url: trainers.html
+          - text: Тренеры
+        - link [ref=f89e117] [cursor=pointer]:
+          - /url: contacts.html
+          - text: Контакты

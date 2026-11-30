@@ -1,0 +1,275 @@
+/* ===== Profile dashboard ===== */
+
+.page--profile .profile-area {
+    padding: 39px 0 151px;
+}
+
+.page--profile .profile-heading {
+    margin: 0 0 40px;
+    color: #000;
+    font-size: 40px;
+    font-weight: 500;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.page--profile .profile-layout {
+    grid-template-columns: 293px minmax(0, 1fr);
+    align-items: start;
+    gap: 20px;
+}
+
+.page--profile .profile-sidebar {
+    min-height: 644px;
+    padding: 23px 20px;
+    border-radius: 20px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.08);
+}
+
+.page--profile .profile-sidebar__user {
+    gap: 20px;
+    padding: 0 0 22px;
+}
+
+.page--profile .profile-sidebar__user img {
+    width: 77px;
+    height: 77px;
+}
+
+.page--profile .profile-sidebar__user strong {
+    color: #000;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.page--profile .profile-sidebar__user small {
+    color: #3f3f3f;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.page--profile .profile-sidebar__nav {
+    gap: 20px;
+    padding-top: 20px;
+}
+
+.page--profile .profile-sidebar__nav a,
+.page--profile .profile-sidebar__logout {
+    display: flex;
+    min-height: 50px;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 16px;
+    border-radius: 10px;
+    color: #000;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.page--profile .profile-sidebar__nav a:focus-visible,
+.page--profile .profile-sidebar__logout:focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+}
+
+@media (hover: hover) {
+    .page--profile .profile-sidebar__nav a:hover,
+    .page--profile .profile-sidebar__logout:hover {
+        background: var(--color-accent-soft);
+    }
+}
+
+.page--profile .profile-sidebar__nav a img,
+.page--profile .profile-sidebar__logout img {
+    width: 23px;
+    height: 23px;
+    flex: 0 0 23px;
+    object-fit: contain;
+}
+
+.page--profile .profile-sidebar__nav a.is-active {
+    background: var(--color-accent-soft);
+}
+
+.page--profile .profile-sidebar__logout {
+    margin-top: auto;
+    border-top: 1px solid rgba(0, 0, 0, 0.25);
+    border-radius: 0;
+}
+
+.page--profile .profile-dashboard {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: 299px 325px;
+    gap: 20px;
+}
+
+.page--profile .profile-identity,
+.page--profile .invite-card,
+.page--profile .profile-event {
+    padding: 45px 40px;
+    border-radius: 20px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.08);
+}
+
+.page--profile .profile-identity {
+    gap: 40px;
+}
+
+.page--profile .profile-identity__avatar {
+    width: 210px;
+    height: 210px;
+    border-radius: 50%;
+}
+
+.page--profile .profile-identity__details {
+    display: block;
+    min-width: 0;
+    color: #000;
+}
+
+.page--profile .profile-identity__details > strong,
+.page--profile .profile-identity__details > span {
+    display: block;
+    color: #000;
+    font-size: 24px;
+    line-height: normal;
+}
+
+.page--profile .profile-identity__details > strong {
+    font-weight: 500;
+}
+
+.page--profile .profile-identity__details > span {
+    margin-top: 3px;
+    font-weight: 400;
+}
+
+.page--profile .achievement-list {
+    gap: 20px;
+    margin-top: 33px;
+}
+
+.page--profile .achievement-list img {
+    width: 121px;
+    height: 121px;
+    object-fit: contain;
+}
+
+.page--profile .invite-card {
+    background: var(--color-accent-soft);
+}
+
+.page--profile .invite-card h2,
+.page--profile .profile-event h2 {
+    margin: 0 0 10px;
+    color: #000;
+    font-size: 24px;
+    font-weight: 500;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.page--profile .invite-card p {
+    max-width: 450px;
+    margin: 0;
+    color: #000;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.page--profile .invite-card__code {
+    display: grid;
+    gap: 12px;
+    margin-top: 28px;
+    color: #000;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.page--profile .invite-card__code > div {
+    display: flex;
+    min-height: 68px;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 28px 12px 34px;
+    border-radius: 34px;
+    color: #929292;
+    background: rgba(0, 0, 0, 0.1);
+    font-size: 24px;
+}
+
+.page--profile .invite-card__code button {
+    display: grid;
+    width: 44px;
+    height: 44px;
+    place-items: center;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: transparent;
+}
+
+.page--profile .invite-card__code button:focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+}
+
+.page--profile .invite-card__code button img {
+    width: 26px;
+    height: 26px;
+}
+
+.page--profile .profile-event {
+    padding: 33px 40px 26px;
+    background: var(--color-card-blue);
+}
+
+.page--profile .profile-event h2 {
+    margin-bottom: 18px;
+}
+
+.page--profile .profile-event p {
+    max-width: 520px;
+    margin: 0 0 10px;
+    color: #000;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.page--profile .profile-event p strong {
+    font-weight: 500;
+}
+
+.page--profile .profile-event > span {
+    margin-top: 32px;
+    color: #000;
+    font-size: 24px;
+    font-weight: 500;
+    line-height: normal;
+}
+
+.profile-decoration-wrap {
+    position: relative;
+    min-width: 0;
+    min-height: 0;
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+.profile-decoration__image {
+    position: absolute;
+    right: -6.72%;
+    bottom: -24.3%;
+    width: 111.3%;
+    max-width: none;
+    height: auto;
+    transform: scaleX(-1);
+}
+
+

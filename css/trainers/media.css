@@ -1,0 +1,178 @@
+@media (max-width: 900px) {
+    .trainer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .trainer-card {
+        min-height: 320px;
+    }
+
+    .trainer-card img {
+        height: 290px;
+    }
+}
+
+@media (max-width: 560px) {
+    .trainer-card {
+        min-height: 0;
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .trainer-card img {
+        height: 320px;
+        grid-column: 1;
+        grid-row: 1;
+    }
+
+    .trainer-card h2,
+    .trainer-card p,
+    .trainer-card .text-link {
+        grid-column: 1;
+    }
+
+    .page--trainers .trainer-review-section .reviews-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .page--trainers .trainer-review-section .review-card {
+        grid-column: auto;
+        height: 260px;
+    }
+
+    .page--trainers .trainer-review-section .review-card__body {
+        -webkit-line-clamp: 4;
+    }
+
+    .page--trainers .trainer-review-section .review-card__summary img {
+        width: 80px;
+        height: 80px;
+        flex-basis: 80px;
+    }
+    .page--trainers .page-intro h1 {
+        margin: 0 !important;
+    }
+    .trainer-review-card {
+        height: auto;
+        padding: 16px 14px;
+        border-radius: 20px;
+    }
+    .trainer-review-card::after {
+        height: 45px;
+    }
+    .trainer-review-card__header {
+        gap: 15px;
+        margin-bottom: 17px;
+    }
+    .trainer-review-card__name {
+        font-size: 16px;
+    }
+    .trainer-review-card__date{
+        font-size: 14px;
+    }
+    .trainer-review-card__identity{
+        gap: 1px;
+    }
+    .trainer-review-card__avatar{
+        width: 40px;
+        height: 40px;
+    }
+    .trainer-review-card__expand{
+        width: 20px;
+        height: 8px;
+    }
+    .trainer-review-card__preview, .trainer-review-card__text{
+        font-size: 15px;
+    }
+    .page--trainers {
+        background: none;
+    }
+}
+
+@media (min-width: 761px) and (max-width: 1200px) {
+    .page--trainers .trainer-card {
+        height: auto;
+        min-height: 360px;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        grid-template-rows: 54px minmax(0, 1fr) 40px;
+        gap: 8px 12px;
+        padding: 10px;
+    }
+
+    .page--trainers .trainer-card img {
+        height: 320px;
+    }
+
+    .page--trainers .trainer-card h2 {
+        font-size: 21px;
+    }
+
+    .page--trainers .trainer-card p {
+        font-size: 16px;
+    }
+
+    .page--trainers .trainer-card .text-link {
+        min-height: 40px;
+        font-size: 14px;
+    }
+}
+
+@media (min-width: 761px) and (max-width: 1600px) {
+    .page--trainers .trainer-review-section .reviews-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .page--trainers .trainer-review-section .review-card {
+        grid-column: auto;
+    }
+
+    .page--trainers .trainer-review-section .review-card__summary img {
+        width: 80px;
+        height: 80px;
+        flex-basis: 80px;
+    }
+}
+
+@media (max-width: 760px) {
+    .modal--booking-user .modal__dialog--booking {
+        min-height: 0;
+    }
+
+    .booking-form--user {
+        min-height: 0;
+    }
+
+    .booking-form--user .booking-time {
+        display: block;
+    }
+
+    .booking-form--user .booking-form__submit {
+        margin-top: 16px;
+    }
+    .page--profile {
+        background:
+                radial-gradient(ellipse at 85% 20%, rgba(157, 204, 239, 0.48), transparent 30%),
+                radial-gradient(ellipse at 13% 45%, rgba(157, 204, 239, 0.48), transparent 36%),
+                radial-gradient(ellipse at 86% 40%, rgba(255, 138, 42, 0.48), transparent 36%),
+                var(--color-white);
+    }
+    .modal {
+        padding: 16px;
+    }
+
+    .modal__dialog--booking {
+        min-height: 0;
+        max-height: calc(100vh - 32px);
+        padding: 32px 22px 24px;
+    }
+
+    .modal__dialog--booking > h2 {
+        padding-right: 24px;
+        font-size: 25px;
+        text-align: left;
+    }
+
+    .booking-form {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+}

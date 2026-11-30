@@ -1,0 +1,66 @@
+- generic [active] [ref=f339e1]:
+  - banner [ref=f339e2]:
+    - generic [ref=f339e3]:
+      - link "Глобал Фитнес — главная" [ref=f339e4] [cursor=pointer]:
+        - /url: ../index.html
+        - text: ГЛОБАЛ ФИТНЕС
+      - link "Войти" [ref=f339e6] [cursor=pointer]:
+        - /url: ../auth/login.html
+  - main [ref=f339e7]:
+    - generic [ref=f339e8]:
+      - heading "Подтверждение почты" [level=1] [ref=f339e9]
+      - paragraph [ref=f339e10]: Мы отправили код на вашу почту
+      - generic [ref=f339e11]:
+        - generic [ref=f339e12]:
+          - text: Введите код из письма
+          - group "Код из письма" [ref=f339e13]:
+            - textbox "Цифра 1" [ref=f339e14]
+            - textbox "Цифра 2" [ref=f339e15]
+            - textbox "Цифра 3" [ref=f339e16]
+            - textbox "Цифра 4" [ref=f339e17]
+            - textbox "Цифра 5" [ref=f339e18]
+            - textbox "Цифра 6" [ref=f339e19]
+        - button "Подтвердить" [ref=f339e20] [cursor=pointer]
+      - paragraph [ref=f339e21]:
+        - text: Письмо не пришло?
+        - link "Отправить повторно" [ref=f339e22] [cursor=pointer]:
+          - /url: "#resend"
+  - contentinfo [ref=f339e23]:
+    - generic [ref=f339e24]:
+      - generic [ref=f339e25]:
+        - heading "Готовы начать сегодня?" [level=2] [ref=f339e26]
+        - generic [ref=f339e27]:
+          - link "Записаться" [ref=f339e28] [cursor=pointer]:
+            - /url: ../index.html#booking
+          - link "Контакты" [ref=f339e29] [cursor=pointer]:
+            - /url: ../contacts.html
+      - generic [ref=f339e30]:
+        - link "Глобал фитнес" [ref=f339e31] [cursor=pointer]:
+          - /url: ../index.html
+          - generic [ref=f339e32]: ГЛОБАЛФИТНЕС
+        - paragraph [ref=f339e33]: "ИП Погутов НиколайНиколаевичИНН: 700203780500"
+        - navigation "Ссылки сайта" [ref=f339e34]:
+          - link "Главная" [ref=f339e35] [cursor=pointer]:
+            - /url: ../index.html
+          - link "Клубные карты" [ref=f339e36] [cursor=pointer]:
+            - /url: ../membership.html
+          - link "Тренеры" [ref=f339e37] [cursor=pointer]:
+            - /url: ../trainers.html
+          - link "Контакты" [ref=f339e38] [cursor=pointer]:
+            - /url: ../contacts.html
+        - paragraph [ref=f339e39]:
+          - link "Политика конфиденциальности" [ref=f339e40] [cursor=pointer]:
+            - /url: "#privacy"
+          - link "Пользовательское соглашение" [ref=f339e41] [cursor=pointer]:
+            - /url: "#agreement"
+        - generic [ref=f339e42]:
+          - strong [ref=f339e43]: Напишите нам!
+          - link "+7 (913) 848-35-59" [ref=f339e44] [cursor=pointer]:
+            - /url: tel:+79138483559
+          - generic [ref=f339e45]:
+            - link "Telegram" [ref=f339e46] [cursor=pointer]:
+              - /url: "#telegram"
+            - link "WhatsApp" [ref=f339e47] [cursor=pointer]:
+              - /url: "#whatsapp"
+            - link "ВКонтакте" [ref=f339e48] [cursor=pointer]:
+              - /url: "#vk"

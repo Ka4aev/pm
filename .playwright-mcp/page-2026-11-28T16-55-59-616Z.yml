@@ -1,0 +1,87 @@
+- generic [active] [ref=f770e1]:
+  - banner [ref=f770e2]:
+    - generic [ref=f770e3]:
+      - link "Глобал Фитнес — главная" [ref=f770e4] [cursor=pointer]:
+        - /url: ../home-authenticated.html
+        - generic [ref=f770e5]: ГЛОБАЛ
+        - generic [ref=f770e6]: ФИТНЕС
+      - generic [ref=f770e7]:
+        - link "Уведомления" [ref=f770e8] [cursor=pointer]:
+          - /url: "#notifications"
+        - link [ref=f770e9] [cursor=pointer]:
+          - /url: index.html
+  - main [ref=f770e10]:
+    - generic [ref=f770e12]:
+      - heading "Профиль" [level=1] [ref=f770e13]
+      - generic [ref=f770e14]:
+        - generic [ref=f770e15]:
+          - generic [ref=f770e16]:
+            - generic [ref=f770e17]:
+              - strong [ref=f770e18]: Мария Милютина
+              - generic [ref=f770e19]: "id: 8923452"
+            - generic [ref=f770e20]:
+              - img "Медаль" [ref=f770e21]
+              - img "Кубок" [ref=f770e22]
+          - generic [ref=f770e23]:
+            - text: Имя
+            - textbox "Имя" [ref=f770e24]: Мария
+          - generic [ref=f770e25]:
+            - text: Фамилия
+            - textbox "Фамилия" [ref=f770e26]: Милютина
+          - button "Сохранить" [ref=f770e27] [cursor=pointer]
+        - region "Настройки отображения и уведомлений" [ref=f770e28]:
+          - heading "Настройки отображения и уведомлений" [level=2] [ref=f770e29]
+          - button "Смотреть все" [ref=f770e31] [cursor=pointer]
+          - heading "Значки" [level=3] [ref=f770e32]
+          - generic [ref=f770e33]:
+            - checkbox "Показывать только новые значки" [ref=f770e34]
+            - text: Показывать только новые значки
+          - generic [ref=f770e35]:
+            - checkbox "Скрыть значки в профиле" [ref=f770e36]
+            - text: Скрыть значки в профиле
+          - heading "Уведомления" [level=3] [ref=f770e37]
+          - generic [ref=f770e38]:
+            - checkbox "Уведомлять меня о предстоящих записях" [ref=f770e39]
+            - text: Уведомлять меня о предстоящих записях
+          - generic [ref=f770e40]:
+            - checkbox "Уведомлять меня о событиях клуба" [ref=f770e41]
+            - text: Уведомлять меня о событиях клуба
+  - contentinfo [ref=f770e42]:
+    - generic [ref=f770e43]:
+      - generic [ref=f770e44]:
+        - heading "Готовы начать сегодня?" [level=2] [ref=f770e45]
+        - generic [ref=f770e46]:
+          - link "Записаться" [ref=f770e47] [cursor=pointer]:
+            - /url: ../home-authenticated.html#booking
+          - link "Контакты" [ref=f770e48] [cursor=pointer]:
+            - /url: contacts.html
+      - generic [ref=f770e49]:
+        - link "Глобал фитнес" [ref=f770e50] [cursor=pointer]:
+          - /url: index.html
+          - generic [ref=f770e51]: ГЛОБАЛФИТНЕС
+        - paragraph [ref=f770e52]: "ИП Логутов Николай НиколаевичИНН: 700203780500"
+        - navigation "Ссылки сайта" [ref=f770e53]:
+          - link "Главная" [ref=f770e54] [cursor=pointer]:
+            - /url: index.html
+          - link "Клубные карты" [ref=f770e55] [cursor=pointer]:
+            - /url: membership.html
+          - link "Тренеры" [ref=f770e56] [cursor=pointer]:
+            - /url: trainers.html
+          - link "Контакты" [ref=f770e57] [cursor=pointer]:
+            - /url: contacts.html
+        - paragraph [ref=f770e58]:
+          - link "Политика конфиденциальности" [ref=f770e59] [cursor=pointer]:
+            - /url: "#privacy"
+          - link "Пользовательское соглашение" [ref=f770e60] [cursor=pointer]:
+            - /url: "#agreement"
+        - generic [ref=f770e61]:
+          - strong [ref=f770e62]: Напишите нам!
+          - link "+7 (913) 848-35-59" [ref=f770e63] [cursor=pointer]:
+            - /url: tel:+79138483559
+          - generic [ref=f770e64]:
+            - link "Telegram" [ref=f770e65] [cursor=pointer]:
+              - /url: "#telegram"
+            - link "WhatsApp" [ref=f770e66] [cursor=pointer]:
+              - /url: "#whatsapp"
+            - link "ВКонтакте" [ref=f770e67] [cursor=pointer]:
+              - /url: "#vk"

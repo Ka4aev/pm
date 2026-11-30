@@ -1,0 +1,69 @@
+- generic [active] [ref=f45e1]:
+  - banner [ref=f45e2]:
+    - link "Глобал Фитнес — главная" [ref=f45e4] [cursor=pointer]:
+      - /url: ../index.html
+      - generic [ref=f45e5]: ГЛОБАЛ
+      - generic [ref=f45e6]: ФИТНЕС
+  - main [ref=f45e7]:
+    - generic [ref=f45e9]:
+      - heading "Профиль" [level=1] [ref=f45e10]
+      - generic [ref=f45e12]:
+        - article [ref=f45e13]:
+          - generic [ref=f45e14]:
+            - strong [ref=f45e15]: Мария Милютина
+            - generic [ref=f45e16]: "id: 8923452"
+            - generic [ref=f45e17]:
+              - img "Значок достижения" [ref=f45e18]
+              - img "Награда" [ref=f45e19]
+        - article [ref=f45e20]:
+          - heading "Пригласи друга" [level=2] [ref=f45e21]
+          - paragraph [ref=f45e22]: Получите скидку 10% на занятие за каждого друга
+          - generic [ref=f45e23]:
+            - text: "Ваш код:"
+            - generic [ref=f45e24]:
+              - text: GHJ69J0j
+              - button "Скопировать код" [ref=f45e25] [cursor=pointer]: ▢
+        - article [ref=f45e26]:
+          - heading "Событие «Первопроходец»" [level=2] [ref=f45e27]
+          - paragraph [ref=f45e28]:
+            - strong [ref=f45e29]: "Задание:"
+            - text: Посетите тренировку нового для себя направления.
+          - paragraph [ref=f45e30]:
+            - strong [ref=f45e31]: "Награда:"
+            - text: Уникальный значок в профиль + скидка 10% на следующее занятие нового направления.
+          - generic [ref=f45e32]: В процессе
+  - contentinfo [ref=f45e33]:
+    - generic [ref=f45e34]:
+      - generic [ref=f45e35]:
+        - heading "Готовы начать сегодня?" [level=2] [ref=f45e36]
+        - generic [ref=f45e37]:
+          - link "Записаться" [ref=f45e38] [cursor=pointer]:
+            - /url: ../index.html#booking
+          - link "Контакты" [ref=f45e39] [cursor=pointer]:
+            - /url: ../contacts.html
+      - generic [ref=f45e40]:
+        - link "Глобал фитнес" [ref=f45e41] [cursor=pointer]:
+          - /url: ../index.html
+          - generic [ref=f45e42]: ГЛОБАЛФИТНЕС
+        - paragraph [ref=f45e43]: "ИП Логутов Николай НиколаевичИНН: 700203780500"
+        - navigation "Ссылки сайта" [ref=f45e44]:
+          - link "Главная" [ref=f45e45] [cursor=pointer]:
+            - /url: ../index.html
+          - link "Клубные карты" [ref=f45e46] [cursor=pointer]:
+            - /url: ../membership.html
+          - link "Тренеры" [ref=f45e47] [cursor=pointer]:
+            - /url: ../trainers.html
+          - link "Контакты" [ref=f45e48] [cursor=pointer]:
+            - /url: ../contacts.html
+        - paragraph [ref=f45e49]: Политика конфиденциальностиПользовательское соглашение
+        - generic [ref=f45e50]:
+          - strong [ref=f45e51]: Напишите нам!
+          - link "+7 (913) 848-35-59" [ref=f45e52] [cursor=pointer]:
+            - /url: tel:+79138483559
+          - generic [ref=f45e53]:
+            - link "Telegram" [ref=f45e54] [cursor=pointer]:
+              - /url: "#telegram"
+            - link "WhatsApp" [ref=f45e55] [cursor=pointer]:
+              - /url: "#whatsapp"
+            - link "ВКонтакте" [ref=f45e56] [cursor=pointer]:
+              - /url: "#vk"

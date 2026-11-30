@@ -1,0 +1,75 @@
+- generic [active] [ref=f40e1]:
+  - banner [ref=f40e2]:
+    - generic [ref=f40e3]:
+      - link "Глобал Фитнес — главная" [ref=f40e4] [cursor=pointer]:
+        - /url: ../index.html
+        - text: ГЛОБАЛ ФИТНЕС
+      - link "Личный кабинет" [ref=f40e6] [cursor=pointer]:
+        - /url: ../profile/index.html
+  - main [ref=f40e7]:
+    - generic [ref=f40e9]:
+      - heading "Профиль" [level=1] [ref=f40e10]
+      - generic [ref=f40e11]:
+        - generic [ref=f40e12]:
+          - generic [ref=f40e14]:
+            - strong [ref=f40e15]: Мария Милютина
+            - generic [ref=f40e16]: "id: 8923452"
+          - generic [ref=f40e18]:
+            - text: Имя
+            - textbox "Имя" [ref=f40e19]: Мария
+          - generic [ref=f40e20]:
+            - text: Фамилия
+            - textbox "Фамилия" [ref=f40e21]: Милютина
+          - button "Сохранить" [ref=f40e22] [cursor=pointer]
+        - region "Настройки отображения и уведомлений" [ref=f40e23]:
+          - heading "Настройки отображения и уведомлений" [level=2] [ref=f40e24]
+          - button "Смотреть все" [ref=f40e26] [cursor=pointer]
+          - heading "Значки" [level=3] [ref=f40e27]
+          - generic [ref=f40e28]:
+            - checkbox "Показывать только новые значки" [ref=f40e29]
+            - text: Показывать только новые значки
+          - generic [ref=f40e30]:
+            - checkbox "Скрыть значки в профиле" [ref=f40e31]
+            - text: Скрыть значки в профиле
+          - heading "Уведомления" [level=3] [ref=f40e32]
+          - generic [ref=f40e33]:
+            - checkbox "Уведомлять меня о предстоящих записях" [ref=f40e34]
+            - text: Уведомлять меня о предстоящих записях
+          - generic [ref=f40e35]:
+            - checkbox "Уведомлять меня о событиях клуба" [ref=f40e36]
+            - text: Уведомлять меня о событиях клуба
+  - contentinfo [ref=f40e37]:
+    - generic [ref=f40e38]:
+      - generic [ref=f40e39]:
+        - heading "Готовы начать сегодня?" [level=2] [ref=f40e40]
+        - generic [ref=f40e41]:
+          - link "Записаться" [ref=f40e42] [cursor=pointer]:
+            - /url: ../index.html#booking
+          - link "Контакты" [ref=f40e43] [cursor=pointer]:
+            - /url: ../contacts.html
+      - generic [ref=f40e44]:
+        - link "Глобал фитнес" [ref=f40e45] [cursor=pointer]:
+          - /url: ../index.html
+          - generic [ref=f40e46]: ГЛОБАЛФИТНЕС
+        - paragraph [ref=f40e47]: "ИП Погутов НиколайНиколаевичИНН: 700203780500"
+        - navigation "Ссылки сайта" [ref=f40e48]:
+          - link "Главная" [ref=f40e49] [cursor=pointer]:
+            - /url: ../index.html
+          - link "Клубные карты" [ref=f40e50] [cursor=pointer]:
+            - /url: ../membership.html
+          - link "Тренеры" [ref=f40e51] [cursor=pointer]:
+            - /url: ../trainers.html
+          - link "Контакты" [ref=f40e52] [cursor=pointer]:
+            - /url: ../contacts.html
+        - paragraph [ref=f40e53]: Политика конфиденциальностиПользовательское соглашение
+        - generic [ref=f40e54]:
+          - strong [ref=f40e55]: Напишите нам!
+          - link "+7 (913) 848-35-59" [ref=f40e56] [cursor=pointer]:
+            - /url: tel:+79138483559
+          - generic [ref=f40e57]:
+            - link "Telegram" [ref=f40e58] [cursor=pointer]:
+              - /url: "#telegram"
+            - link "WhatsApp" [ref=f40e59] [cursor=pointer]:
+              - /url: "#whatsapp"
+            - link "ВКонтакте" [ref=f40e60] [cursor=pointer]:
+              - /url: "#vk"

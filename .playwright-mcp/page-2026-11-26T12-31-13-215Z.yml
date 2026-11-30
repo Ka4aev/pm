@@ -1,0 +1,48 @@
+- generic [active] [ref=f76e1]:
+  - banner [ref=f76e2]:
+    - generic [ref=f76e3]:
+      - link "Глобал Фитнес — главная" [ref=f76e4] [cursor=pointer]:
+        - /url: ../index.html
+        - text: ГЛОБАЛ ФИТНЕС
+      - navigation "Основная навигация" [ref=f76e5]:
+        - link "Главная" [ref=f76e6] [cursor=pointer]:
+          - /url: ../index.html
+        - link "Абонемент" [ref=f76e7] [cursor=pointer]:
+          - /url: ../membership.html
+        - link "Тренеры" [ref=f76e8] [cursor=pointer]:
+          - /url: ../trainers.html
+        - link "Контакты" [ref=f76e9] [cursor=pointer]:
+          - /url: ../contacts.html
+      - link "Войти" [ref=f76e11] [cursor=pointer]:
+        - /url: ../auth/login.html
+  - main [ref=f76e12]:
+    - generic [ref=f76e13]:
+      - heading "Сброс пароля" [level=1] [ref=f76e14]
+      - paragraph [ref=f76e15]: На вашу почту отправлено письмо с кодом для восстановления пароля.
+      - generic [ref=f76e16]:
+        - generic [ref=f76e17]:
+          - text: Введите код из письма
+          - group "Код из письма" [ref=f76e18]:
+            - textbox "Цифра 1" [ref=f76e19]
+            - textbox "Цифра 2" [ref=f76e20]
+            - textbox "Цифра 3" [ref=f76e21]
+            - textbox "Цифра 4" [ref=f76e22]
+            - textbox "Цифра 5" [ref=f76e23]
+            - textbox "Цифра 6" [ref=f76e24]
+        - button "Подтвердить" [ref=f76e25] [cursor=pointer]
+        - paragraph [ref=f76e26]:
+          - text: Не пришёл код?
+          - link "Отправить снова" [ref=f76e27] [cursor=pointer]:
+            - /url: "#resend"
+          - text: (0:59)
+        - paragraph [ref=f76e28]:
+          - link "Вернуться ко входу" [ref=f76e29] [cursor=pointer]:
+            - /url: login.html
+  - contentinfo [ref=f76e30]:
+    - generic [ref=f76e31]:
+      - link "Глобал Фитнес — главная" [ref=f76e32] [cursor=pointer]:
+        - /url: ../index.html
+        - text: ГЛОБАЛ ФИТНЕС
+      - paragraph [ref=f76e33]: © 2026 Global Fitness
+      - link "Контакты" [ref=f76e34] [cursor=pointer]:
+        - /url: ../contacts.html

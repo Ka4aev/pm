@@ -1,0 +1,69 @@
+- generic [active] [ref=f108e1]:
+  - banner [ref=f108e2]:
+    - generic [ref=f108e3]:
+      - link "Глобал Фитнес — главная" [ref=f108e4] [cursor=pointer]:
+        - /url: ../index.html
+        - text: ГЛОБАЛ ФИТНЕС
+      - navigation "Основная навигация" [ref=f108e5]:
+        - link "Главная" [ref=f108e6] [cursor=pointer]:
+          - /url: ../index.html
+        - link "Абонемент" [ref=f108e7] [cursor=pointer]:
+          - /url: ../membership.html
+        - link "Тренеры" [ref=f108e8] [cursor=pointer]:
+          - /url: ../trainers.html
+        - link "Контакты" [ref=f108e9] [cursor=pointer]:
+          - /url: ../contacts.html
+      - link "Личный кабинет" [ref=f108e11] [cursor=pointer]:
+        - /url: ../profile/index.html
+  - main [ref=f108e12]:
+    - generic [ref=f108e14]:
+      - heading "Профиль" [level=1] [ref=f108e15]
+      - generic [ref=f108e16]:
+        - complementary [ref=f108e17]:
+          - generic [ref=f108e19]:
+            - strong [ref=f108e20]: Мария
+            - generic [ref=f108e21]: Вы с нами уже год!
+          - navigation "Навигация кабинета" [ref=f108e22]:
+            - link "♙ Профиль" [ref=f108e23] [cursor=pointer]:
+              - /url: index.html
+            - link "☆ Мой абонемент" [ref=f108e24] [cursor=pointer]:
+              - /url: my-membership.html
+            - link "◷ История посещений" [ref=f108e25] [cursor=pointer]:
+              - /url: visit-history.html
+            - link "⚙ Настройки" [ref=f108e26] [cursor=pointer]:
+              - /url: settings.html
+          - link "⇥ Выйти" [ref=f108e27] [cursor=pointer]:
+            - /url: ../auth/login.html
+        - generic [ref=f108e28]:
+          - article [ref=f108e29]:
+            - generic [ref=f108e30]:
+              - strong [ref=f108e31]: Мария Милютина
+              - generic [ref=f108e32]: "id: 8923452"
+              - generic [ref=f108e33]:
+                - img "Значок достижения" [ref=f108e34]
+                - img "Награда" [ref=f108e35]
+          - article [ref=f108e36]:
+            - heading "Пригласи друга" [level=2] [ref=f108e37]
+            - paragraph [ref=f108e38]: Получите скидку 10% на занятие за каждого друга
+            - generic [ref=f108e39]:
+              - text: "Ваш код:"
+              - generic [ref=f108e40]:
+                - text: GHJ69J0j
+                - button "Скопировать код" [ref=f108e41] [cursor=pointer]: ▢
+          - article [ref=f108e42]:
+            - heading "Событие «Первопроходец»" [level=2] [ref=f108e43]
+            - paragraph [ref=f108e44]:
+              - strong [ref=f108e45]: "Задание:"
+              - text: Посетите тренировку нового для себя направления.
+            - paragraph [ref=f108e46]:
+              - strong [ref=f108e47]: "Награда:"
+              - text: Уникальный значок в профиль + скидка 10% на следующее занятие нового направления.
+            - generic [ref=f108e48]: В процессе
+  - contentinfo [ref=f108e49]:
+    - generic [ref=f108e50]:
+      - link "Глобал Фитнес — главная" [ref=f108e51] [cursor=pointer]:
+        - /url: ../index.html
+        - text: ГЛОБАЛ ФИТНЕС
+      - paragraph [ref=f108e52]: © 2026 Global Fitness
+      - link "Контакты" [ref=f108e53] [cursor=pointer]:
+        - /url: ../contacts.html

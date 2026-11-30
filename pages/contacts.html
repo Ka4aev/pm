@@ -1,0 +1,666 @@
+<!doctype html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta name="theme-color" content="#202020" />
+        <title>Контакты — Global Fitness</title>
+        <link rel="stylesheet" href="../css/main.css" />
+        <link rel="stylesheet" href="../css/contacts/main.css" />
+        <link rel="stylesheet" href="../css/contacts/media.css" />
+        <link rel="stylesheet" href="../css/mobile.css" />
+        <link rel="stylesheet" href="../css/footer.css" />
+        <link rel="stylesheet" href="../css/header.css" />
+        <link rel="stylesheet" href="../css/button.css" />
+        <link rel="stylesheet" href="../css/notifications.css" />
+    </head>
+    <body class="page page--contacts page--authenticated">
+        <header class="site-header">
+            <div class="container site-header__inner">
+                <a
+                    class="brand"
+                    href="home-authenticated.html"
+                    aria-label="Глобал Фитнес — главная"
+                >
+                    <span>ГЛОБАЛ</span> <span class="brand__accent">ФИТНЕС</span>
+                </a>
+                <nav class="site-nav" aria-label="Основная навигация">
+                    <a href="index.html">Главная</a>
+                    <a href="membership.html">Абонемент</a>
+                    <a href="trainers.html">Тренеры</a>
+                    <a href="contacts.html">Контакты</a>
+                </nav>
+                <div class="site-header__actions site-header__actions--with-drawer">
+                    <a
+                        class="site-header__notification"
+                        href="#notifications"
+                        aria-label="Уведомления"
+                    >
+                        <img class="site-header__bell" src="../icons/ring.svg" alt="" />
+                    </a>
+                    <a class="profile-menu__link" href="profile/index.html">
+                        <img src="../images/menu/maria-avatar.png" alt="" />
+                        <span>Мария</span>
+                    </a>
+                    <a
+                        class="mobile-menu-trigger"
+                        id="mobile-menu-trigger"
+                        href="#mobile-navigation"
+                        aria-label="Открыть меню"
+                        aria-controls="mobile-navigation"
+                    >
+                        <span class="mobile-menu-trigger__icon" aria-hidden="true"></span>
+                    </a>
+                </div>
+            </div>
+        </header>
+        <aside
+            class="mobile-menu--drawer"
+            id="mobile-navigation"
+            aria-label="Мобильное меню"
+            tabindex="-1"
+        >
+            <a
+                class="mobile-menu__shade"
+                href="#mobile-menu-trigger"
+                aria-label="Закрыть меню"
+                tabindex="-1"
+            ></a>
+            <div class="mobile-menu__panel">
+
+                <div class="mobile-menu__identity">
+                    <a
+                        class="mobile-menu__notification"
+                        href="#mobile-notifications"
+                        aria-label="Уведомления"
+                    >
+                        <img src="../icons/ring.svg" alt="" width="25" height="25" />
+                    </a>
+                    <a class="mobile-menu__user" href="profile/index.html">
+                        <img src="../images/menu/maria-avatar.png" alt="" width="40" height="40" />
+                        <span><strong>Мария</strong><small>Вы с нами уже год!</small></span>
+                    </a>
+                </div>
+                <nav class="mobile-menu__account" aria-label="Навигация личного кабинета">
+                    <a href="profile/index.html">
+                        <img src="../icons/user-profile.svg" alt="" width="22" height="22" />
+                        Профиль
+                    </a>
+                    <a href="profile/my-membership.html">
+                        <img src="../icons/star-profile.svg" alt="" width="23" height="23" />
+                        Мой абонемент
+                    </a>
+                    <a href="profile/visit-history.html">
+                        <img src="../icons/time-profile.svg" alt="" width="23" height="23" />
+                        История посещений
+                    </a>
+                    <a href="profile/settings.html">
+                        <img src="../icons/setting-profile.svg" alt="" width="23" height="23" />
+                        Настройки
+                    </a>
+                </nav>
+                <nav class="mobile-menu__links" aria-label="Основная навигация">
+                    <a href="home-authenticated.html">Главная</a>
+                    <a href="membership.html">Абонемент</a>
+                    <a href="trainers.html">Тренеры</a>
+                    <a href="contacts.html" aria-current="page">Контакты</a>
+                </nav>
+                <a class="mobile-menu__logout" href="index.html">
+                    <img src="../icons/exit-profile.svg" alt="" width="21" height="21" />
+                    Выйти
+                </a>
+            </div>
+        </aside>
+        <main class="page-main">
+            <section class="page-intro">
+                <div class="container">
+                    <p class="eyebrow">Будем рады видеть вас</p>
+                    <h1>Контакты</h1>
+                </div>
+            </section>
+            <section class="section">
+                <div class="container contacts-grid">
+                    <div class="contacts-details">
+                        <article class="contacts-details__item">
+                            <h2>Номер телефона:</h2>
+                            <p>+7 382 225-67-84</p>
+                            <p>+7 (913) 848-35-59</p>
+                        </article>
+                        <article class="contacts-rating">
+                            <a
+                                class="contacts-rating__reviews-link"
+                                href="home-authenticated.html#reviews"
+                                aria-label="Перейти к отзывам на главной странице"
+                            >
+                                <h2>Отзывы</h2>
+                                <img
+                                    class="contacts-rating__arrow"
+                                    src="../icons/arrow-contact.svg"
+                                    alt=""
+                                    width="12"
+                                    height="24"
+                                />
+                            </a>
+                            <div class="contacts-rating__score">
+                                <strong>4,7</strong>
+                                <span
+                                    class="contacts-rating__stars"
+                                    role="img"
+                                    aria-label="4,7 из 5"
+                                >
+                                    <img
+                                        src="../icons/rating-star.svg"
+                                        alt=""
+                                        width="47"
+                                        height="47"
+                                        style="display: block !important"
+                                    />
+                                    <img
+                                        src="../icons/rating-star.svg"
+                                        alt=""
+                                        width="47"
+                                        height="47"
+                                    />
+                                    <img
+                                        src="../icons/rating-star.svg"
+                                        alt=""
+                                        width="47"
+                                        height="47"
+                                    />
+                                    <img
+                                        src="../icons/rating-star.svg"
+                                        alt=""
+                                        width="47"
+                                        height="47"
+                                    />
+                                    <img
+                                        src="../icons/rating-half-star.svg"
+                                        alt=""
+                                        width="47"
+                                        height="47"
+                                    />
+                                </span>
+                            </div>
+                        </article>
+                        <article class="contacts-details__item">
+                            <h2>Время работы:</h2>
+                            <p>ПН-ПТ 7:30-22:30</p>
+                            <p>ВС-СБ 9:00-20:00</p>
+                        </article>
+                        <div class="contacts-details__spacer" aria-hidden="true"></div>
+                        <section class="contacts-traffic">
+                            <div class="contacts-traffic__heading">
+                                <h2>Посещаемость</h2>
+                                <span><strong>19:00</strong> Обычно нормальная загруженность</span>
+                            </div>
+                            <div class="contacts-traffic__days" aria-hidden="true">
+                                <span>ПН</span><span>ВТ</span><span class="is-active">СР</span
+                                ><span>ЧТ</span><span>ПТ</span><span>СБ</span><span>ВС</span>
+                            </div>
+                            <div
+                                class="contacts-traffic__chart"
+                                role="img"
+                                aria-label="График посещаемости по часам"
+                            >
+                                <span style="--bar-height: 24%"></span
+                                ><span style="--bar-height: 32%"></span
+                                ><span style="--bar-height: 38%"></span
+                                ><span style="--bar-height: 46%"></span
+                                ><span style="--bar-height: 42%"></span
+                                ><span style="--bar-height: 36%"></span
+                                ><span style="--bar-height: 28%"></span
+                                ><span style="--bar-height: 22%"></span
+                                ><span style="--bar-height: 30%"></span
+                                ><span style="--bar-height: 47%"></span
+                                ><span style="--bar-height: 58%"></span
+                                ><span style="--bar-height: 70%"></span
+                                ><span style="--bar-height: 82%"></span
+                                ><span style="--bar-height: 75%"></span
+                                ><span style="--bar-height: 64%"></span
+                                ><span style="--bar-height: 45%"></span>
+                            </div>
+                            <div class="contacts-traffic__hours" aria-hidden="true">
+                                <span>9</span><span>12</span><span>15</span><span>18</span
+                                ><span>21</span>
+                            </div>
+                        </section>
+                    </div>
+                    <div class="contacts-map">
+                        <iframe
+                            class="contacts-map__frame"
+                            title="Карта: ул. Трифонова, 22, Томск"
+                            src="https://www.openstreetmap.org/export/embed.html?bbox=84.9440%2C56.4930%2C84.9680%2C56.5060&layer=mapnik&marker=56.4995%2C84.9560"
+                            loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"
+                        ></iframe>
+                        <p class="contacts-map__caption">
+                            Ул. Трифонова, 22, Томск, Томская Область, Россия, 634050
+                        </p>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer class="site-footer" id="contacts">
+            <div class="container">
+                <div class="footer-cta">
+                    <h2>Готовы начать сегодня?</h2>
+                    <div>
+                        <a class="button" href="#booking">Записаться</a>
+                        <a class="button button--outline" href="contacts.html">Контакты</a>
+                    </div>
+                </div>
+                <div class="footer-main">
+                    <a class="brand brand--footer" href="index.html" aria-label="Глобал фитнес">
+                        <span class="brand__name">ГЛОБАЛ<br />ФИТНЕС</span>
+                    </a>
+                    <p>ИП Логутов Николай Николаевич<br />ИНН: 700203780500</p>
+                    <nav aria-label="Ссылки сайта">
+                        <a href="index.html">Главная</a>
+                        <a href="membership.html">Клубные карты</a>
+                        <a href="trainers.html">Тренеры</a>
+                        <a href="contacts.html">Контакты</a>
+                    </nav>
+                    <p>
+                        <a href="#privacy">Политика конфиденциальности</a><br /><a href="#agreement"
+                            >Пользовательское соглашение</a
+                        >
+                    </p>
+                    <div>
+                        <strong>Напишите нам!</strong>
+                        <a class="footer-phone" href="tel:+79138483559">+7 (913) 848-35-59</a>
+                        <div class="social-links">
+                            <a href="#telegram" aria-label="Telegram"
+                                ><img src="../icons/telegram.svg" alt=""
+                            /></a>
+                            <a href="#whatsapp" aria-label="WhatsApp"
+                                ><img src="../icons/whatsapp.svg" alt=""
+                            /></a>
+                            <a href="#vk" aria-label="ВКонтакте"
+                                ><img src="../icons/vk.svg" alt=""
+                            /></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <section class="modal" id="feedback" aria-labelledby="feedback-title">
+            <a class="modal__backdrop" href="#" aria-label="Закрыть"></a>
+            <div class="modal__dialog">
+                <a class="modal__close" href="#" aria-label="Закрыть">×</a>
+                <h2 id="feedback-title">Обратная связь</h2>
+                <form class="form-card">
+                    <label class="field">Ваше имя<input type="text" placeholder="Имя" /></label
+                    ><label class="field"
+                        >Телефон<input type="tel" placeholder="+7 (___) ___-__-__" /></label
+                    ><button class="button" type="submit">Отправить</button>
+                </form>
+            </div>
+        </section>
+        <section class="modal" id="booking" aria-labelledby="booking-title">
+            <a class="modal__backdrop" href="#" aria-label="Закрыть"></a>
+            <div class="modal__dialog modal__dialog--booking">
+                <a class="modal__close" href="#" aria-label="Закрыть">×</a>
+                <h2 id="booking-title">Запись на занятие</h2>
+                <form class="booking-form" action="contacts.html">
+                    <div class="booking-calendar">
+                        <h3>Выберите желаемую дату</h3>
+                        <div class="booking-calendar__weekdays" aria-hidden="true">
+                            <span>ПН</span><span>ВТ</span><span>СР</span><span>ЧТ</span
+                            ><span>ПТ</span><span>СБ</span><span>ВС</span>
+                        </div>
+                        <p class="booking-calendar__month">Ноябрь 2026</p>
+                        <div
+                            class="booking-calendar__days"
+                            role="radiogroup"
+                            aria-label="Ноябрь 2026"
+                        >
+                            <span class="booking-calendar__day booking-calendar__day--muted"
+                                >26</span
+                            ><span class="booking-calendar__day booking-calendar__day--muted"
+                                >27</span
+                            ><span class="booking-calendar__day booking-calendar__day--muted"
+                                >28</span
+                            ><span class="booking-calendar__day booking-calendar__day--muted"
+                                >29</span
+                            ><span class="booking-calendar__day booking-calendar__day--muted"
+                                >30</span
+                            ><span class="booking-calendar__day booking-calendar__day--muted"
+                                >31</span
+                            ><label class="booking-calendar__day"
+                                ><input
+                                    type="radio"
+                                    name="booking-date"
+                                    value="2026-11-01"
+                                />1</label
+                            ><label class="booking-calendar__day"
+                                ><input
+                                    type="radio"
+                                    name="booking-date"
+                                    value="2026-11-02"
+                                />2</label
+                            ><label class="booking-calendar__day"
+                                ><input
+                                    type="radio"
+                                    name="booking-date"
+                                    value="2026-11-03"
+                                />3</label
+                            ><label class="booking-calendar__day"
+                                ><input
+                                    type="radio"
+                                    name="booking-date"
+                                    value="2026-11-04"
+                                />4</label
+                            ><label class="booking-calendar__day"
+                                ><input
+                                    type="radio"
+                                    name="booking-date"
+                                    value="2026-11-05"
+                                />5</label
+                            >
+                            <label class="booking-calendar__day"
+                                ><input
+                                    type="radio"
+                                    name="booking-date"
+                                    value="2026-11-06"
+                                />6</label
+                            ><label class="booking-calendar__day"
+                                ><input
+                                    type="radio"
+                                    name="booking-date"
+                                    value="2026-11-07"
+                                />7</label
+                            ><label class="booking-calendar__day"
+                                ><input
+                                    type="radio"
+                                    name="booking-date"
+                                    value="2026-11-08"
+                                />8</label
+                            ><label class="booking-calendar__day"
+                                ><input
+                                    type="radio"
+                                    name="booking-date"
+                                    value="2026-11-09"
+                                />9</label
+                            ><label class="booking-calendar__day"
+                                ><input
+                                    type="radio"
+                                    name="booking-date"
+                                    value="2026-11-10"
+                                />10</label
+                            ><label class="booking-calendar__day"
+                                ><input
+                                    type="radio"
+                                    name="booking-date"
+                                    value="2026-11-11"
+                                />11</label
+                            ><label class="booking-calendar__day"
+                                ><input
+                                    type="radio"
+                                    name="booking-date"
+                                    value="2026-11-12"
+                                    checked
+                                />12</label
+                            >
+                            <label class="booking-calendar__day"
+                                ><input
+                                    type="radio"
+                                    name="booking-date"
+                                    value="2026-11-13"
+                                />13</label
+                            ><label class="booking-calendar__day"
+                                ><input
+                                    type="radio"
+                                    name="booking-date"
+                                    value="2026-11-14"
+                                />14</label
+                            ><label class="booking-calendar__day"
+                                ><input
+                                    type="radio"
+                                    name="booking-date"
+                                    value="2026-11-15"
+                                />15</label
+                            ><label class="booking-calendar__day"
+                                ><input
+                                    type="radio"
+                                    name="booking-date"
+                                    value="2026-11-16"
+                                />16</label
+                            ><label class="booking-calendar__day"
+                                ><input
+                                    type="radio"
+                                    name="booking-date"
+                                    value="2026-11-17"
+                                />17</label
+                            ><label class="booking-calendar__day"
+                                ><input
+                                    type="radio"
+                                    name="booking-date"
+                                    value="2026-11-18"
+                                />18</label
+                            ><label class="booking-calendar__day"
+                                ><input
+                                    type="radio"
+                                    name="booking-date"
+                                    value="2026-11-19"
+                                />19</label
+                            >
+                            <label class="booking-calendar__day"
+                                ><input
+                                    type="radio"
+                                    name="booking-date"
+                                    value="2026-11-20"
+                                />20</label
+                            ><label class="booking-calendar__day"
+                                ><input
+                                    type="radio"
+                                    name="booking-date"
+                                    value="2026-11-21"
+                                />21</label
+                            ><label class="booking-calendar__day"
+                                ><input
+                                    type="radio"
+                                    name="booking-date"
+                                    value="2026-11-22"
+                                />22</label
+                            ><label class="booking-calendar__day"
+                                ><input
+                                    type="radio"
+                                    name="booking-date"
+                                    value="2026-11-23"
+                                />23</label
+                            ><label class="booking-calendar__day"
+                                ><input
+                                    type="radio"
+                                    name="booking-date"
+                                    value="2026-11-24"
+                                />24</label
+                            ><label class="booking-calendar__day"
+                                ><input
+                                    type="radio"
+                                    name="booking-date"
+                                    value="2026-11-25"
+                                />25</label
+                            ><label class="booking-calendar__day"
+                                ><input
+                                    type="radio"
+                                    name="booking-date"
+                                    value="2026-11-26"
+                                />26</label
+                            >
+                            <label class="booking-calendar__day"
+                                ><input
+                                    type="radio"
+                                    name="booking-date"
+                                    value="2026-11-27"
+                                />27</label
+                            ><label class="booking-calendar__day"
+                                ><input
+                                    type="radio"
+                                    name="booking-date"
+                                    value="2026-11-28"
+                                />28</label
+                            ><label class="booking-calendar__day"
+                                ><input
+                                    type="radio"
+                                    name="booking-date"
+                                    value="2026-11-29"
+                                />29</label
+                            ><label class="booking-calendar__day"
+                                ><input
+                                    type="radio"
+                                    name="booking-date"
+                                    value="2026-11-30"
+                                />30</label
+                            >
+                        </div>
+                    </div>
+                    <div class="booking-time">
+                        <h3>Выберите подходящее время</h3>
+                        <div class="booking-time__slots">
+                            <label class="booking-time__slot"
+                                ><input
+                                    type="radio"
+                                    name="booking-time"
+                                    value="11:00"
+                                />11:00</label
+                            ><label class="booking-time__slot"
+                                ><input
+                                    type="radio"
+                                    name="booking-time"
+                                    value="12:00"
+                                    checked
+                                />12:00</label
+                            ><label class="booking-time__slot"
+                                ><input
+                                    type="radio"
+                                    name="booking-time"
+                                    value="13:00"
+                                />13:00</label
+                            ><label class="booking-time__slot"
+                                ><input
+                                    type="radio"
+                                    name="booking-time"
+                                    value="15:00"
+                                />15:00</label
+                            ><label class="booking-time__slot"
+                                ><input
+                                    type="radio"
+                                    name="booking-time"
+                                    value="16:00"
+                                />16:00</label
+                            ><label class="booking-time__slot"
+                                ><input
+                                    type="radio"
+                                    name="booking-time"
+                                    value="17:00"
+                                />17:00</label
+                            ><label class="booking-time__slot"
+                                ><input
+                                    type="radio"
+                                    name="booking-time"
+                                    value="18:00"
+                                />18:00</label
+                            >
+                        </div>
+                        <label class="field">Ваше имя<input type="text" placeholder="Имя" /></label>
+                        <label class="field"
+                            >Номер телефона<input type="tel" placeholder="Номер телефона"
+                        /></label>
+                        <label class="booking-form__consent"
+                            ><input class="checkbox" type="checkbox" /><span
+                                >Согласие на обработку персональных данных.</span
+                            ></label
+                        >
+                        <button class="button booking-form__submit" type="submit">
+                            Записаться
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </section>
+        <span class="notifications-return" id="mobile-notifications" tabindex="-1"></span>
+        <section
+            class="modal modal--notifications"
+            id="notifications"
+            aria-labelledby="notifications-title"
+        >
+            <a class="modal__backdrop" href="#" aria-label="Закрыть уведомления"></a>
+            <a
+                class="modal__backdrop notifications-modal__return"
+                href="#mobile-navigation"
+                aria-label="Вернуться в меню"
+                tabindex="-1"
+            ></a>
+            <div class="notifications-modal__panel" role="dialog" aria-modal="true">
+                <header class="notifications-modal__header">
+                    <h2 class="notifications-modal__title" id="notifications-title">Уведомления</h2>
+                    <a class="notifications-modal__close" href="#" aria-label="Закрыть уведомления">
+                        <img src="../icons/cross.svg" alt="" />
+                    </a>
+                    <a
+                        class="notifications-modal__close notifications-modal__return"
+                        href="#mobile-navigation"
+                        aria-label="Вернуться в меню"
+                    >
+                        <img src="../icons/cross.svg" alt="" />
+                    </a>
+                </header>
+                <div class="notifications-modal__list" tabindex="0">
+                    <article class="notification-card">
+                        <div class="notification-card__heading">
+                            <h3>Напоминание о тренировке</h3>
+                            <time datetime="2026-11-26T10:30">5 минут назад</time>
+                        </div>
+                        <p>
+                            Завтра у вас запланировано занятие: Дзямка Дарья Павловна, 11:00–12:00
+                            Растяжка, Зал №1
+                        </p>
+                    </article>
+                    <article class="notification-card">
+                        <div class="notification-card__heading">
+                            <h3>Новое событие клуба</h3>
+                            <time datetime="2026-11-26T08:35">2 часа назад</time>
+                        </div>
+                        <p>
+                            В спортивном клубе стартовало новое событие «Первопроходец». Чтобы
+                            узнать подробности перейдите в профиль или узнайте на стойке у
+                            менеджера.
+                        </p>
+                    </article>
+                    <article class="notification-card">
+                        <div class="notification-card__heading">
+                            <h3>Технические работы</h3>
+                            <time datetime="2026-11-21">5 дней назад</time>
+                        </div>
+                        <p>
+                            Уважаемые посетители! Сегодня с 23:00 до 02:00 в системе клуба будут
+                            проводиться технические работы. В это время личный кабинет и запись на
+                            занятия могут быть недоступны. Приносим извинения за временные
+                            неудобства.
+                        </p>
+                    </article>
+                    <article class="notification-card">
+                        <div class="notification-card__heading">
+                            <h3>Расписание обновлено</h3>
+                            <time datetime="2026-11-19">7 дней назад</time>
+                        </div>
+                        <p>
+                            Добавили новые занятия в вечернее расписание. Выберите удобное время и
+                            запишитесь в личном кабинете.
+                        </p>
+                    </article>
+                    <article class="notification-card">
+                        <div class="notification-card__heading">
+                            <h3>Специальное предложение</h3>
+                            <time datetime="2026-11-14">12 дней назад</time>
+                        </div>
+                        <p>
+                            Для участников клуба действует персональное предложение на продление
+                            абонемента до конца месяца.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </body>
+</html>

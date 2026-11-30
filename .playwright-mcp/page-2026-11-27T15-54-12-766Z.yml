@@ -1,0 +1,115 @@
+- generic [active] [ref=f170e1]:
+  - banner [ref=f170e2]:
+    - generic [ref=f170e3]:
+      - link "Глобал Фитнес — главная" [ref=f170e4] [cursor=pointer]:
+        - /url: index.html
+        - generic [ref=f170e5]: ГЛОБАЛ
+        - generic [ref=f170e6]: ФИТНЕС
+      - navigation "Основная навигация" [ref=f170e7]:
+        - link "Главная" [ref=f170e8] [cursor=pointer]:
+          - /url: index.html
+        - link "Абонемент" [ref=f170e9] [cursor=pointer]:
+          - /url: membership.html
+        - link "Тренеры" [ref=f170e10] [cursor=pointer]:
+          - /url: trainers.html
+        - link "Контакты" [ref=f170e11] [cursor=pointer]:
+          - /url: contacts.html
+      - generic [ref=f170e12]:
+        - link "Уведомления" [ref=f170e13] [cursor=pointer]:
+          - /url: home-authenticated.html#notifications
+        - link "Личный кабинет Марии" [ref=f170e15] [cursor=pointer]:
+          - /url: profile/index.html
+          - generic [ref=f170e16]: Мария
+  - main [ref=f170e17]:
+    - heading "Контакты" [level=1] [ref=f170e20]
+    - generic [ref=f170e22]:
+      - generic [ref=f170e23]:
+        - article [ref=f170e24]:
+          - heading "Номер телефона:" [level=2] [ref=f170e25]
+          - paragraph [ref=f170e26]: +7 382 225-67-84
+          - paragraph [ref=f170e27]: +7 (913) 848-35-59
+        - article [ref=f170e28]:
+          - generic [ref=f170e29]:
+            - heading "Отзывы" [level=2] [ref=f170e30]
+            - strong [ref=f170e31]: 4,7
+          - img "4,7 из 5" [ref=f170e32]: ★★★★☆
+        - article [ref=f170e33]:
+          - heading "Время работы:" [level=2] [ref=f170e34]
+          - paragraph [ref=f170e35]: ПН-ПТ 7:30-22:30
+          - paragraph [ref=f170e36]: ВС-СБ 9:00-20:00
+        - generic [ref=f170e38]:
+          - generic [ref=f170e39]:
+            - heading "Посещаемость" [level=2] [ref=f170e40]
+            - generic [ref=f170e41]: 19:00 Обычно нормальная загруженность
+          - generic [aria-hidden] [ref=f170e42]:
+            - generic [ref=f170e43]: ПН
+            - generic [ref=f170e44]: ВТ
+            - generic [ref=f170e45]: СР
+            - generic [ref=f170e46]: ЧТ
+            - generic [ref=f170e47]: ПТ
+            - generic [ref=f170e48]: СБ
+            - generic [ref=f170e49]: ВС
+          - img "График посещаемости по часам" [ref=f170e50]
+          - generic [aria-hidden] [ref=f170e67]:
+            - generic [ref=f170e68]: "9"
+            - generic [ref=f170e69]: "12"
+            - generic [ref=f170e70]: "15"
+            - generic [ref=f170e71]: "18"
+            - generic [ref=f170e72]: "21"
+      - generic [ref=f170e73]:
+        - iframe [ref=f170e74]:
+          - generic [ref=f171e2]:
+            - generic:
+              - region "Map" [ref=f171e3]
+              - button "Map marker" [ref=f171e4]
+            - generic:
+              - generic [ref=f171e8]:
+                - button "Zoom In" [ref=f171e9] [cursor=pointer]
+                - button "Zoom Out" [ref=f171e11] [cursor=pointer]
+              - group [ref=f171e13]:
+                - generic [ref=f171e14]:
+                  - text: ©
+                  - link "OpenStreetMap contributors" [ref=f171e15] [cursor=pointer]:
+                    - /url: /copyright
+                  - text: ♥️
+                  - link "Make a Donation" [ref=f171e16] [cursor=pointer]:
+                    - /url: https://supporting.openstreetmap.org
+                  - text: .
+                  - link "Website and API terms" [ref=f171e17] [cursor=pointer]:
+                    - /url: https://wiki.osmfoundation.org/wiki/Terms_of_Use
+        - paragraph [ref=f170e75]: Ул. Трифонова, 22, Томск, Томская Область, Россия, 634050
+  - contentinfo [ref=f170e76]:
+    - generic [ref=f170e77]:
+      - generic [ref=f170e78]:
+        - heading "Готовы начать сегодня?" [level=2] [ref=f170e79]
+        - generic [ref=f170e80]:
+          - link "Записаться" [ref=f170e81] [cursor=pointer]:
+            - /url: "#booking"
+          - link "Контакты" [ref=f170e82] [cursor=pointer]:
+            - /url: contacts.html
+      - generic [ref=f170e83]:
+        - link "Глобал фитнес" [ref=f170e84] [cursor=pointer]:
+          - /url: index.html
+          - generic [ref=f170e85]: ГЛОБАЛФИТНЕС
+        - paragraph [ref=f170e86]: "ИП Логутов НиколайНиколаевичИНН: 700203780500"
+        - navigation "Ссылки сайта" [ref=f170e87]:
+          - link "Главная" [ref=f170e88] [cursor=pointer]:
+            - /url: index.html
+          - link "Клубные карты" [ref=f170e89] [cursor=pointer]:
+            - /url: membership.html
+          - link "Тренеры" [ref=f170e90] [cursor=pointer]:
+            - /url: trainers.html
+          - link "Контакты" [ref=f170e91] [cursor=pointer]:
+            - /url: contacts.html
+        - paragraph [ref=f170e92]: Политика конфиденциальностиПользовательское соглашение
+        - generic [ref=f170e93]:
+          - strong [ref=f170e94]: Напишите нам!
+          - link "+7 (913) 848-35-59" [ref=f170e95] [cursor=pointer]:
+            - /url: tel:+79138483559
+          - generic [ref=f170e96]:
+            - link "Telegram" [ref=f170e97] [cursor=pointer]:
+              - /url: "#telegram"
+            - link "WhatsApp" [ref=f170e98] [cursor=pointer]:
+              - /url: "#whatsapp"
+            - link "ВКонтакте" [ref=f170e99] [cursor=pointer]:
+              - /url: "#vk"

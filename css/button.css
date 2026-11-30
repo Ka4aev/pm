@@ -1,0 +1,98 @@
+/*
+ * Reusable button component.
+ * Use .button for the orange variant and .button--outline for the transparent one.
+ * Size and placement belong to the component's local layout, never to its states.
+ */
+
+.button {
+  display: inline-flex;
+  min-height: 58px;
+  align-items: center;
+  justify-content: center;
+  padding: 16px 32px;
+  border: 0;
+  border-radius: 35px;
+  color: #fff;
+  background: #ff8a2a;
+  cursor: pointer;
+  font-family: Roboto, sans-serif;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  text-align: center;
+  transition:
+    background-color 160ms ease,
+    border-color 160ms ease,
+    box-shadow 160ms ease,
+    color 160ms ease;
+}
+
+.page .button:hover {
+  color: #fff;
+  background: #ffa459;
+  box-shadow: 0 4px 5px rgba(0, 0, 0, 0.1);
+  transform: none;
+}
+
+.page .button:focus-visible {
+  color: #fff;
+  background: #ff8a2a;
+  box-shadow: none;
+}
+
+.page .button:active {
+  color: #fff;
+  background: #ff7300;
+  box-shadow: none;
+}
+
+.page .button:focus-visible {
+  outline: 2px solid #000;
+  outline-offset: 3px;
+}
+
+.page .button:disabled,
+.page .button[aria-disabled="true"] {
+  color: #b0b0b0;
+  background: rgba(200, 200, 200, 0.6);
+  box-shadow: none;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+.button--outline {
+  border: 2px solid #fff;
+  color: #fff;
+  background: transparent;
+}
+
+.page .button.button--outline:hover {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.25);
+  box-shadow: none;
+}
+
+.page .button.button--outline:focus-visible {
+  color: #fff;
+  background: transparent;
+  box-shadow: none;
+}
+
+.page .button.button--outline:active {
+  border-color: #ececec;
+  color: #ececec;
+  background: transparent;
+}
+
+.page .button.button--outline:disabled,
+.page .button.button--outline[aria-disabled="true"] {
+  border-color: #b0b0b0;
+  color: #b0b0b0;
+  background: rgba(211, 211, 211, 0.43);
+}
+
+.button--small {
+  min-height: 48px;
+  padding: 12px 22px;
+  font-size: 14px;
+}

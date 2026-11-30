@@ -1,0 +1,92 @@
+- generic [active] [ref=f772e1]:
+  - banner [ref=f772e2]:
+    - generic [ref=f772e3]:
+      - link "Глобал Фитнес — главная" [ref=f772e4] [cursor=pointer]:
+        - /url: ../home-authenticated.html
+        - generic [ref=f772e5]: ГЛОБАЛ
+        - generic [ref=f772e6]: ФИТНЕС
+      - generic [ref=f772e7]:
+        - link "Уведомления" [ref=f772e8] [cursor=pointer]:
+          - /url: "#notifications"
+        - link [ref=f772e9] [cursor=pointer]:
+          - /url: index.html
+  - main [ref=f772e10]:
+    - generic [ref=f772e12]:
+      - heading "Профиль" [level=1] [ref=f772e13]
+      - generic [ref=f772e15]:
+        - heading "История посещений" [level=2] [ref=f772e16]
+        - generic [ref=f772e17]:
+          - button "Все" [ref=f772e18]
+          - button "Hot Nuts" [ref=f772e19]
+          - button "Растяжка" [ref=f772e20]
+          - button "Проблемные зоны" [ref=f772e21]
+          - button "Здоровая спина" [ref=f772e22]
+          - button "Индивидуальное занятие" [ref=f772e23]
+        - article [ref=f772e24]:
+          - strong [aria-hidden] [ref=f772e25]: ✱
+          - generic [ref=f772e26]:
+            - text: Растяжка Зал №1
+            - generic [ref=f772e27]: 16.10.2026 11:00 - 12:00
+          - generic [ref=f772e28]: Дзямка Дарья Павловна
+        - article [ref=f772e29]:
+          - strong [aria-hidden] [ref=f772e30]: ✱
+          - generic [ref=f772e31]:
+            - text: Свободное посещение
+            - generic [ref=f772e32]: 12.10.2026 11:00 - 12:00
+        - article [ref=f772e33]:
+          - strong [aria-hidden] [ref=f772e34]: ✱
+          - generic [ref=f772e35]:
+            - text: Hot Nuts Зал №1
+            - generic [ref=f772e36]: 07.09.2026 15:30 - 17:00
+          - generic [ref=f772e37]: Дзямка Дарья Павловна
+        - article [ref=f772e38]:
+          - strong [aria-hidden] [ref=f772e39]: ✱
+          - generic [ref=f772e40]:
+            - text: Свободное посещение
+            - generic [ref=f772e41]: 02.09.2026 11:00 - 12:00
+        - article [ref=f772e42]:
+          - strong [aria-hidden] [ref=f772e43]: ✱
+          - generic [ref=f772e44]:
+            - text: Индивидуальное занятие
+            - generic [ref=f772e45]: 31.08.2026 11:00 - 12:00
+          - generic [ref=f772e46]: Маслюк Богдан Олегович
+        - button "Показать еще⌄" [ref=f772e47] [cursor=pointer]
+  - contentinfo [ref=f772e48]:
+    - generic [ref=f772e49]:
+      - generic [ref=f772e50]:
+        - heading "Готовы начать сегодня?" [level=2] [ref=f772e51]
+        - generic [ref=f772e52]:
+          - link "Записаться" [ref=f772e53] [cursor=pointer]:
+            - /url: ../home-authenticated.html#booking
+          - link "Контакты" [ref=f772e54] [cursor=pointer]:
+            - /url: contacts.html
+      - generic [ref=f772e55]:
+        - link "Глобал фитнес" [ref=f772e56] [cursor=pointer]:
+          - /url: index.html
+          - generic [ref=f772e57]: ГЛОБАЛФИТНЕС
+        - paragraph [ref=f772e58]: "ИП Логутов Николай НиколаевичИНН: 700203780500"
+        - navigation "Ссылки сайта" [ref=f772e59]:
+          - link "Главная" [ref=f772e60] [cursor=pointer]:
+            - /url: index.html
+          - link "Клубные карты" [ref=f772e61] [cursor=pointer]:
+            - /url: membership.html
+          - link "Тренеры" [ref=f772e62] [cursor=pointer]:
+            - /url: trainers.html
+          - link "Контакты" [ref=f772e63] [cursor=pointer]:
+            - /url: contacts.html
+        - paragraph [ref=f772e64]:
+          - link "Политика конфиденциальности" [ref=f772e65] [cursor=pointer]:
+            - /url: "#privacy"
+          - link "Пользовательское соглашение" [ref=f772e66] [cursor=pointer]:
+            - /url: "#agreement"
+        - generic [ref=f772e67]:
+          - strong [ref=f772e68]: Напишите нам!
+          - link "+7 (913) 848-35-59" [ref=f772e69] [cursor=pointer]:
+            - /url: tel:+79138483559
+          - generic [ref=f772e70]:
+            - link "Telegram" [ref=f772e71] [cursor=pointer]:
+              - /url: "#telegram"
+            - link "WhatsApp" [ref=f772e72] [cursor=pointer]:
+              - /url: "#whatsapp"
+            - link "ВКонтакте" [ref=f772e73] [cursor=pointer]:
+              - /url: "#vk"

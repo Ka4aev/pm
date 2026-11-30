@@ -1,0 +1,39 @@
+- generic [active] [ref=f85e1]:
+  - banner [ref=f85e2]:
+    - generic [ref=f85e3]:
+      - link "Глобал Фитнес — главная" [ref=f85e4] [cursor=pointer]:
+        - /url: ../index.html
+        - text: ГЛОБАЛ ФИТНЕС
+      - navigation "Основная навигация" [ref=f85e5]:
+        - link "Главная" [ref=f85e6] [cursor=pointer]:
+          - /url: ../index.html
+        - link "Абонемент" [ref=f85e7] [cursor=pointer]:
+          - /url: ../membership.html
+        - link "Тренеры" [ref=f85e8] [cursor=pointer]:
+          - /url: ../trainers.html
+        - link "Контакты" [ref=f85e9] [cursor=pointer]:
+          - /url: ../contacts.html
+      - link "Войти" [ref=f85e11] [cursor=pointer]:
+        - /url: ../auth/login.html
+  - main [ref=f85e12]:
+    - generic [ref=f85e13]:
+      - heading "Восстановление пароля" [level=1] [ref=f85e14]
+      - paragraph [ref=f85e15]: Придумайте новый пароль для своего аккаунта.
+      - generic [ref=f85e16]:
+        - generic [ref=f85e17]:
+          - text: Новый пароль
+          - textbox "Новый пароль" [ref=f85e18]:
+            - /placeholder: Введите новый пароль
+        - generic [ref=f85e19]:
+          - text: Повторите пароль
+          - textbox "Повторите пароль" [ref=f85e20]:
+            - /placeholder: Повторите новый пароль
+        - button "Сохранить пароль" [ref=f85e21] [cursor=pointer]
+  - contentinfo [ref=f85e22]:
+    - generic [ref=f85e23]:
+      - link "Глобал Фитнес — главная" [ref=f85e24] [cursor=pointer]:
+        - /url: ../index.html
+        - text: ГЛОБАЛ ФИТНЕС
+      - paragraph [ref=f85e25]: © 2026 Global Fitness
+      - link "Контакты" [ref=f85e26] [cursor=pointer]:
+        - /url: ../contacts.html

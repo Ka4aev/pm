@@ -1,0 +1,68 @@
+@media (max-width: 1279px) {
+    .history-entry {
+        grid-template-columns: 47px minmax(0, 1fr);
+        border-radius: 20px;
+    }
+
+    .history-entry__trainer {
+        grid-column: 2;
+    }
+}
+
+@media (max-width: 767px) {
+    .history-screen {
+        gap: 16px;
+    }
+
+    .history-screen__filters {
+        gap: 8px;
+    }
+
+    .history-screen__filters button {
+        min-height: 44px;
+        padding: 8px 18px;
+        font-size: 14px;
+    }
+
+    .history-screen__panel {
+        padding: 16px;
+    }
+
+    .history-screen__heading {
+        font-size: 16px;
+    }
+
+    .history-screen__list {
+        gap: 10px;
+    }
+
+    .history-entry {
+        min-height: 74px;
+        grid-template-columns: 30px minmax(0, 1fr);
+        gap: 8px;
+        padding: 10px 14px;
+        border-radius: 14px;
+        font-size: 14px;
+    }
+
+    .history-entry__icon {
+        width: 30px;
+        height: 30px;
+    }
+
+    .history-entry__trainer {
+        display: none;
+    }
+
+    .page--visit-history .history-screen__more {
+        min-height: auto !important;
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 386px) {
+    .history-entry__fio {
+
+        width: 220px;
+    }
+}

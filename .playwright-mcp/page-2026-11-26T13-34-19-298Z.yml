@@ -1,0 +1,69 @@
+- generic [active] [ref=f189e1]:
+  - banner [ref=f189e2]:
+    - generic [ref=f189e3]:
+      - link "Глобал Фитнес — главная" [ref=f189e4] [cursor=pointer]:
+        - /url: ../index.html
+        - text: ГЛОБАЛ ФИТНЕС
+      - navigation "Основная навигация" [ref=f189e5]:
+        - link "Главная" [ref=f189e6] [cursor=pointer]:
+          - /url: ../index.html
+        - link "Абонемент" [ref=f189e7] [cursor=pointer]:
+          - /url: ../membership.html
+        - link "Тренеры" [ref=f189e8] [cursor=pointer]:
+          - /url: ../trainers.html
+        - link "Контакты" [ref=f189e9] [cursor=pointer]:
+          - /url: ../contacts.html
+      - link "Личный кабинет" [ref=f189e11] [cursor=pointer]:
+        - /url: ../profile/index.html
+  - main [ref=f189e12]:
+    - generic [ref=f189e14]:
+      - heading "Профиль" [level=1] [ref=f189e15]
+      - generic [ref=f189e16]:
+        - complementary [ref=f189e17]:
+          - generic [ref=f189e19]:
+            - strong [ref=f189e20]: Мария
+            - generic [ref=f189e21]: Вы с нами уже год!
+          - navigation "Навигация кабинета" [ref=f189e22]:
+            - link "♙ Профиль" [ref=f189e23] [cursor=pointer]:
+              - /url: index.html
+            - link "☆ Мой абонемент" [ref=f189e24] [cursor=pointer]:
+              - /url: my-membership.html
+            - link "◷ История посещений" [ref=f189e25] [cursor=pointer]:
+              - /url: visit-history.html
+            - link "⚙ Настройки" [ref=f189e26] [cursor=pointer]:
+              - /url: settings.html
+          - link "⇥ Выйти" [ref=f189e27] [cursor=pointer]:
+            - /url: ../auth/login.html
+        - generic [ref=f189e28]:
+          - article [ref=f189e29]:
+            - text: Абонемент
+            - heading "ПРОГРЕСС" [level=2] [ref=f189e30]
+            - paragraph [ref=f189e31]: Безлимит на 6 месяцев
+            - generic [ref=f189e32]:
+              - generic [ref=f189e33]: Осталось
+              - strong [ref=f189e34]: 60 дней
+          - generic [ref=f189e37]:
+            - heading "Мои записи" [level=2] [ref=f189e38]
+            - article [ref=f189e39]:
+              - strong [ref=f189e40]: ✳
+              - generic [ref=f189e41]:
+                - text: Hot Nuts Зал №1
+                - generic [ref=f189e42]: Сегодня в 15:30 - 17:00
+              - generic [ref=f189e43]: Дзямка Дарья Павловна
+            - article [ref=f189e44]:
+              - strong [ref=f189e45]: ✳
+              - generic [ref=f189e46]:
+                - text: Растяжка Зал №1
+                - generic [ref=f189e47]: 16.10.2026 11:00 - 12:00
+              - generic [ref=f189e48]: Дзямка Дарья Павловна
+            - article [ref=f189e49]:
+              - strong [ref=f189e50]: ✳
+              - generic [ref=f189e51]: Нет записи
+  - contentinfo [ref=f189e52]:
+    - generic [ref=f189e53]:
+      - link "Глобал Фитнес — главная" [ref=f189e54] [cursor=pointer]:
+        - /url: ../index.html
+        - text: ГЛОБАЛ ФИТНЕС
+      - paragraph [ref=f189e55]: © 2026 Global Fitness
+      - link "Контакты" [ref=f189e56] [cursor=pointer]:
+        - /url: ../contacts.html

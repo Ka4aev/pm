@@ -1,0 +1,126 @@
+- generic [active] [ref=f67e1]:
+  - banner [ref=f67e2]:
+    - generic [ref=f67e3]:
+      - link "Глобал Фитнес — главная" [ref=f67e4] [cursor=pointer]:
+        - /url: ../home-authenticated.html
+        - generic [ref=f67e5]: ГЛОБАЛ
+        - generic [ref=f67e6]: ФИТНЕС
+      - navigation "Основная навигация" [ref=f67e7]:
+        - link "Главная" [ref=f67e8] [cursor=pointer]:
+          - /url: ../index.html
+        - link "Абонемент" [ref=f67e9] [cursor=pointer]:
+          - /url: ../membership.html
+        - link "Тренеры" [ref=f67e10] [cursor=pointer]:
+          - /url: ../trainers.html
+        - link "Контакты" [ref=f67e11] [cursor=pointer]:
+          - /url: ../contacts.html
+      - generic [ref=f67e12]:
+        - link "Уведомления" [ref=f67e13] [cursor=pointer]:
+          - /url: "#notifications"
+        - link "Мария" [ref=f67e14] [cursor=pointer]:
+          - /url: index.html
+  - main [ref=f67e16]:
+    - generic [ref=f67e18]:
+      - heading "Профиль" [level=1] [ref=f67e19]
+      - generic [ref=f67e20]:
+        - complementary [ref=f67e21]:
+          - generic [ref=f67e23]:
+            - strong [ref=f67e24]: Мария
+            - generic [ref=f67e25]: Вы с нами уже год!
+          - navigation "Навигация кабинета" [ref=f67e26]:
+            - link "Профиль" [ref=f67e27] [cursor=pointer]:
+              - /url: index.html
+            - link "Мой абонемент" [ref=f67e29] [cursor=pointer]:
+              - /url: my-membership.html
+            - link "История посещений" [ref=f67e31] [cursor=pointer]:
+              - /url: visit-history.html
+            - link "Настройки" [ref=f67e33] [cursor=pointer]:
+              - /url: settings.html
+          - link "Выйти" [ref=f67e35] [cursor=pointer]:
+            - /url: ../auth/login.html
+        - region "История посещений" [ref=f67e37]:
+          - group "Направления занятий" [ref=f67e38]:
+            - button "Все" [ref=f67e39] [cursor=pointer]
+            - button "Hot Nuts" [ref=f67e40] [cursor=pointer]
+            - button "Растяжка" [ref=f67e41] [cursor=pointer]
+            - button "Проблемные зоны" [ref=f67e42] [cursor=pointer]
+            - button "Здоровая спина" [ref=f67e43] [cursor=pointer]
+            - button "Индивидуальное занятие" [ref=f67e44] [cursor=pointer]
+          - generic [ref=f67e45]:
+            - heading "История посещений" [level=2] [ref=f67e46]
+            - list [ref=f67e47]:
+              - listitem [ref=f67e48]:
+                - generic [ref=f67e49]:
+                  - generic [ref=f67e50]:
+                    - strong [ref=f67e51]: Растяжка
+                    - text: Зал №1
+                  - generic [ref=f67e52]:
+                    - strong [ref=f67e53]: 16.10.2026
+                    - text: 11:00 - 12:00
+                - generic [ref=f67e54]: Дзямка Дарья Павловна
+              - listitem [ref=f67e55]:
+                - generic [ref=f67e56]:
+                  - strong [ref=f67e58]: Свободное посещение
+                  - generic [ref=f67e59]:
+                    - strong [ref=f67e60]: 12.10.2026
+                    - text: 11:00 - 12:00
+              - listitem [ref=f67e61]:
+                - generic [ref=f67e62]:
+                  - generic [ref=f67e63]:
+                    - strong [ref=f67e64]: Hot Nuts
+                    - text: Зал №1
+                  - strong [ref=f67e66]: 07.09.2026 15:30 - 17:00
+                - generic [ref=f67e67]: Дзямка Дарья Павловна
+              - listitem [ref=f67e68]:
+                - generic [ref=f67e69]:
+                  - strong [ref=f67e71]: Свободное посещение
+                  - generic [ref=f67e72]:
+                    - strong [ref=f67e73]: 02.09.2026
+                    - text: 11:00 - 12:00
+              - listitem [ref=f67e74]:
+                - generic [ref=f67e75]:
+                  - strong [ref=f67e77]: Индивидуальное занятие
+                  - generic [ref=f67e78]:
+                    - strong [ref=f67e79]: 31.08.2026
+                    - text: 11:00 - 12:00
+                - generic [ref=f67e80]: Маслюк Богдан Олегович
+          - button "Показать еще" [ref=f67e81] [cursor=pointer]
+  - contentinfo [ref=f67e83]:
+    - generic [ref=f67e84]:
+      - generic [ref=f67e85]:
+        - heading "Готовы начать сегодня?" [level=2] [ref=f67e86]
+        - generic [ref=f67e87]:
+          - link "Записаться" [ref=f67e88] [cursor=pointer]:
+            - /url: ../home-authenticated.html#booking
+          - link "Контакты" [ref=f67e89] [cursor=pointer]:
+            - /url: contacts.html
+      - generic [ref=f67e90]:
+        - link "Глобал фитнес" [ref=f67e91] [cursor=pointer]:
+          - /url: index.html
+          - generic [ref=f67e92]: ГЛОБАЛФИТНЕС
+        - paragraph [ref=f67e93]: "ИП Логутов Николай НиколаевичИНН: 700203780500"
+        - navigation "Ссылки сайта" [ref=f67e94]:
+          - link "Главная" [ref=f67e95] [cursor=pointer]:
+            - /url: index.html
+          - link "Клубные карты" [ref=f67e96] [cursor=pointer]:
+            - /url: membership.html
+          - link "Тренеры" [ref=f67e97] [cursor=pointer]:
+            - /url: trainers.html
+          - link "Контакты" [ref=f67e98] [cursor=pointer]:
+            - /url: contacts.html
+        - paragraph [ref=f67e99]:
+          - link "Политика конфиденциальности" [ref=f67e100] [cursor=pointer]:
+            - /url: "#privacy"
+          - link "Пользовательское соглашение" [ref=f67e101] [cursor=pointer]:
+            - /url: "#agreement"
+        - generic [ref=f67e102]:
+          - strong [ref=f67e103]: Напишите нам!
+          - link "+7 (913) 848-35-59" [ref=f67e104] [cursor=pointer]:
+            - /url: tel:+79138483559
+          - generic [ref=f67e105]:
+            - link "Telegram" [ref=f67e106] [cursor=pointer]:
+              - /url: "#telegram"
+            - link "WhatsApp" [ref=f67e107] [cursor=pointer]:
+              - /url: "#whatsapp"
+            - link "ВКонтакте" [ref=f67e108] [cursor=pointer]:
+              - /url: "#vk"

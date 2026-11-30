@@ -1,0 +1,77 @@
+- generic [active] [ref=f403e1]:
+  - banner [ref=f403e2]:
+    - generic [ref=f403e3]:
+      - link "Глобал Фитнес — главная" [ref=f403e4] [cursor=pointer]:
+        - /url: index.html
+        - text: ГЛОБАЛ ФИТНЕС
+      - link "Войти" [ref=f403e6] [cursor=pointer]:
+        - /url: auth/login.html
+  - main [ref=f403e7]:
+    - generic [ref=f403e9]:
+      - paragraph [ref=f403e10]: Команда клуба
+      - heading "Тренеры" [level=1] [ref=f403e11]
+      - paragraph [ref=f403e12]: Профессионалы, которые помогут прийти к результату.
+    - generic [ref=f403e14]:
+      - article [ref=f403e15]:
+        - img "Персональный тренер клуба" [ref=f403e16]
+        - heading "Персональный тренер" [level=2] [ref=f403e17]
+        - paragraph [ref=f403e18]: Силовые и функциональные тренировки
+        - link "Записаться на консультацию" [ref=f403e19] [cursor=pointer]:
+          - /url: "#feedback"
+      - article [ref=f403e20]:
+        - img "Тренер групповых программ" [ref=f403e21]
+        - heading "Тренер групповых программ" [level=2] [ref=f403e22]
+        - paragraph [ref=f403e23]: Групповые занятия и развитие выносливости
+        - link "Записаться на консультацию" [ref=f403e24] [cursor=pointer]:
+          - /url: "#feedback"
+      - article [ref=f403e25]:
+        - img "Игорь Чернов" [ref=f403e26]
+        - heading "Чернов Игорь Игоревич" [level=2] [ref=f403e27]
+        - paragraph [ref=f403e28]: "Направление: кроссфит, функциональный тренинг, работа с тяжестями. Опыт: 6 лет в фитнесе. Сертифицированный тренер по кроссфиту."
+        - link "Записаться" [ref=f403e29] [cursor=pointer]:
+          - /url: "#booking"
+      - article [ref=f403e30]:
+        - img "Николай Логутов" [ref=f403e31]
+        - heading "Логутов Николай Николаевич" [level=2] [ref=f403e32]
+        - paragraph [ref=f403e33]: "Направление: силовой и функциональный тренинг. Опыт: 8 лет. Персональные и групповые занятия."
+        - link "Записаться" [ref=f403e34] [cursor=pointer]:
+          - /url: "#booking"
+      - article [ref=f403e35]:
+        - img "Юлия Кузьмина" [ref=f403e36]
+        - heading "Кузьмина Юлия Игоревна" [level=2] [ref=f403e37]
+        - paragraph [ref=f403e38]: "Направление: фитнес-бикини, силовой тренинг для женщин. Опыт: 5 лет тренерской работы."
+        - link "Записаться" [ref=f403e39] [cursor=pointer]:
+          - /url: "#booking"
+      - article [ref=f403e40]:
+        - img "Богдан Маслюк" [ref=f403e41]
+        - heading "Маслюк Богдан Олегович" [level=2] [ref=f403e42]
+        - paragraph [ref=f403e43]: "Направление: бокс, кикбоксинг, единоборства. Опыт: 10 лет тренерской работы."
+        - link "Записаться" [ref=f403e44] [cursor=pointer]:
+          - /url: "#booking"
+      - article [ref=f403e45]:
+        - img "Елизавета Уварова" [ref=f403e46]
+        - heading "Уварова Елизавета Алексеевна" [level=2] [ref=f403e47]
+        - paragraph [ref=f403e48]: "Направление: растяжка, мобильность, восстановление, йога для спортсменов."
+        - link "Записаться" [ref=f403e49] [cursor=pointer]:
+          - /url: "#booking"
+    - generic [ref=f403e51]:
+      - heading "Отзывы о тренерах" [level=2] [ref=f403e52]
+      - generic [ref=f403e53]:
+        - group [ref=f403e54]:
+          - generic [ref=f403e56]:
+            - strong [ref=f403e57]: Милютина Мария
+            - text: 2 сентября 2026
+          - paragraph [ref=f403e58]: Пришла к Дарье на растяжку полгода назад — была уверена, что гибкость это не про меня. Настолько спокойно и по шагам всё объясняет, что уже через месяц я села в наклон и заплакала.
+        - group [ref=f403e59]:
+          - generic [ref=f403e61]:
+            - strong [ref=f403e62]: Ксения Кохан
+            - text: 17 августа 2026
+          - paragraph [ref=f403e63]: Хожу к Богдану на групповые занятия по боксу уже несколько месяцев. Тренировки энергичные, атмосфера дружелюбная.
+  - contentinfo [ref=f403e64]:
+    - generic [ref=f403e65]:
+      - link "Глобал Фитнес — главная" [ref=f403e66] [cursor=pointer]:
+        - /url: index.html
+        - text: ГЛОБАЛ ФИТНЕС
+      - paragraph [ref=f403e67]: © 2026 Global Fitness
+      - link "Контакты" [ref=f403e68] [cursor=pointer]:
+        - /url: contacts.html

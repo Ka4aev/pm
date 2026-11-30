@@ -1,0 +1,112 @@
+- generic [active] [ref=f166e1]:
+  - banner [ref=f166e2]:
+    - generic [ref=f166e3]:
+      - link "Глобал Фитнес — главная" [ref=f166e4] [cursor=pointer]:
+        - /url: index.html
+        - generic [ref=f166e5]: ГЛОБАЛ
+        - generic [ref=f166e6]: ФИТНЕС
+      - navigation "Основная навигация" [ref=f166e7]:
+        - link "Главная" [ref=f166e8] [cursor=pointer]:
+          - /url: index.html
+        - link "Абонемент" [ref=f166e9] [cursor=pointer]:
+          - /url: membership.html
+        - link "Тренеры" [ref=f166e10] [cursor=pointer]:
+          - /url: trainers.html
+        - link "Контакты" [ref=f166e11] [cursor=pointer]:
+          - /url: contacts.html
+      - generic [ref=f166e12]:
+        - link "Уведомления" [ref=f166e13] [cursor=pointer]:
+          - /url: home-authenticated.html#notifications
+        - link "Личный кабинет Марии" [ref=f166e15] [cursor=pointer]:
+          - /url: profile/index.html
+          - generic [ref=f166e16]: Мария
+  - main [ref=f166e17]:
+    - generic [ref=f166e19]:
+      - paragraph [ref=f166e20]: Команда клуба
+      - heading "Тренеры" [level=1] [ref=f166e21]
+      - paragraph [ref=f166e22]: Профессионалы, которые помогут прийти к результату.
+    - generic [ref=f166e24]:
+      - article [ref=f166e25]:
+        - img "Дарья Дзямка, тренер групповых программ" [ref=f166e26]
+        - heading "Дзямка Дарья Павловна" [level=2] [ref=f166e27]
+        - paragraph [ref=f166e28]: "Направление: групповые программы — растяжка, hot nuts, проблемные зоны, здоровая спина. Опыт: 6 лет преподавания. Сертифицированный инструктор по хатха-йоге и пилатесу."
+        - link "Записаться" [ref=f166e29] [cursor=pointer]:
+          - /url: "#booking"
+      - article [ref=f166e30]:
+        - img "Николай Логутов, персональный тренер" [ref=f166e31]
+        - heading "Логутов Николай Николаевич" [level=2] [ref=f166e32]
+        - paragraph [ref=f166e33]: "Направление: силовой тренинг, функциональный тренинг. Опыт: 8 лет тренерской работы. Мастер спорта по пауэрлифтингу, специалист в наборе мышечной массы и коррекции техники."
+        - link "Записаться" [ref=f166e34] [cursor=pointer]:
+          - /url: "#booking"
+      - article [ref=f166e35]:
+        - img "Юлия Кузьмина" [ref=f166e36]
+        - heading "Кузьмина Юлия Игоревна" [level=2] [ref=f166e37]
+        - paragraph [ref=f166e38]: "Направление: фитнес-бикини, силовой тренинг для женщин. Опыт: 5 лет тренерской работы."
+        - link "Записаться" [ref=f166e39] [cursor=pointer]:
+          - /url: "#booking"
+      - article [ref=f166e40]:
+        - img "Богдан Маслюк" [ref=f166e41]
+        - heading "Маслюк Богдан Олегович" [level=2] [ref=f166e42]
+        - paragraph [ref=f166e43]: "Направление: бокс, кикбоксинг, единоборства. Опыт: 10 лет тренерской работы."
+        - link "Записаться" [ref=f166e44] [cursor=pointer]:
+          - /url: "#booking"
+      - article [ref=f166e45]:
+        - img "Игорь Чернов" [ref=f166e46]
+        - heading "Чернов Игорь Игоревич" [level=2] [ref=f166e47]
+        - paragraph [ref=f166e48]: "Направление: кроссфит, функциональный тренинг, работа с тяжестями. Опыт: 6 лет в фитнесе. Сертифицированный тренер по кроссфиту."
+        - link "Записаться" [ref=f166e49] [cursor=pointer]:
+          - /url: "#booking"
+      - article [ref=f166e50]:
+        - img "Елизавета Уварова" [ref=f166e51]
+        - heading "Уварова Елизавета Алексеевна" [level=2] [ref=f166e52]
+        - paragraph [ref=f166e53]: "Направление: растяжка, мобильность, восстановление, йога для спортсменов."
+        - link "Записаться" [ref=f166e54] [cursor=pointer]:
+          - /url: "#booking"
+    - generic [ref=f166e56]:
+      - heading "Отзывы о тренерах" [level=2] [ref=f166e57]
+      - generic [ref=f166e58]:
+        - article [ref=f166e59]:
+          - generic [ref=f166e61]:
+            - strong [ref=f166e62]: Милютина Мария
+            - generic [ref=f166e63]: 2 сентября 2026
+          - paragraph [ref=f166e64]: Пришла к Дарье на растяжку полгода назад — была уверена, что гибкость это не про меня. Настолько спокойно и по шагам всё объясняет, что уже через месяц я села в наклон и заплакала.
+        - article [ref=f166e65]:
+          - generic [ref=f166e67]:
+            - strong [ref=f166e68]: Ксения Кохан
+            - generic [ref=f166e69]: 17 августа 2026
+          - paragraph [ref=f166e70]: Хожу к Богдану на групповые занятия по боксу уже несколько месяцев. Тренировки энергичные, атмосфера дружелюбная.
+  - contentinfo [ref=f166e71]:
+    - generic [ref=f166e72]:
+      - generic [ref=f166e73]:
+        - heading "Готовы начать сегодня?" [level=2] [ref=f166e74]
+        - generic [ref=f166e75]:
+          - link "Записаться" [ref=f166e76] [cursor=pointer]:
+            - /url: index.html#booking
+          - link "Контакты" [ref=f166e77] [cursor=pointer]:
+            - /url: contacts.html
+      - generic [ref=f166e78]:
+        - link "Глобал фитнес" [ref=f166e79] [cursor=pointer]:
+          - /url: index.html
+          - generic [ref=f166e80]: ГЛОБАЛФИТНЕС
+        - paragraph [ref=f166e81]: "ИП Логутов НиколайНиколаевичИНН: 700203780500"
+        - navigation "Ссылки сайта" [ref=f166e82]:
+          - link "Главная" [ref=f166e83] [cursor=pointer]:
+            - /url: index.html
+          - link "Клубные карты" [ref=f166e84] [cursor=pointer]:
+            - /url: membership.html
+          - link "Тренеры" [ref=f166e85] [cursor=pointer]:
+            - /url: trainers.html
+          - link "Контакты" [ref=f166e86] [cursor=pointer]:
+            - /url: contacts.html
+        - paragraph [ref=f166e87]: Политика конфиденциальностиПользовательское соглашение
+        - generic [ref=f166e88]:
+          - strong [ref=f166e89]: Напишите нам!
+          - link "+7 (913) 848-35-59" [ref=f166e90] [cursor=pointer]:
+            - /url: tel:+79138483559
+          - generic [ref=f166e91]:
+            - link "Telegram" [ref=f166e92] [cursor=pointer]:
+              - /url: "#telegram"
+            - link "WhatsApp" [ref=f166e93] [cursor=pointer]:
+              - /url: "#whatsapp"
+            - link "ВКонтакте" [ref=f166e94] [cursor=pointer]:
+              - /url: "#vk"

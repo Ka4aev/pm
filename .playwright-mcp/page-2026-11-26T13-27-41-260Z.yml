@@ -1,0 +1,75 @@
+- generic [active] [ref=f106e1]:
+  - banner [ref=f106e2]:
+    - generic [ref=f106e3]:
+      - link "Глобал Фитнес — главная" [ref=f106e4] [cursor=pointer]:
+        - /url: ../index.html
+        - text: ГЛОБАЛ ФИТНЕС
+      - navigation "Основная навигация" [ref=f106e5]:
+        - link "Главная" [ref=f106e6] [cursor=pointer]:
+          - /url: ../index.html
+        - link "Абонемент" [ref=f106e7] [cursor=pointer]:
+          - /url: ../membership.html
+        - link "Тренеры" [ref=f106e8] [cursor=pointer]:
+          - /url: ../trainers.html
+        - link "Контакты" [ref=f106e9] [cursor=pointer]:
+          - /url: ../contacts.html
+      - link "Войти" [ref=f106e11] [cursor=pointer]:
+        - /url: ../auth/login.html
+  - main [ref=f106e12]:
+    - generic [ref=f106e13]:
+      - heading "Подтверждение почты" [level=1] [ref=f106e14]
+      - paragraph [ref=f106e15]: Мы отправили код на вашу почту
+      - generic [ref=f106e16]:
+        - generic [ref=f106e17]:
+          - text: Введите код из письма
+          - group "Код из письма" [ref=f106e18]:
+            - textbox "Цифра 1" [ref=f106e19]
+            - textbox "Цифра 2" [ref=f106e20]
+            - textbox "Цифра 3" [ref=f106e21]
+            - textbox "Цифра 4" [ref=f106e22]
+            - textbox "Цифра 5" [ref=f106e23]
+            - textbox "Цифра 6" [ref=f106e24]
+        - button "Подтвердить" [ref=f106e25] [cursor=pointer]
+      - paragraph [ref=f106e26]:
+        - text: Письмо не пришло?
+        - link "Отправить повторно" [ref=f106e27] [cursor=pointer]:
+          - /url: "#resend"
+  - contentinfo [ref=f106e28]:
+    - generic [ref=f106e29]:
+      - generic [ref=f106e30]:
+        - heading "Готовы начать сегодня?" [level=2] [ref=f106e31]
+        - generic [ref=f106e32]:
+          - link "Записаться" [ref=f106e33] [cursor=pointer]:
+            - /url: ../index.html#booking
+          - link "Контакты" [ref=f106e34] [cursor=pointer]:
+            - /url: ../contacts.html
+      - generic [ref=f106e35]:
+        - link "Глобал фитнес" [ref=f106e36] [cursor=pointer]:
+          - /url: ../index.html
+          - generic [ref=f106e37]: ГЛОБАЛФИТНЕС
+        - paragraph [ref=f106e38]: "ИП Погутов НиколайНиколаевичИНН: 700203780500"
+        - navigation "Ссылки сайта" [ref=f106e39]:
+          - link "Главная" [ref=f106e40] [cursor=pointer]:
+            - /url: ../index.html
+          - link "Клубные карты" [ref=f106e41] [cursor=pointer]:
+            - /url: ../membership.html
+          - link "Тренеры" [ref=f106e42] [cursor=pointer]:
+            - /url: ../trainers.html
+          - link "Контакты" [ref=f106e43] [cursor=pointer]:
+            - /url: ../contacts.html
+        - paragraph [ref=f106e44]:
+          - link "Политика конфиденциальности" [ref=f106e45] [cursor=pointer]:
+            - /url: "#privacy"
+          - link "Пользовательское соглашение" [ref=f106e46] [cursor=pointer]:
+            - /url: "#agreement"
+        - generic [ref=f106e47]:
+          - strong [ref=f106e48]: Напишите нам!
+          - link "+7 (913) 848-35-59" [ref=f106e49] [cursor=pointer]:
+            - /url: tel:+79138483559
+          - generic [ref=f106e50]:
+            - link "Telegram" [ref=f106e51] [cursor=pointer]:
+              - /url: "#telegram"
+            - link "WhatsApp" [ref=f106e52] [cursor=pointer]:
+              - /url: "#whatsapp"
+            - link "ВКонтакте" [ref=f106e53] [cursor=pointer]:
+              - /url: "#vk"

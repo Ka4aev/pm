@@ -1,0 +1,90 @@
+- generic [active] [ref=f334e1]:
+  - banner [ref=f334e2]:
+    - generic [ref=f334e3]:
+      - link "Глобал Фитнес — главная" [ref=f334e4] [cursor=pointer]:
+        - /url: ../index.html
+        - text: ГЛОБАЛ ФИТНЕС
+      - link "Личный кабинет" [ref=f334e6] [cursor=pointer]:
+        - /url: ../profile/index.html
+  - main [ref=f334e7]:
+    - generic [ref=f334e9]:
+      - heading "Профиль" [level=1] [ref=f334e10]
+      - generic [ref=f334e11]:
+        - complementary [ref=f334e12]:
+          - generic [ref=f334e14]:
+            - strong [ref=f334e15]: Мария
+            - generic [ref=f334e16]: Вы с нами уже год!
+          - navigation "Навигация кабинета" [ref=f334e17]:
+            - link "♙ Профиль" [ref=f334e18] [cursor=pointer]:
+              - /url: index.html
+            - link "☆ Мой абонемент" [ref=f334e19] [cursor=pointer]:
+              - /url: my-membership.html
+            - link "◷ История посещений" [ref=f334e20] [cursor=pointer]:
+              - /url: visit-history.html
+            - link "⚙ Настройки" [ref=f334e21] [cursor=pointer]:
+              - /url: settings.html
+          - link "⇥ Выйти" [ref=f334e22] [cursor=pointer]:
+            - /url: ../auth/login.html
+        - generic [ref=f334e23]:
+          - generic [ref=f334e24]:
+            - strong [ref=f334e25]: Мария Милютина
+            - generic [ref=f334e26]: "id: 8923452"
+          - generic:
+            - text: Имя
+            - textbox "Имя" [ref=f334e28]: Мария
+          - generic:
+            - text: Фамилия
+            - textbox "Фамилия" [ref=f334e29]: Милютина
+          - button "Сохранить" [ref=f334e30] [cursor=pointer]
+        - region "Настройки отображения и уведомлений" [ref=f334e31]:
+          - heading "Настройки отображения и уведомлений" [level=2] [ref=f334e32]
+          - button "Смотреть все" [ref=f334e34] [cursor=pointer]
+          - heading "Значки" [level=3] [ref=f334e35]
+          - generic [ref=f334e36]:
+            - checkbox "Показывать только новые значки" [ref=f334e37]
+            - text: Показывать только новые значки
+          - generic [ref=f334e38]:
+            - checkbox "Скрыть значки в профиле" [ref=f334e39]
+            - text: Скрыть значки в профиле
+          - heading "Уведомления" [level=3] [ref=f334e40]
+          - generic [ref=f334e41]:
+            - checkbox "Уведомлять меня о предстоящих записях" [ref=f334e42]
+            - text: Уведомлять меня о предстоящих записях
+          - generic [ref=f334e43]:
+            - checkbox "Уведомлять меня о событиях клуба" [ref=f334e44]
+            - text: Уведомлять меня о событиях клуба
+  - contentinfo [ref=f334e45]:
+    - generic [ref=f334e46]:
+      - generic [ref=f334e47]:
+        - heading "Готовы начать сегодня?" [level=2] [ref=f334e48]
+        - generic [ref=f334e49]:
+          - link "Записаться" [ref=f334e50] [cursor=pointer]:
+            - /url: ../index.html#booking
+          - link "Контакты" [ref=f334e51] [cursor=pointer]:
+            - /url: ../contacts.html
+      - generic [ref=f334e52]:
+        - link "Глобал фитнес" [ref=f334e53] [cursor=pointer]:
+          - /url: ../index.html
+          - generic [ref=f334e54]: ГЛОБАЛФИТНЕС
+        - paragraph [ref=f334e55]: "ИП Погутов НиколайНиколаевичИНН: 700203780500"
+        - navigation "Ссылки сайта" [ref=f334e56]:
+          - link "Главная" [ref=f334e57] [cursor=pointer]:
+            - /url: ../index.html
+          - link "Клубные карты" [ref=f334e58] [cursor=pointer]:
+            - /url: ../membership.html
+          - link "Тренеры" [ref=f334e59] [cursor=pointer]:
+            - /url: ../trainers.html
+          - link "Контакты" [ref=f334e60] [cursor=pointer]:
+            - /url: ../contacts.html
+        - paragraph [ref=f334e61]: Политика конфиденциальностиПользовательское соглашение
+        - generic [ref=f334e62]:
+          - strong [ref=f334e63]: Напишите нам!
+          - link "+7 (913) 848-35-59" [ref=f334e64] [cursor=pointer]:
+            - /url: tel:+79138483559
+          - generic [ref=f334e65]:
+            - link "Telegram" [ref=f334e66] [cursor=pointer]:
+              - /url: "#telegram"
+            - link "WhatsApp" [ref=f334e67] [cursor=pointer]:
+              - /url: "#whatsapp"
+            - link "ВКонтакте" [ref=f334e68] [cursor=pointer]:
+              - /url: "#vk"

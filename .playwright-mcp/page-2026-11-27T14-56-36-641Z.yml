@@ -1,0 +1,106 @@
+- generic [active] [ref=f36e1]:
+  - banner [ref=f36e2]:
+    - generic [ref=f36e3]:
+      - link "Глобал Фитнес — главная" [ref=f36e4] [cursor=pointer]:
+        - /url: index.html
+        - generic [ref=f36e5]: ГЛОБАЛ
+        - generic [ref=f36e6]: ФИТНЕС
+      - link "Войти" [ref=f36e8] [cursor=pointer]:
+        - /url: auth/login.html
+  - main [ref=f36e9]:
+    - region "Начни сегодня" [ref=f36e10]:
+      - generic [ref=f36e11]:
+        - generic [ref=f36e12]:
+          - heading "Начни сегодня" [level=1] [ref=f36e13]
+          - paragraph [ref=f36e14]: Тренажёрный зал в центре Томска
+        - generic [ref=f36e15]:
+          - link "Выбрать карту" [ref=f36e16] [cursor=pointer]:
+            - /url: membership.html
+          - link "Как доехать" [ref=f36e17] [cursor=pointer]:
+            - /url: "#contacts"
+    - region "О нас" [ref=f36e18]:
+      - generic [ref=f36e19]:
+        - heading "О нас" [level=2] [ref=f36e20]
+        - generic [ref=f36e21]:
+          - img "Занятия в групповом зале" [ref=f36e22]
+          - img "Гантели в тренажёрном зале" [ref=f36e23]
+          - paragraph [ref=f36e24]: Тренажёрный зал, кардиозона, зона групповых занятий — всё, что нужно для тренировок любого уровня.
+          - paragraph [ref=f36e25]: Работаем с раннего утра до позднего вечера — тренируйся тогда, когда удобно тебе.
+          - img "Атлет во время тренировки" [ref=f36e26]
+          - img "Персональная тренировка" [ref=f36e27]
+          - img "Упражнение на баланс" [ref=f36e28]
+          - paragraph [ref=f36e29]: Расположены в самом центре города, рядом с удобными подъездными путями. Для автовладельцев — своя парковка.
+          - img "Растяжка после тренировки" [ref=f36e30]
+          - paragraph [ref=f36e31]: "Больше активности — больше бонусов: участвуй в челленджах и событиях клуба."
+    - region "Отзывы" [ref=f36e32]:
+      - generic [ref=f36e33]:
+        - heading "Отзывы" [level=2] [ref=f36e34]
+        - generic [ref=f36e35]:
+          - article [ref=f36e36]:
+            - generic [ref=f36e38]:
+              - strong [ref=f36e39]: Никита Качев
+              - generic [ref=f36e40]: 25 сентября 2026
+            - paragraph [ref=f36e41]: Удачное расположение, приветливый персонал, чистота и свежесть, несколько качественных разнонаправленных тренировочных зон, душ-фен, кофе-коктейли, отличный плейлист, - что ещё нужно для хорошей тренировки? Правильно - обязательная разминка. Там очень хорошо ;) Особенно нравится, что в зале всегда чисто, а тренажёры в хорошем состоянии. После тренировки приятно выпить кофе и спокойно восстановиться.
+          - article [ref=f36e42]:
+            - generic [ref=f36e44]:
+              - strong [ref=f36e45]: Кристина Мейдер
+              - generic [ref=f36e46]: 15 августа 2026
+            - paragraph [ref=f36e47]: Очень позитивное впечатление оставил фитнесс клуб. Сочные цвета, улыбчивый персонал, светлое помещение с большим количеством окон, что радует на фоне кучи переделанных под залы подвалов. Администраторы всегда рады, никакого напускного пафоса, помогут, объяснят, покажут. Отдельное спасибо хочется сказать администраторам за внимание к каждому посетителю и тренерам за понятные рекомендации. Благодаря этому здесь комфортно и новичкам, и тем, кто тренируется давно. С удовольствием возвращаюсь сюда каждую неделю.
+    - region "Зоны клуба" [ref=f36e48]:
+      - generic [ref=f36e49]:
+        - heading "Зоны клуба" [level=2] [ref=f36e50]
+        - generic [ref=f36e51]:
+          - link "Зона групповых занятий" [ref=f36e52] [cursor=pointer]:
+            - /url: trainers.html
+          - link "Тренажёрный зал" [ref=f36e54] [cursor=pointer]:
+            - /url: membership.html
+          - link "Фито-бар" [ref=f36e56] [cursor=pointer]:
+            - /url: contacts.html
+          - link "Кардиозона" [ref=f36e58] [cursor=pointer]:
+            - /url: membership.html
+    - region "Вопрос — ответ" [ref=f36e60]:
+      - generic [ref=f36e61]:
+        - heading "Вопрос — ответ" [level=2] [ref=f36e62]
+        - generic [ref=f36e63]:
+          - group [ref=f36e64]:
+            - generic "Где вы находитесь?" [ref=f36e65] [cursor=pointer]
+            - paragraph [ref=f36e66]: Мы в центре Томска — улица Трифонова, 22.
+          - group [ref=f36e67]:
+            - generic "Что входит в клубную карту?" [ref=f36e68] [cursor=pointer]
+          - group [ref=f36e69]:
+            - generic "Что такое заморозка клубной карты?" [ref=f36e70] [cursor=pointer]
+  - contentinfo [ref=f36e71]:
+    - generic [ref=f36e72]:
+      - generic [ref=f36e73]:
+        - heading "Готовы начать сегодня?" [level=2] [ref=f36e74]
+        - generic [ref=f36e75]:
+          - link "Записаться" [ref=f36e76] [cursor=pointer]:
+            - /url: "#booking"
+          - link "Контакты" [ref=f36e77] [cursor=pointer]:
+            - /url: contacts.html
+      - generic [ref=f36e78]:
+        - link "Глобал фитнес" [ref=f36e79] [cursor=pointer]:
+          - /url: index.html
+          - generic [ref=f36e80]: ГЛОБАЛФИТНЕС
+        - paragraph [ref=f36e81]: "ИП Погутов НиколайНиколаевичИНН: 700203780500"
+        - navigation "Ссылки сайта" [ref=f36e82]:
+          - link "Главная" [ref=f36e83] [cursor=pointer]:
+            - /url: index.html
+          - link "Клубные карты" [ref=f36e84] [cursor=pointer]:
+            - /url: membership.html
+          - link "Тренеры" [ref=f36e85] [cursor=pointer]:
+            - /url: trainers.html
+          - link "Контакты" [ref=f36e86] [cursor=pointer]:
+            - /url: contacts.html
+        - paragraph [ref=f36e87]: Политика конфиденциальностиПользовательское соглашение
+        - generic [ref=f36e88]:
+          - strong [ref=f36e89]: Напишите нам!
+          - link "+7 (913) 848-35-59" [ref=f36e90] [cursor=pointer]:
+            - /url: tel:+79138483559
+          - generic [ref=f36e91]:
+            - link "Telegram" [ref=f36e92] [cursor=pointer]:
+              - /url: "#telegram"
+            - link "WhatsApp" [ref=f36e93] [cursor=pointer]:
+              - /url: "#whatsapp"
+            - link "ВКонтакте" [ref=f36e94] [cursor=pointer]:
+              - /url: "#vk"

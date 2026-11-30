@@ -1,0 +1,171 @@
+- generic [active] [ref=f357e1]:
+  - banner [ref=f357e2]:
+    - generic [ref=f357e3]:
+      - link "Глобал Фитнес — главная" [ref=f357e4] [cursor=pointer]:
+        - /url: index.html
+        - generic [ref=f357e5]: ГЛОБАЛ
+        - generic [ref=f357e6]: ФИТНЕС
+      - navigation "Основная навигация" [ref=f357e7]:
+        - link "Главная" [ref=f357e8] [cursor=pointer]:
+          - /url: index.html
+        - link "Абонемент" [ref=f357e9] [cursor=pointer]:
+          - /url: membership.html
+        - link "Тренеры" [ref=f357e10] [cursor=pointer]:
+          - /url: trainers.html
+        - link "Контакты" [ref=f357e11] [cursor=pointer]:
+          - /url: contacts.html
+      - link "Войти" [ref=f357e13] [cursor=pointer]:
+        - /url: auth/login.html
+  - main [ref=f357e14]:
+    - heading "Абонементы" [level=1] [ref=f357e17]
+    - generic [ref=f357e19]:
+      - article [ref=f357e20]:
+        - paragraph [ref=f357e21]: Для первого шага
+        - paragraph [ref=f357e22]: 450руб / занятие
+        - heading "Старт" [level=2] [ref=f357e23]
+        - paragraph [ref=f357e24]: 4 500руб
+        - list [ref=f357e25]:
+          - listitem [ref=f357e26]: Доступ в тренажёрный зал
+          - listitem [ref=f357e27]: Все групповые тренировки
+          - listitem [ref=f357e28]: Раздевалки, душевые, шкафчики
+        - paragraph [ref=f357e29]:
+          - text: 30 дней
+          - generic [ref=f357e30]: 10 посещений
+      - article [ref=f357e31]:
+        - text: Оптимальный вариант
+        - paragraph [ref=f357e32]: Результат за 3 месяца
+        - paragraph [ref=f357e33]: 3997руб / мес
+        - heading "База" [level=2] [ref=f357e34]
+        - paragraph [ref=f357e35]: 11 990руб
+        - list [ref=f357e36]:
+          - listitem [ref=f357e37]: Безлимитный доступ в зал
+          - listitem [ref=f357e38]: Все групповые тренировки
+          - listitem [ref=f357e39]: Раздевалки, душевые, шкафчики
+          - listitem [ref=f357e40]: Консультация тренера
+          - listitem [ref=f357e41]: Бесплатная заморозка карты, подробности у администратора
+        - paragraph [ref=f357e42]:
+          - text: 90 дней
+          - generic [ref=f357e43]: 3 месяца
+      - article [ref=f357e44]:
+        - paragraph [ref=f357e45]: Больше времени — больше результат
+        - paragraph [ref=f357e46]: 2832руб / мес
+        - heading "Прогресс" [level=2] [ref=f357e47]
+        - paragraph [ref=f357e48]: 16 990руб
+        - list [ref=f357e49]:
+          - listitem [ref=f357e50]: Безлимитный доступ в зал
+          - listitem [ref=f357e51]: Все групповые тренировки
+          - listitem [ref=f357e52]: Раздевалки, душевые, шкафчики
+          - listitem [ref=f357e53]: Консультация тренера
+          - listitem [ref=f357e54]: Бесплатная заморозка карты
+        - paragraph [ref=f357e55]:
+          - text: 180 дней
+          - generic [ref=f357e56]: 6 месяцев
+      - article [ref=f357e57]:
+        - paragraph [ref=f357e58]: Твой лучший результат
+        - paragraph [ref=f357e59]: 2249руб / мес
+        - heading "Результат" [level=2] [ref=f357e60]
+        - paragraph [ref=f357e61]: 26 990руб
+        - list [ref=f357e62]:
+          - listitem [ref=f357e63]: Безлимитный доступ в зал
+          - listitem [ref=f357e64]: Все групповые тренировки
+          - listitem [ref=f357e65]: Раздевалки, душевые, шкафчики
+          - listitem [ref=f357e66]: Консультация тренера
+          - listitem [ref=f357e67]: Бесплатная заморозка карты
+        - paragraph [ref=f357e68]:
+          - text: 365 дней
+          - generic [ref=f357e69]: 12 месяца
+    - generic [ref=f357e71]:
+      - heading "Дополнительные абонементы" [level=2] [ref=f357e72]
+      - generic [ref=f357e73]:
+        - article [ref=f357e74]:
+          - paragraph [ref=f357e75]: Безлимитный доступ
+          - paragraph [ref=f357e76]: 30 дней
+          - heading "1 месяц" [level=2] [ref=f357e77]
+          - paragraph [ref=f357e78]: 4 900руб
+          - list [ref=f357e79]:
+            - listitem [ref=f357e80]: Доступ в тренажёрный зал
+            - listitem [ref=f357e81]: Все групповые тренировки
+            - listitem [ref=f357e82]: Раздевалки, душевые, шкафчики
+          - paragraph [ref=f357e83]:
+            - text: 30 дней
+            - generic [ref=f357e84]: 1 месяц
+        - article [ref=f357e85]:
+          - paragraph [ref=f357e86]: Только суббота и воскресенье
+          - paragraph [ref=f357e87]: 30 дней
+          - heading "Выходного дня" [level=2] [ref=f357e88]
+          - paragraph [ref=f357e89]: 3 000руб
+          - list [ref=f357e90]:
+            - listitem [ref=f357e91]: Доступ в тренажёрный зал
+            - listitem [ref=f357e92]: Все групповые тренировки
+            - listitem [ref=f357e93]: Раздевалки, душевые, шкафчики
+          - paragraph [ref=f357e94]:
+            - text: 30 дней
+            - generic [ref=f357e95]: 1 месяц
+        - article [ref=f357e96]:
+          - text: Выгодно для студентов
+          - paragraph [ref=f357e97]: Для студентов дневной формы
+          - paragraph
+          - heading "Студенческий безлимит" [level=2] [ref=f357e98]
+          - paragraph [ref=f357e99]: 3 500руб
+          - list [ref=f357e100]:
+            - listitem [ref=f357e101]: Доступ в тренажёрный зал
+            - listitem [ref=f357e102]: Все групповые тренировки
+            - listitem [ref=f357e103]: Раздевалки, душевые, шкафчики
+          - paragraph [ref=f357e104]:
+            - text: Без ограничений
+            - generic [ref=f357e105]: по времени
+    - generic [ref=f357e107]:
+      - heading "Персональные тренировки" [level=2] [ref=f357e108]
+      - generic [ref=f357e109]:
+        - generic [ref=f357e110]: 1 тренировка
+        - strong [ref=f357e111]: 2 000руб
+      - generic [ref=f357e112]:
+        - generic [ref=f357e113]:
+          - text: 4 тренировки
+          - generic [ref=f357e114]: 1800 руб/занятие
+        - strong [ref=f357e115]: 7 200руб
+      - generic [ref=f357e116]:
+        - generic [ref=f357e117]:
+          - text: 8 тренировок
+          - generic [ref=f357e118]: 1700 руб/занятие
+        - strong [ref=f357e119]: 13 600руб
+      - generic [ref=f357e120]:
+        - generic [ref=f357e121]:
+          - text: 10 тренировок
+          - generic [ref=f357e122]: 1600 руб/занятие
+        - strong [ref=f357e123]: 16 000руб
+  - contentinfo [ref=f357e124]:
+    - generic [ref=f357e125]:
+      - generic [ref=f357e126]:
+        - heading "Готовы начать сегодня?" [level=2] [ref=f357e127]
+        - generic [ref=f357e128]:
+          - link "Записаться" [ref=f357e129] [cursor=pointer]:
+            - /url: index.html#booking
+          - link "Контакты" [ref=f357e130] [cursor=pointer]:
+            - /url: contacts.html
+      - generic [ref=f357e131]:
+        - link "Глобал фитнес" [ref=f357e132] [cursor=pointer]:
+          - /url: index.html
+          - generic [ref=f357e133]: ГЛОБАЛФИТНЕС
+        - paragraph [ref=f357e134]: "ИП Логутов Николай НиколаевичИНН: 700203780500"
+        - navigation "Ссылки сайта" [ref=f357e135]:
+          - link "Главная" [ref=f357e136] [cursor=pointer]:
+            - /url: index.html
+          - link "Клубные карты" [ref=f357e137] [cursor=pointer]:
+            - /url: membership.html
+          - link "Тренеры" [ref=f357e138] [cursor=pointer]:
+            - /url: trainers.html
+          - link "Контакты" [ref=f357e139] [cursor=pointer]:
+            - /url: contacts.html
+        - paragraph [ref=f357e140]: Политика конфиденциальностиПользовательское соглашение
+        - generic [ref=f357e141]:
+          - strong [ref=f357e142]: Напишите нам!
+          - link "+7 (913) 848-35-59" [ref=f357e143] [cursor=pointer]:
+            - /url: tel:+79138483559
+          - generic [ref=f357e144]:
+            - link "Telegram" [ref=f357e145] [cursor=pointer]:
+              - /url: "#telegram"
+            - link "WhatsApp" [ref=f357e146] [cursor=pointer]:
+              - /url: "#whatsapp"
+            - link "ВКонтакте" [ref=f357e147] [cursor=pointer]:
+              - /url: "#vk"

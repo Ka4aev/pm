@@ -1,0 +1,340 @@
+/* Membership page */
+
+.page--membership {
+    background: var(--color-white);
+}
+
+.page--membership .page-main {
+    padding-top: 39px;
+}
+
+.page--membership .page-intro {
+    padding: 0 0 40px;
+    background: transparent;
+}
+
+.page--membership .page-intro .eyebrow,
+.page--membership .page-intro p:last-child {
+    display: none;
+}
+
+.page--membership .page-intro h1 {
+    margin: 0;
+    font-size: 40px;
+    letter-spacing: -0.025em;
+}
+
+.page--membership .section {
+    padding-top: 0;
+    padding-bottom: 100px;
+}
+
+.page--membership .card-grid--plans {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.page--membership .card-grid--plans > .plan-card:nth-child(2n) {
+    grid-column: 2;
+    padding-right: 52px;
+}
+
+.page--membership .card-grid--plans > .plan-card:nth-child(2n + 1) {
+    padding-right: 39px;
+}
+
+.plan-card {
+    position: relative;
+    display: grid;
+    height: 290px;
+    min-height: 0;
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-rows: 23px 47px 1fr;
+    align-items: start;
+    gap: 10px 20px;
+    padding: 30px 40px 30px 36px;
+    border: 0;
+    border-radius: 20px;
+    background: #fffced;
+    box-shadow: none;
+}
+
+.plan-card:nth-child(2n) {
+    background: #d9efff;
+}
+
+.membership-section .plan-card:nth-child(3) {
+    background: #d9efff;
+}
+
+.membership-section .plan-card:nth-child(4) {
+    background: #fffced;
+}
+
+.plan-card--featured::before {
+    position: absolute;
+    z-index: 0;
+    top: -50px;
+    right: 0;
+    display: grid;
+    width: 294px;
+    height: 121px;
+    place-items: start center;
+    padding-top: 14px;
+    border-radius: 20px 20px 0 0;
+    color: var(--color-white);
+    background: var(--color-accent);
+    content: "Оптимальный вариант";
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 23px;
+    text-align: center;
+    white-space: nowrap;
+}
+
+.plan-card--featured {
+    isolation: isolate;
+    margin-top: 0;
+    background: transparent;
+}
+
+.plan-card--featured::after {
+    position: absolute;
+    z-index: 1;
+    inset: 0;
+    border-radius: inherit;
+    background: #d9efff;
+    content: "";
+    pointer-events: none;
+}
+
+.plan-card--featured > * {
+    position: relative;
+    z-index: 2;
+}
+
+.page--membership .plan-card--featured {
+    border-color: transparent;
+    background: transparent;
+}
+
+.plan-card .eyebrow {
+    grid-column: 1;
+    grid-row: 1;
+    margin: 0;
+    color: var(--color-black);
+    font-size: 20px;
+    font-weight: 400;
+    letter-spacing: 0;
+    text-transform: none;
+}
+
+.plan-card h2 {
+    grid-column: 1;
+    grid-row: 2;
+    margin: 0;
+    font-size: 40px;
+    line-height: 47px;
+    letter-spacing: 0;
+    text-transform: uppercase;
+}
+
+.plan-card__price {
+    grid-column: 2;
+    grid-row: 2;
+    align-self: start;
+    margin: 0;
+    font-size: 40px;
+    line-height: 47px;
+    white-space: nowrap;
+    justify-self: end;
+    text-align: right;
+}
+
+.plan-card__meta {
+    grid-column: 2;
+    grid-row: 1;
+    margin: 0;
+    font-size: 20px;
+    line-height: 23px;
+    justify-self: end;
+    text-align: right;
+    white-space: nowrap;
+}
+
+.membership-section .plan-card:nth-child(3) {
+    grid-row: 2;
+}
+
+.membership-section .plan-card:nth-child(4) {
+    grid-column: 2;
+    grid-row: 2;
+}
+
+.plan-card__price span {
+    color: inherit;
+}
+
+.plan-card ul {
+    grid-column: 1;
+    grid-row: 3;
+    gap: 2px;
+    margin: 0;
+    transform: translateY(5px);
+    padding-left: 22px;
+    color: var(--color-black);
+    font-size: 20px;
+    line-height: 1.15;
+}
+
+.plan-card .button {
+    display: none;
+}
+
+.plan-card__term {
+    grid-column: 2;
+    grid-row: 3;
+    align-self: end;
+    margin: 0;
+    font-size: 20px;
+    line-height: 28px;
+    font-weight: 500;
+    justify-self: end;
+    width: 100%;
+    transform: translateY(3px);
+    text-align: right;
+}
+
+.plan-card__term span {
+    display: block;
+    font-weight: 500;
+    font-size: 16px;
+}
+
+.membership-extra {
+    padding: 0 0 100px;
+}
+
+.membership-extra .plan-card {
+    height: 290px;
+    min-height: 0;
+    grid-template-rows: 23px 47px 1fr;
+}
+
+.membership-extra .plan-card:nth-child(3) {
+    grid-column: 1;
+    grid-template-rows: 23px 94px 1fr;
+    background: #d9efff;
+}
+
+.membership-extra .membership-extra__card--student::before {
+    position: absolute;
+    z-index: 0;
+    top: -50px;
+    left: 46px;
+    display: grid;
+    width: 293px;
+    height: 121px;
+    place-items: start center;
+    padding-top: 14px;
+    border-radius: 20px 20px 0 0;
+    color: #fff;
+    background: var(--color-accent);
+    content: "Выгодно для студентов";
+    font-size: 20px;
+    font-weight: 500;
+    text-align: center;
+    white-space: nowrap;
+}
+
+.membership-extra .membership-extra__card--student {
+    isolation: isolate;
+    background: transparent;
+}
+
+.membership-extra .membership-extra__card--student::after {
+    position: absolute;
+    z-index: 1;
+    inset: 0;
+    border-radius: inherit;
+    background: #d9efff;
+    content: "";
+    pointer-events: none;
+}
+
+.membership-extra .membership-extra__card--student > * {
+    position: relative;
+    z-index: 2;
+}
+
+.membership-extra .plan-card:nth-child(3) h2 {
+    width: 313px;
+}
+
+.membership-extra__grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.membership-extra__grid > .plan-card:nth-child(2) {
+    grid-column: 2;
+    padding-right: 52px;
+}
+
+.membership-extra__grid > .plan-card:nth-child(odd) {
+    padding-right: 39px;
+}
+
+.membership-extra h2,
+.personal-training h2 {
+    margin-bottom: 40px;
+    font-size: 40px;
+    line-height: 47px;
+}
+
+.membership-extra__card {
+    height: 290px;
+    min-height: 0;
+}
+
+.membership-extra__card:nth-child(3) {
+    margin-top: 0;
+    transform: none;
+}
+
+.personal-training {
+    padding: 0 0 130px;
+}
+
+.training-row {
+    display: flex;
+    height: 100px;
+    min-height: 0;
+    justify-content: space-between;
+
+    gap: 24px;
+    margin-bottom: 20px;
+    padding: 12px 36px;
+    border: 2px solid var(--color-accent);
+    border-radius: 20px;
+    background: #fff4eb;
+    font-size: 32px;
+    font-weight: 500;
+}
+
+.training-row strong {
+    font-size: 40px;
+}
+
+.training-row > span {
+    display: grid;
+    align-content: center;
+}
+
+.training-row small {
+    display: block;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 23px;
+}

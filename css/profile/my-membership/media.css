@@ -1,0 +1,73 @@
+
+@media (max-width: 767px) {
+    .page--my-membership .membership-dashboard {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-rows: auto;
+        gap: 10px;
+    }
+
+    .page--my-membership .membership-current,
+    .page--my-membership .membership-decoration,
+    .page--my-membership .appointment-list {
+        grid-column: 1;
+        grid-row: auto;
+    }
+
+    .page--my-membership .membership-current,
+    .page--my-membership .appointment-list {
+        padding: 16px 21px;
+        border-radius: 20px;
+        box-shadow: none;
+    }
+
+    .page--my-membership .membership-decoration {
+        display: none;
+    }
+
+    .page--my-membership .appointment-list__item {
+        grid-template-columns: 36px minmax(0, 1fr);
+        gap: 8px;
+        margin-top: 10px;
+        padding: 10px;
+        border-radius: 23px;
+        font-size: 14px;
+    }
+    .appointment-list__fio {
+        display: inline !important;
+        color: #000;
+        margin-top: 10px;
+        font-family: Roboto, serif;
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: normal;
+        width: 285px;
+        text-align: end;
+    }
+    .page--my-membership .appointment-list__item:nth-child(4) {
+        border-radius: 9999px;
+    }
+
+    .page--my-membership .appointment-list__icon {
+        width: 36px;
+        height: 36px;
+    }
+
+    .page--my-membership .appointment-list__item small {
+        font-size: 14px;
+    }
+
+    .page--my-membership .appointment-list__item > span:nth-child(3) {
+        grid-column: 2;
+        font-size: 14px;
+        display: none;
+    }
+
+}
+@media (max-width: 386px) {
+    .appointment-list__fio {
+
+        width: 220px;
+    }
+}

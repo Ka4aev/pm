@@ -1,0 +1,71 @@
+- generic [active] [ref=f19e1]:
+  - banner [ref=f19e2]:
+    - generic [ref=f19e3]:
+      - link "Глобал Фитнес — главная" [ref=f19e4] [cursor=pointer]:
+        - /url: ../index.html
+        - generic [ref=f19e5]: ГЛОБАЛ
+        - generic [ref=f19e6]: ФИТНЕС
+      - button "Открыть меню" [ref=f19e7] [cursor=pointer]
+  - main [ref=f19e11]:
+    - generic [ref=f19e13]:
+      - heading "Профиль" [level=1] [ref=f19e14]
+      - generic [ref=f19e16]:
+        - article [ref=f19e17]:
+          - generic [ref=f19e18]:
+            - strong [ref=f19e19]: Мария Милютина
+            - generic [ref=f19e20]: "id: 8923452"
+            - generic [ref=f19e21]:
+              - img "Значок достижения" [ref=f19e22]
+              - img "Награда" [ref=f19e23]
+        - article [ref=f19e24]:
+          - heading "Пригласи друга" [level=2] [ref=f19e25]
+          - paragraph [ref=f19e26]: Получите скидку 10% на занятие за каждого друга
+          - generic [ref=f19e27]:
+            - text: "Ваш код:"
+            - generic [ref=f19e28]:
+              - text: GHJ69J0j
+              - button "Скопировать код" [ref=f19e29] [cursor=pointer]: ▢
+        - article [ref=f19e30]:
+          - heading "Событие «Первопроходец»" [level=2] [ref=f19e31]
+          - paragraph [ref=f19e32]:
+            - strong [ref=f19e33]: "Задание:"
+            - text: Посетите тренировку нового для себя направления.
+          - paragraph [ref=f19e34]:
+            - strong [ref=f19e35]: "Награда:"
+            - text: Уникальный значок в профиль + скидка 10% на следующее занятие нового направления.
+          - generic [ref=f19e36]: В процессе
+  - contentinfo [ref=f19e37]:
+    - generic [ref=f19e38]:
+      - generic [ref=f19e39]:
+        - heading "Готовы начать сегодня?" [level=2] [ref=f19e40]
+        - generic [ref=f19e41]:
+          - link "Записаться" [ref=f19e42] [cursor=pointer]:
+            - /url: ../index.html#booking
+          - link "Контакты" [ref=f19e43] [cursor=pointer]:
+            - /url: ../contacts.html
+      - generic [ref=f19e44]:
+        - link "Глобал фитнес" [ref=f19e45] [cursor=pointer]:
+          - /url: ../index.html
+          - generic [ref=f19e46]: ГЛОБАЛФИТНЕС
+        - paragraph [ref=f19e47]: "ИП Логутов Николай НиколаевичИНН: 700203780500"
+        - navigation "Ссылки сайта" [ref=f19e48]:
+          - link "Главная" [ref=f19e49] [cursor=pointer]:
+            - /url: ../index.html
+          - link "Клубные карты" [ref=f19e50] [cursor=pointer]:
+            - /url: ../membership.html
+          - link "Тренеры" [ref=f19e51] [cursor=pointer]:
+            - /url: ../trainers.html
+          - link "Контакты" [ref=f19e52] [cursor=pointer]:
+            - /url: ../contacts.html
+        - paragraph [ref=f19e53]: Политика конфиденциальностиПользовательское соглашение
+        - generic [ref=f19e54]:
+          - strong [ref=f19e55]: Напишите нам!
+          - link "+7 (913) 848-35-59" [ref=f19e56] [cursor=pointer]:
+            - /url: tel:+79138483559
+          - generic [ref=f19e57]:
+            - link "Telegram" [ref=f19e58] [cursor=pointer]:
+              - /url: "#telegram"
+            - link "WhatsApp" [ref=f19e59] [cursor=pointer]:
+              - /url: "#whatsapp"
+            - link "ВКонтакте" [ref=f19e60] [cursor=pointer]:
+              - /url: "#vk"

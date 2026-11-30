@@ -1,0 +1,43 @@
+- generic [active] [ref=f347e1]:
+  - banner [ref=f347e2]:
+    - generic [ref=f347e3]:
+      - link "Глобал Фитнес — главная" [ref=f347e4] [cursor=pointer]:
+        - /url: index.html
+        - text: ГЛОБАЛ ФИТНЕС
+      - link "Войти" [ref=f347e6] [cursor=pointer]:
+        - /url: auth/login.html
+  - main [ref=f347e7]:
+    - heading "Контакты" [level=1] [ref=f347e10]
+    - generic [ref=f347e12]:
+      - generic [ref=f347e13]:
+        - article [ref=f347e14]:
+          - heading "Номер телефона:" [level=2] [ref=f347e15]
+          - paragraph [ref=f347e16]: +7 382 225-67-84
+          - paragraph [ref=f347e17]: +7 (913) 848-35-59
+        - article [ref=f347e18]:
+          - generic [ref=f347e19]:
+            - heading "Отзывы" [level=2] [ref=f347e20]
+            - strong [ref=f347e21]: 4,7
+          - img "4,7 из 5" [ref=f347e22]: ★★★★☆
+        - article [ref=f347e23]:
+          - heading "Время работы:" [level=2] [ref=f347e24]
+          - paragraph [ref=f347e25]: ПН-ПТ 7:30-22:30
+          - paragraph [ref=f347e26]: ВС-СБ 9:00-20:00
+        - generic [ref=f347e27]:
+          - generic [ref=f347e28]:
+            - heading "Посещаемость" [level=2] [ref=f347e29]
+            - generic [ref=f347e30]: 19:00 Обычно нормальная загруженность
+          - img "График посещаемости по часам" [ref=f347e31]
+      - generic [ref=f347e48]:
+        - generic [ref=f347e49]:
+          - generic [ref=f347e50]: Томск
+          - strong [ref=f347e51]: ул. Трифонова, 22
+        - paragraph [ref=f347e52]: Ул. Трифонова, 22, Томск, Томская Область, Россия, 634050
+  - contentinfo [ref=f347e53]:
+    - generic [ref=f347e54]:
+      - link "Глобал Фитнес — главная" [ref=f347e55] [cursor=pointer]:
+        - /url: index.html
+        - text: ГЛОБАЛ ФИТНЕС
+      - paragraph [ref=f347e56]: © 2026 Global Fitness
+      - link "Контакты" [ref=f347e57] [cursor=pointer]:
+        - /url: contacts.html

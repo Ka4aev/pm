@@ -1,0 +1,86 @@
+- generic [active] [ref=f374e1]:
+  - banner [ref=f374e2]:
+    - generic [ref=f374e3]:
+      - link "Глобал Фитнес — главная" [ref=f374e4] [cursor=pointer]:
+        - /url: index.html
+        - text: ГЛОБАЛ ФИТНЕС
+      - navigation "Основная навигация" [ref=f374e5]:
+        - link "Главная" [ref=f374e6] [cursor=pointer]:
+          - /url: index.html
+        - link "Абонемент" [ref=f374e7] [cursor=pointer]:
+          - /url: membership.html
+        - link "Тренеры" [ref=f374e8] [cursor=pointer]:
+          - /url: trainers.html
+        - link "Контакты" [ref=f374e9] [cursor=pointer]:
+          - /url: contacts.html
+      - link "Войти" [ref=f374e11] [cursor=pointer]:
+        - /url: auth/login.html
+  - main [ref=f374e12]:
+    - generic [ref=f374e14]:
+      - paragraph [ref=f374e15]: Команда клуба
+      - heading "Тренеры" [level=1] [ref=f374e16]
+      - paragraph [ref=f374e17]: Профессионалы, которые помогут прийти к результату.
+    - generic [ref=f374e19]:
+      - article [ref=f374e20]:
+        - img "Персональный тренер клуба" [ref=f374e21]
+        - heading "Персональный тренер" [level=2] [ref=f374e22]
+        - paragraph [ref=f374e23]: Силовые и функциональные тренировки
+        - link "Записаться на консультацию" [ref=f374e24] [cursor=pointer]:
+          - /url: "#feedback"
+      - article [ref=f374e25]:
+        - img "Тренер групповых программ" [ref=f374e26]
+        - heading "Тренер групповых программ" [level=2] [ref=f374e27]
+        - paragraph [ref=f374e28]: Групповые занятия и развитие выносливости
+        - link "Записаться на консультацию" [ref=f374e29] [cursor=pointer]:
+          - /url: "#feedback"
+      - article [ref=f374e30]:
+        - img "Игорь Чернов" [ref=f374e31]
+        - heading "Чернов Игорь Игоревич" [level=2] [ref=f374e32]
+        - paragraph [ref=f374e33]: "Направление: кроссфит, функциональный тренинг, работа с тяжестями. Опыт: 6 лет в фитнесе. Сертифицированный тренер по кроссфиту."
+        - link "Записаться" [ref=f374e34] [cursor=pointer]:
+          - /url: "#booking"
+      - article [ref=f374e35]:
+        - img "Николай Логутов" [ref=f374e36]
+        - heading "Логутов Николай Николаевич" [level=2] [ref=f374e37]
+        - paragraph [ref=f374e38]: "Направление: силовой и функциональный тренинг. Опыт: 8 лет. Персональные и групповые занятия."
+        - link "Записаться" [ref=f374e39] [cursor=pointer]:
+          - /url: "#booking"
+      - article [ref=f374e40]:
+        - img "Юлия Кузьмина" [ref=f374e41]
+        - heading "Кузьмина Юлия Игоревна" [level=2] [ref=f374e42]
+        - paragraph [ref=f374e43]: "Направление: фитнес-бикини, силовой тренинг для женщин. Опыт: 5 лет тренерской работы."
+        - link "Записаться" [ref=f374e44] [cursor=pointer]:
+          - /url: "#booking"
+      - article [ref=f374e45]:
+        - img "Богдан Маслюк" [ref=f374e46]
+        - heading "Маслюк Богдан Олегович" [level=2] [ref=f374e47]
+        - paragraph [ref=f374e48]: "Направление: бокс, кикбоксинг, единоборства. Опыт: 10 лет тренерской работы."
+        - link "Записаться" [ref=f374e49] [cursor=pointer]:
+          - /url: "#booking"
+      - article [ref=f374e50]:
+        - img "Елизавета Уварова" [ref=f374e51]
+        - heading "Уварова Елизавета Алексеевна" [level=2] [ref=f374e52]
+        - paragraph [ref=f374e53]: "Направление: растяжка, мобильность, восстановление, йога для спортсменов."
+        - link "Записаться" [ref=f374e54] [cursor=pointer]:
+          - /url: "#booking"
+    - generic [ref=f374e56]:
+      - heading "Отзывы о тренерах" [level=2] [ref=f374e57]
+      - generic [ref=f374e58]:
+        - group [ref=f374e59]:
+          - generic [ref=f374e61]:
+            - strong [ref=f374e62]: Милютина Мария
+            - text: 2 сентября 2026
+          - paragraph [ref=f374e63]: Пришла к Дарье на растяжку полгода назад — была уверена, что гибкость это не про меня. Настолько спокойно и по шагам всё объясняет, что уже через месяц я села в наклон и заплакала.
+        - group [ref=f374e64]:
+          - generic [ref=f374e66]:
+            - strong [ref=f374e67]: Ксения Кохан
+            - text: 17 августа 2026
+          - paragraph [ref=f374e68]: Хожу к Богдану на групповые занятия по боксу уже несколько месяцев. Тренировки энергичные, атмосфера дружелюбная.
+  - contentinfo [ref=f374e69]:
+    - generic [ref=f374e70]:
+      - link "Глобал Фитнес — главная" [ref=f374e71] [cursor=pointer]:
+        - /url: index.html
+        - text: ГЛОБАЛ ФИТНЕС
+      - paragraph [ref=f374e72]: © 2026 Global Fitness
+      - link "Контакты" [ref=f374e73] [cursor=pointer]:
+        - /url: contacts.html

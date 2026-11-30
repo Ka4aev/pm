@@ -1,0 +1,61 @@
+- generic [active] [ref=f13e1]:
+  - banner [ref=f13e2]:
+    - generic [ref=f13e3]:
+      - link "Глобал Фитнес — главная" [ref=f13e4] [cursor=pointer]:
+        - /url: ../index.html
+        - text: ГЛОБАЛ ФИТНЕС
+      - link "Войти" [ref=f13e6] [cursor=pointer]:
+        - /url: ../auth/login.html
+  - main [ref=f13e7]:
+    - generic [ref=f13e8]:
+      - heading "Восстановление пароля" [level=1] [ref=f13e9]
+      - paragraph [ref=f13e10]: Придумайте новый пароль для своего аккаунта.
+      - generic [ref=f13e11]:
+        - generic [ref=f13e12]:
+          - text: Новый пароль
+          - textbox "Новый пароль" [ref=f13e13]:
+            - /placeholder: Введите новый пароль
+        - generic [ref=f13e14]:
+          - text: Повторите пароль
+          - textbox "Повторите пароль" [ref=f13e15]:
+            - /placeholder: Повторите новый пароль
+        - button "Сохранить пароль" [ref=f13e16] [cursor=pointer]
+  - contentinfo [ref=f13e17]:
+    - generic [ref=f13e18]:
+      - generic [ref=f13e19]:
+        - heading "Готовы начать сегодня?" [level=2] [ref=f13e20]
+        - generic [ref=f13e21]:
+          - link "Записаться" [ref=f13e22] [cursor=pointer]:
+            - /url: ../index.html#booking
+          - link "Контакты" [ref=f13e23] [cursor=pointer]:
+            - /url: ../contacts.html
+      - generic [ref=f13e24]:
+        - link "Глобал фитнес" [ref=f13e25] [cursor=pointer]:
+          - /url: ../index.html
+          - generic [ref=f13e26]: ГЛОБАЛФИТНЕС
+        - paragraph [ref=f13e27]: "ИП Погутов НиколайНиколаевичИНН: 700203780500"
+        - navigation "Ссылки сайта" [ref=f13e28]:
+          - link "Главная" [ref=f13e29] [cursor=pointer]:
+            - /url: ../index.html
+          - link "Клубные карты" [ref=f13e30] [cursor=pointer]:
+            - /url: ../membership.html
+          - link "Тренеры" [ref=f13e31] [cursor=pointer]:
+            - /url: ../trainers.html
+          - link "Контакты" [ref=f13e32] [cursor=pointer]:
+            - /url: ../contacts.html
+        - paragraph [ref=f13e33]:
+          - link "Политика конфиденциальности" [ref=f13e34] [cursor=pointer]:
+            - /url: "#privacy"
+          - link "Пользовательское соглашение" [ref=f13e35] [cursor=pointer]:
+            - /url: "#agreement"
+        - generic [ref=f13e36]:
+          - strong [ref=f13e37]: Напишите нам!
+          - link "+7 (913) 848-35-59" [ref=f13e38] [cursor=pointer]:
+            - /url: tel:+79138483559
+          - generic [ref=f13e39]:
+            - link "Telegram" [ref=f13e40] [cursor=pointer]:
+              - /url: "#telegram"
+            - link "WhatsApp" [ref=f13e41] [cursor=pointer]:
+              - /url: "#whatsapp"
+            - link "ВКонтакте" [ref=f13e42] [cursor=pointer]:
+              - /url: "#vk"

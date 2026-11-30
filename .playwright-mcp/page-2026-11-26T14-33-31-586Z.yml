@@ -1,0 +1,77 @@
+- generic [active] [ref=f51e1]:
+  - banner [ref=f51e2]:
+    - generic [ref=f51e3]:
+      - link "Глобал Фитнес — главная" [ref=f51e4] [cursor=pointer]:
+        - /url: index.html
+        - text: ГЛОБАЛ ФИТНЕС
+      - link "Войти" [ref=f51e6] [cursor=pointer]:
+        - /url: auth/login.html
+  - main [ref=f51e7]:
+    - generic [ref=f51e9]:
+      - paragraph [ref=f51e10]: Команда клуба
+      - heading "Тренеры" [level=1] [ref=f51e11]
+      - paragraph [ref=f51e12]: Профессионалы, которые помогут прийти к результату.
+    - generic [ref=f51e14]:
+      - article [ref=f51e15]:
+        - img "Персональный тренер клуба" [ref=f51e16]
+        - heading "Персональный тренер" [level=2] [ref=f51e17]
+        - paragraph [ref=f51e18]: Силовые и функциональные тренировки
+        - link "Записаться на консультацию" [ref=f51e19] [cursor=pointer]:
+          - /url: "#feedback"
+      - article [ref=f51e20]:
+        - img "Тренер групповых программ" [ref=f51e21]
+        - heading "Тренер групповых программ" [level=2] [ref=f51e22]
+        - paragraph [ref=f51e23]: Групповые занятия и развитие выносливости
+        - link "Записаться на консультацию" [ref=f51e24] [cursor=pointer]:
+          - /url: "#feedback"
+      - article [ref=f51e25]:
+        - img "Игорь Чернов" [ref=f51e26]
+        - heading "Чернов Игорь Игоревич" [level=2] [ref=f51e27]
+        - paragraph [ref=f51e28]: "Направление: кроссфит, функциональный тренинг, работа с тяжестями. Опыт: 6 лет в фитнесе. Сертифицированный тренер по кроссфиту."
+        - link "Записаться" [ref=f51e29] [cursor=pointer]:
+          - /url: "#booking"
+      - article [ref=f51e30]:
+        - img "Николай Логутов" [ref=f51e31]
+        - heading "Логутов Николай Николаевич" [level=2] [ref=f51e32]
+        - paragraph [ref=f51e33]: "Направление: силовой и функциональный тренинг. Опыт: 8 лет. Персональные и групповые занятия."
+        - link "Записаться" [ref=f51e34] [cursor=pointer]:
+          - /url: "#booking"
+      - article [ref=f51e35]:
+        - img "Юлия Кузьмина" [ref=f51e36]
+        - heading "Кузьмина Юлия Игоревна" [level=2] [ref=f51e37]
+        - paragraph [ref=f51e38]: "Направление: фитнес-бикини, силовой тренинг для женщин. Опыт: 5 лет тренерской работы."
+        - link "Записаться" [ref=f51e39] [cursor=pointer]:
+          - /url: "#booking"
+      - article [ref=f51e40]:
+        - img "Богдан Маслюк" [ref=f51e41]
+        - heading "Маслюк Богдан Олегович" [level=2] [ref=f51e42]
+        - paragraph [ref=f51e43]: "Направление: бокс, кикбоксинг, единоборства. Опыт: 10 лет тренерской работы."
+        - link "Записаться" [ref=f51e44] [cursor=pointer]:
+          - /url: "#booking"
+      - article [ref=f51e45]:
+        - img "Елизавета Уварова" [ref=f51e46]
+        - heading "Уварова Елизавета Алексеевна" [level=2] [ref=f51e47]
+        - paragraph [ref=f51e48]: "Направление: растяжка, мобильность, восстановление, йога для спортсменов."
+        - link "Записаться" [ref=f51e49] [cursor=pointer]:
+          - /url: "#booking"
+    - generic [ref=f51e51]:
+      - heading "Отзывы о тренерах" [level=2] [ref=f51e52]
+      - generic [ref=f51e53]:
+        - group [ref=f51e54]:
+          - generic [ref=f51e56]:
+            - strong [ref=f51e57]: Милютина Мария
+            - text: 2 сентября 2026
+          - paragraph [ref=f51e58]: Пришла к Дарье на растяжку полгода назад — была уверена, что гибкость это не про меня. Настолько спокойно и по шагам всё объясняет, что уже через месяц я села в наклон и заплакала.
+        - group [ref=f51e59]:
+          - generic [ref=f51e61]:
+            - strong [ref=f51e62]: Ксения Кохан
+            - text: 17 августа 2026
+          - paragraph [ref=f51e63]: Хожу к Богдану на групповые занятия по боксу уже несколько месяцев. Тренировки энергичные, атмосфера дружелюбная.
+  - contentinfo [ref=f51e64]:
+    - generic [ref=f51e65]:
+      - link "Глобал Фитнес — главная" [ref=f51e66] [cursor=pointer]:
+        - /url: index.html
+        - text: ГЛОБАЛ ФИТНЕС
+      - paragraph [ref=f51e67]: © 2026 Global Fitness
+      - link "Контакты" [ref=f51e68] [cursor=pointer]:
+        - /url: contacts.html

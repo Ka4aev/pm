@@ -1,0 +1,109 @@
+- generic [active] [ref=f292e1]:
+  - banner [ref=f292e2]:
+    - generic [ref=f292e3]:
+      - link "Глобал Фитнес — главная" [ref=f292e4] [cursor=pointer]:
+        - /url: ../index.html
+        - text: ГЛОБАЛ ФИТНЕС
+      - navigation "Основная навигация" [ref=f292e5]:
+        - link "Главная" [ref=f292e6] [cursor=pointer]:
+          - /url: ../index.html
+        - link "Абонемент" [ref=f292e7] [cursor=pointer]:
+          - /url: ../membership.html
+        - link "Тренеры" [ref=f292e8] [cursor=pointer]:
+          - /url: ../trainers.html
+        - link "Контакты" [ref=f292e9] [cursor=pointer]:
+          - /url: ../contacts.html
+      - link "Личный кабинет" [ref=f292e11] [cursor=pointer]:
+        - /url: ../profile/index.html
+  - main [ref=f292e12]:
+    - generic [ref=f292e14]:
+      - heading "Профиль" [level=1] [ref=f292e15]
+      - generic [ref=f292e16]:
+        - complementary [ref=f292e17]:
+          - generic [ref=f292e19]:
+            - strong [ref=f292e20]: Мария
+            - generic [ref=f292e21]: Вы с нами уже год!
+          - navigation "Навигация кабинета" [ref=f292e22]:
+            - link "♙ Профиль" [ref=f292e23] [cursor=pointer]:
+              - /url: index.html
+            - link "☆ Мой абонемент" [ref=f292e24] [cursor=pointer]:
+              - /url: my-membership.html
+            - link "◷ История посещений" [ref=f292e25] [cursor=pointer]:
+              - /url: visit-history.html
+            - link "⚙ Настройки" [ref=f292e26] [cursor=pointer]:
+              - /url: settings.html
+          - link "⇥ Выйти" [ref=f292e27] [cursor=pointer]:
+            - /url: ../auth/login.html
+        - generic [ref=f292e28]:
+          - heading "История посещений" [level=2] [ref=f292e29]
+          - generic [ref=f292e30]:
+            - button "Все" [ref=f292e31]
+            - button "Hot Nuts" [ref=f292e32]
+            - button "Растяжка" [ref=f292e33]
+            - button "Проблемные зоны" [ref=f292e34]
+            - button "Здоровая спина" [ref=f292e35]
+            - button "Индивидуальное занятие" [ref=f292e36]
+          - article [ref=f292e37]:
+            - strong [aria-hidden] [ref=f292e38]: ✱
+            - generic [ref=f292e39]:
+              - text: Растяжка Зал №1
+              - generic [ref=f292e40]: 16.10.2026 11:00 - 12:00
+            - generic [ref=f292e41]: Дзямка Дарья Павловна
+          - article [ref=f292e42]:
+            - strong [aria-hidden] [ref=f292e43]: ✱
+            - generic [ref=f292e44]:
+              - text: Свободное посещение
+              - generic [ref=f292e45]: 12.10.2026 11:00 - 12:00
+          - article [ref=f292e46]:
+            - strong [aria-hidden] [ref=f292e47]: ✱
+            - generic [ref=f292e48]:
+              - text: Hot Nuts Зал №1
+              - generic [ref=f292e49]: 07.09.2026 15:30 - 17:00
+            - generic [ref=f292e50]: Дзямка Дарья Павловна
+          - article [ref=f292e51]:
+            - strong [aria-hidden] [ref=f292e52]: ✱
+            - generic [ref=f292e53]:
+              - text: Свободное посещение
+              - generic [ref=f292e54]: 02.09.2026 11:00 - 12:00
+          - article [ref=f292e55]:
+            - strong [aria-hidden] [ref=f292e56]: ✱
+            - generic [ref=f292e57]:
+              - text: Индивидуальное занятие
+              - generic [ref=f292e58]: 31.08.2026 11:00 - 12:00
+            - generic [ref=f292e59]: Маслюк Богдан Олегович
+          - button "Показать еще⌄" [ref=f292e60] [cursor=pointer]
+  - contentinfo [ref=f292e61]:
+    - generic [ref=f292e62]:
+      - generic [ref=f292e63]:
+        - heading "Готовы начать сегодня?" [level=2] [ref=f292e64]
+        - generic [ref=f292e65]:
+          - link "Записаться" [ref=f292e66] [cursor=pointer]:
+            - /url: ../index.html#booking
+          - link "Контакты" [ref=f292e67] [cursor=pointer]:
+            - /url: ../contacts.html
+      - generic [ref=f292e68]:
+        - link "Глобал фитнес" [ref=f292e69] [cursor=pointer]:
+          - /url: ../index.html
+          - generic [ref=f292e70]: ГЛОБАЛФИТНЕС
+        - paragraph [ref=f292e71]: "ИП Погутов НиколайНиколаевичИНН: 700203780500"
+        - navigation "Ссылки сайта" [ref=f292e72]:
+          - link "Главная" [ref=f292e73] [cursor=pointer]:
+            - /url: ../index.html
+          - link "Клубные карты" [ref=f292e74] [cursor=pointer]:
+            - /url: ../membership.html
+          - link "Тренеры" [ref=f292e75] [cursor=pointer]:
+            - /url: ../trainers.html
+          - link "Контакты" [ref=f292e76] [cursor=pointer]:
+            - /url: ../contacts.html
+        - paragraph [ref=f292e77]: Политика конфиденциальностиПользовательское соглашение
+        - generic [ref=f292e78]:
+          - strong [ref=f292e79]: Напишите нам!
+          - link "+7 (913) 848-35-59" [ref=f292e80] [cursor=pointer]:
+            - /url: tel:+79138483559
+          - generic [ref=f292e81]:
+            - link "Telegram" [ref=f292e82] [cursor=pointer]:
+              - /url: "#telegram"
+            - link "WhatsApp" [ref=f292e83] [cursor=pointer]:
+              - /url: "#whatsapp"
+            - link "ВКонтакте" [ref=f292e84] [cursor=pointer]:
+              - /url: "#vk"

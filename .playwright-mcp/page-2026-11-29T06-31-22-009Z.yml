@@ -1,0 +1,112 @@
+- generic [active] [ref=f26e1]:
+  - banner [ref=f26e2]:
+    - generic [ref=f26e3]:
+      - link "Глобал Фитнес — главная" [ref=f26e4] [cursor=pointer]:
+        - /url: ../home-authenticated.html
+        - generic [ref=f26e5]: ГЛОБАЛ
+        - generic [ref=f26e6]: ФИТНЕС
+      - navigation "Основная навигация" [ref=f26e7]:
+        - link "Главная" [ref=f26e8] [cursor=pointer]:
+          - /url: ../index.html
+        - link "Абонемент" [ref=f26e9] [cursor=pointer]:
+          - /url: ../membership.html
+        - link "Тренеры" [ref=f26e10] [cursor=pointer]:
+          - /url: ../trainers.html
+        - link "Контакты" [ref=f26e11] [cursor=pointer]:
+          - /url: ../contacts.html
+      - generic [ref=f26e12]:
+        - link "Уведомления" [ref=f26e13] [cursor=pointer]:
+          - /url: "#notifications"
+        - link "Мария" [ref=f26e14] [cursor=pointer]:
+          - /url: index.html
+  - main [ref=f26e16]:
+    - generic [ref=f26e18]:
+      - heading "Профиль" [level=1] [ref=f26e19]
+      - generic [ref=f26e20]:
+        - complementary [ref=f26e21]:
+          - generic [ref=f26e23]:
+            - strong [ref=f26e24]: Мария
+            - generic [ref=f26e25]: Вы с нами уже год!
+          - navigation "Навигация кабинета" [ref=f26e26]:
+            - link "Профиль" [ref=f26e27] [cursor=pointer]:
+              - /url: index.html
+            - link "Мой абонемент" [ref=f26e29] [cursor=pointer]:
+              - /url: my-membership.html
+            - link "История посещений" [ref=f26e31] [cursor=pointer]:
+              - /url: visit-history.html
+            - link "Настройки" [ref=f26e33] [cursor=pointer]:
+              - /url: settings.html
+          - link "Выйти" [ref=f26e35] [cursor=pointer]:
+            - /url: ../auth/login.html
+        - generic [ref=f26e37]:
+          - generic [ref=f26e38]:
+            - button "Выбрать фотографию профиля" [ref=f26e40]
+            - generic [ref=f26e41]:
+              - strong [ref=f26e42]: Мария Милютина
+              - generic [ref=f26e43]: "id: 8923452"
+            - generic [ref=f26e44]:
+              - img "Медаль" [ref=f26e45]
+              - img "Кубок" [ref=f26e46]
+          - generic [ref=f26e47]:
+            - text: Имя
+            - textbox "Имя" [ref=f26e48]: Мария
+          - generic [ref=f26e49]:
+            - text: Фамилия
+            - textbox "Фамилия" [ref=f26e50]: Милютина
+          - button "Сохранить" [ref=f26e51] [cursor=pointer]
+        - region "Настройки отображения и уведомлений" [ref=f26e52]:
+          - heading "Настройки отображения и уведомлений" [level=2] [ref=f26e53]
+          - button "Смотреть все" [ref=f26e55] [cursor=pointer]
+          - heading "Значки" [level=3] [ref=f26e56]
+          - generic [ref=f26e57]:
+            - checkbox "Показывать только новые значки" [ref=f26e58]
+            - text: Показывать только новые значки
+          - generic [ref=f26e59]:
+            - checkbox "Скрыть значки в профиле" [ref=f26e60]
+            - text: Скрыть значки в профиле
+          - heading "Уведомления" [level=3] [ref=f26e61]
+          - generic [ref=f26e62]:
+            - checkbox "Уведомлять меня о предстоящих записях" [ref=f26e63]
+            - text: Уведомлять меня о предстоящих записях
+          - generic [ref=f26e64]:
+            - checkbox "Уведомлять меня о событиях клуба" [ref=f26e65]
+            - text: Уведомлять меня о событиях клуба
+  - contentinfo [ref=f26e66]:
+    - generic [ref=f26e67]:
+      - generic [ref=f26e68]:
+        - heading "Готовы начать сегодня?" [level=2] [ref=f26e69]
+        - generic [ref=f26e70]:
+          - link "Записаться" [ref=f26e71] [cursor=pointer]:
+            - /url: ../home-authenticated.html#booking
+          - link "Контакты" [ref=f26e72] [cursor=pointer]:
+            - /url: contacts.html
+      - generic [ref=f26e73]:
+        - link "Глобал фитнес" [ref=f26e74] [cursor=pointer]:
+          - /url: index.html
+          - generic [ref=f26e75]: ГЛОБАЛФИТНЕС
+        - paragraph [ref=f26e76]: "ИП Логутов Николай НиколаевичИНН: 700203780500"
+        - navigation "Ссылки сайта" [ref=f26e77]:
+          - link "Главная" [ref=f26e78] [cursor=pointer]:
+            - /url: index.html
+          - link "Клубные карты" [ref=f26e79] [cursor=pointer]:
+            - /url: membership.html
+          - link "Тренеры" [ref=f26e80] [cursor=pointer]:
+            - /url: trainers.html
+          - link "Контакты" [ref=f26e81] [cursor=pointer]:
+            - /url: contacts.html
+        - paragraph [ref=f26e82]:
+          - link "Политика конфиденциальности" [ref=f26e83] [cursor=pointer]:
+            - /url: "#privacy"
+          - link "Пользовательское соглашение" [ref=f26e84] [cursor=pointer]:
+            - /url: "#agreement"
+        - generic [ref=f26e85]:
+          - strong [ref=f26e86]: Напишите нам!
+          - link "+7 (913) 848-35-59" [ref=f26e87] [cursor=pointer]:
+            - /url: tel:+79138483559
+          - generic [ref=f26e88]:
+            - link "Telegram" [ref=f26e89] [cursor=pointer]:
+              - /url: "#telegram"
+            - link "WhatsApp" [ref=f26e90] [cursor=pointer]:
+              - /url: "#whatsapp"
+            - link "ВКонтакте" [ref=f26e91] [cursor=pointer]:
+              - /url: "#vk"

@@ -1,0 +1,127 @@
+- generic [ref=f176e1]:
+  - banner [ref=f176e2]:
+    - generic [ref=f176e3]:
+      - link "Глобал Фитнес — главная" [ref=f176e4] [cursor=pointer]:
+        - /url: index.html
+        - generic [ref=f176e5]: ГЛОБАЛ
+        - generic [ref=f176e6]: ФИТНЕС
+      - button "Открыть меню" [ref=f176e7] [cursor=pointer]
+  - main [ref=f176e11]:
+    - heading "Тренеры" [level=1] [ref=f176e14]
+    - generic [ref=f176e16]:
+      - article [ref=f176e17]:
+        - img "Дарья Дзямка, тренер групповых программ" [ref=f176e18]
+        - heading "Дзямка Дарья Павловна" [level=2] [ref=f176e19]
+        - paragraph [ref=f176e20]:
+          - strong [ref=f176e21]: "Направление:"
+          - text: Групповые программы (растяжка, hot nuts, проблемные зоны, здоровая спина).
+          - strong [ref=f176e22]: "Опыт:"
+          - text: 6 лет преподавания. Сертифицированный инструктор по хатха-йоге и пилатесу. Работает над гибкостью, осанкой и восстановлением после тренировок. Проводит занятия для всех уровней подготовки.
+        - link "Записаться" [ref=f176e23] [cursor=pointer]:
+          - /url: "#booking"
+      - article [ref=f176e24]:
+        - img "Николай Логутов, персональный тренер" [ref=f176e25]
+        - heading "Логутов Николай Николаевич" [level=2] [ref=f176e26]
+        - paragraph [ref=f176e27]:
+          - strong [ref=f176e28]: "Направление:"
+          - text: Силовой тренинг, функциональный тренинг.
+          - strong [ref=f176e29]: "Опыт:"
+          - text: 8 лет тренерской работы. Мастер спорта по пауэрлифтингу. Специализируется на наборе мышечной массы, коррекции техники базовых упражнений и работе с новичками. Ведёт персональные и групповые занятия.
+        - link "Записаться" [ref=f176e30] [cursor=pointer]:
+          - /url: "#booking"
+      - article [ref=f176e31]:
+        - img "Юлия Кузьмина" [ref=f176e32]
+        - heading "Кузьмина Юлия Игоревна" [level=2] [ref=f176e33]
+        - paragraph [ref=f176e34]:
+          - strong [ref=f176e35]: "Направление:"
+          - text: Фитнес-бикини, силовой тренинг для женщин.
+          - strong [ref=f176e36]: "Опыт:"
+          - text: 5 лет тренерской работы. Призёр региональных соревнований по фитнес-бикини. Помогает выстроить тренировки и питание под цель — от похудения до подготовки к сцене. Работает с девушками любого уровня.
+        - link "Записаться" [ref=f176e37] [cursor=pointer]:
+          - /url: "#booking"
+      - article [ref=f176e38]:
+        - img "Богдан Маслюк" [ref=f176e39]
+        - heading "Маслюк Богдан Олегович" [level=2] [ref=f176e40]
+        - paragraph [ref=f176e41]:
+          - strong [ref=f176e42]: "Направление:"
+          - text: Бокс, кикбоксинг, единоборства.
+          - strong [ref=f176e43]: "Опыт:"
+          - text: 10 лет тренерской работы. Мастер спорта по боксу. Специализируется на постановке техники, работе с новичками и функциональной подготовке бойцов. Ведёт персональные и групповые занятия, готовит к любительским соревнованиям.
+        - link "Записаться" [ref=f176e44] [cursor=pointer]:
+          - /url: "#booking"
+      - article [ref=f176e45]:
+        - img "Игорь Чернов" [ref=f176e46]
+        - heading "Чернов Игорь Игоревич" [level=2] [ref=f176e47]
+        - paragraph [ref=f176e48]:
+          - strong [ref=f176e49]: "Направление:"
+          - text: Кроссфит, функциональный тренинг, работа с тяжестями.
+          - strong [ref=f176e50]: "Опыт:"
+          - text: 6 лет в фитнесе. Сертифицированный тренер по кроссфиту (Level 2). Специализируется на развитии силы и выносливости, подготовке к соревнованиям по кроссфиту. Любит сложные комплексы и умеет объяснить их по шагам.
+        - link "Записаться" [ref=f176e51] [cursor=pointer]:
+          - /url: "#booking"
+      - article [ref=f176e52]:
+        - img "Елизавета Уварова" [ref=f176e53]
+        - heading "Уварова Елизавета Алексеевна" [level=2] [ref=f176e54]
+        - paragraph [ref=f176e55]:
+          - strong [ref=f176e56]: "Направление:"
+          - text: Растяжка, мобильность, восстановление, йога для спортсменов.
+          - strong [ref=f176e57]: "Опыт:"
+          - text: 7 лет преподавания. Сертифицированный инструктор по стретчингу и йоге. Работает со спортсменами после травм, помогает вернуть подвижность суставов и снять зажимы.
+        - link "Записаться" [ref=f176e58] [cursor=pointer]:
+          - /url: "#booking"
+    - generic [ref=f176e60]:
+      - heading "Отзывы о тренерах" [level=2] [ref=f176e61]
+      - generic [ref=f176e62]:
+        - article [ref=f176e63]:
+          - generic [ref=f176e64]:
+            - img "Милютина Мария" [ref=f176e65]
+            - generic [ref=f176e66]:
+              - strong [ref=f176e67]: Милютина Мария
+              - generic [ref=f176e68]: 2 сентября 2026
+          - paragraph [ref=f176e69]: Пришла к Дарье на растяжку полгода назад — была уверена, что гибкость это «не про меня». Она настолько спокойно и по шагам всё объясняет, что уже через месяц я села в наклон и заплакала.
+        - article [ref=f176e70]:
+          - generic [ref=f176e71]:
+            - img "Ксения Кохан" [ref=f176e72]
+            - generic [ref=f176e73]:
+              - strong [ref=f176e74]: Ксения Кохан
+              - generic [ref=f176e75]: 17 августа 2026
+          - paragraph [ref=f176e76]: "Хожу к Богдану на групповые занятия по боксу уже несколько месяцев. Он очень внимательный: видит каждого, поправляет технику ударов, следит, чтобы никто не травмировался. При этом атмосфера на тренировках дружелюбная — никакого «армейского» давления."
+  - contentinfo [ref=f176e77]:
+    - generic [ref=f176e78]:
+      - generic [ref=f176e79]:
+        - heading "Готовы начать сегодня?" [level=2] [ref=f176e80]
+        - generic [ref=f176e81]:
+          - link "Записаться" [ref=f176e82] [cursor=pointer]:
+            - /url: index.html#booking
+          - link "Контакты" [ref=f176e83] [cursor=pointer]:
+            - /url: contacts.html
+      - generic [ref=f176e84]:
+        - link "Глобал фитнес" [ref=f176e85] [cursor=pointer]:
+          - /url: index.html
+          - generic [ref=f176e86]: ГЛОБАЛФИТНЕС
+        - paragraph [ref=f176e87]: "ИП Логутов Николай НиколаевичИНН: 700203780500"
+        - navigation "Ссылки сайта" [ref=f176e88]:
+          - link "Главная" [ref=f176e89] [cursor=pointer]:
+            - /url: index.html
+          - link "Клубные карты" [ref=f176e90] [cursor=pointer]:
+            - /url: membership.html
+          - link "Тренеры" [ref=f176e91] [cursor=pointer]:
+            - /url: trainers.html
+          - link "Контакты" [ref=f176e92] [cursor=pointer]:
+            - /url: contacts.html
+        - paragraph [ref=f176e93]:
+          - link "Политика конфиденциальности" [ref=f176e94] [cursor=pointer]:
+            - /url: "#privacy"
+          - link "Пользовательское соглашение" [ref=f176e95] [cursor=pointer]:
+            - /url: "#agreement"
+        - generic [ref=f176e96]:
+          - strong [ref=f176e97]: Напишите нам!
+          - link "+7 (913) 848-35-59" [ref=f176e98] [cursor=pointer]:
+            - /url: tel:+79138483559
+          - generic [ref=f176e99]:
+            - link "Telegram" [ref=f176e100] [cursor=pointer]:
+              - /url: "#telegram"
+            - link "WhatsApp" [ref=f176e101] [cursor=pointer]:
+              - /url: "#whatsapp"
+            - link "ВКонтакте" [ref=f176e102] [cursor=pointer]:
+              - /url: "#vk"

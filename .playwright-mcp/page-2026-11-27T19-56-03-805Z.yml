@@ -1,0 +1,186 @@
+- generic [active] [ref=f58e1]:
+  - banner [ref=f58e2]:
+    - generic [ref=f58e3]:
+      - link "Глобал Фитнес — главная" [ref=f58e4] [cursor=pointer]:
+        - /url: index.html
+        - generic [ref=f58e5]: ГЛОБАЛ
+        - generic [ref=f58e6]: ФИТНЕС
+      - button "Открыть меню" [ref=f58e7] [cursor=pointer]
+  - main [ref=f58e11]:
+    - region "Начни сегодня" [ref=f58e12]:
+      - generic [ref=f58e13]:
+        - generic [ref=f58e14]:
+          - heading "Начни сегодня" [level=1] [ref=f58e15]
+          - paragraph [ref=f58e16]: Тренажёрный зал в центре Томска
+        - generic [ref=f58e17]:
+          - link "Выбрать карту" [ref=f58e18] [cursor=pointer]:
+            - /url: membership.html
+          - link "Как доехать" [ref=f58e19] [cursor=pointer]:
+            - /url: "#contacts"
+    - region "О нас" [ref=f58e20]:
+      - generic [ref=f58e21]:
+        - heading "О нас" [level=2] [ref=f58e22]
+        - generic [ref=f58e23]:
+          - img "Занятия в групповом зале" [ref=f58e24]
+          - paragraph [ref=f58e25]: Тренажёрный зал, кардиозона, зона групповых занятий — всё, что нужно для тренировок любого уровня.
+          - paragraph [ref=f58e26]: Работаем с раннего утра до позднего вечера — тренируйся тогда, когда удобно тебе.
+          - img "Атлет во время тренировки" [ref=f58e27]
+          - img "Персональная тренировка" [ref=f58e28]
+          - img "Упражнение на баланс" [ref=f58e29]
+          - paragraph [ref=f58e30]: Расположены в самом центре города, рядом с удобными подъездными путями. Для автовладельцев — своя парковка.
+          - img "Растяжка после тренировки" [ref=f58e31]
+          - paragraph [ref=f58e32]: "Больше активности — больше бонусов: участвуй в челленджах и событиях клуба."
+    - region "Отзывы" [ref=f58e33]:
+      - generic [ref=f58e34]:
+        - heading "Отзывы" [level=2] [ref=f58e35]
+        - generic [ref=f58e36]:
+          - article [ref=f58e37]:
+            - generic [ref=f58e39]:
+              - strong [ref=f58e40]: Кобяков Кобяк
+              - generic [ref=f58e41]: 25 сентября 2026
+            - paragraph [ref=f58e42]: Удачное расположение, приветливый персонал, чистота и свежесть, несколько качественных разнонаправленных тренировочных зон, душ-фен, кофе-коктейли, отличный плейлист, - что ещё нужно для хорошей тренировки? Правильно - обязательная разминка. Там очень хорошо ;)
+          - article [ref=f58e43]:
+            - generic [ref=f58e45]:
+              - strong [ref=f58e46]: Кристина Мейдер
+              - generic [ref=f58e47]: 15 августа 2026
+            - paragraph [ref=f58e48]: Очень позитивное впечатление оставил фитнесс клуб. Сочные цвета, улыбчивый персонал, светлое помещение с большим количеством окон, что радует на фоне кучи переделанных под залы подвалов. Администраторы всегда рады, никакого напускного пафоса, помогут, объяснят, покажут. Отдельное спасибо хочется сказать администраторам за внимание к каждому посетителю и тренерам за понятные рекомендации. Благодаря этому здесь комфортно и новичкам, и тем, кто тренируется давно. С удовольствием возвращаюсь сюда каждую неделю.
+    - region "Зоны клуба" [ref=f58e49]:
+      - generic [ref=f58e50]:
+        - heading "Зоны клуба" [level=2] [ref=f58e51]
+        - generic [ref=f58e52]:
+          - link "Зона групповых занятий" [ref=f58e53] [cursor=pointer]:
+            - /url: trainers.html
+          - link "Тренажёрный зал" [ref=f58e55] [cursor=pointer]:
+            - /url: membership.html
+          - link "Фито-бар" [ref=f58e57] [cursor=pointer]:
+            - /url: contacts.html
+          - link "Кардиозона" [ref=f58e59] [cursor=pointer]:
+            - /url: membership.html
+    - region "Вопрос — ответ" [ref=f58e61]:
+      - generic [ref=f58e62]:
+        - heading "Вопрос — ответ" [level=2] [ref=f58e63]
+        - generic [ref=f58e64]:
+          - group [ref=f58e65]:
+            - generic "Где вы находитесь?" [ref=f58e66] [cursor=pointer]
+            - paragraph [ref=f58e67]: Мы в центре Томска — улица Трифонова, 22.
+          - group [ref=f58e68]:
+            - generic "Что входит в клубную карту?" [ref=f58e69] [cursor=pointer]
+          - group [ref=f58e70]:
+            - generic "Что такое заморозка клубной карты?" [ref=f58e71] [cursor=pointer]
+  - contentinfo [ref=f58e72]:
+    - generic [ref=f58e73]:
+      - generic [ref=f58e74]:
+        - heading "Готовы начать сегодня?" [level=2] [ref=f58e75]
+        - generic [ref=f58e76]:
+          - link "Записаться" [ref=f58e77] [cursor=pointer]:
+            - /url: index.html#booking
+          - link "Контакты" [ref=f58e78] [cursor=pointer]:
+            - /url: contacts.html
+      - generic [ref=f58e79]:
+        - link "Глобал фитнес" [ref=f58e80] [cursor=pointer]:
+          - /url: index.html
+          - generic [ref=f58e81]: ГЛОБАЛФИТНЕС
+        - paragraph [ref=f58e82]: "ИП Логутов Николай НиколаевичИНН: 700203780500"
+        - navigation "Ссылки сайта" [ref=f58e83]:
+          - link "Главная" [ref=f58e84] [cursor=pointer]:
+            - /url: index.html
+          - link "Клубные карты" [ref=f58e85] [cursor=pointer]:
+            - /url: membership.html
+          - link "Тренеры" [ref=f58e86] [cursor=pointer]:
+            - /url: trainers.html
+          - link "Контакты" [ref=f58e87] [cursor=pointer]:
+            - /url: contacts.html
+        - paragraph [ref=f58e88]:
+          - link "Политика конфиденциальности" [ref=f58e89] [cursor=pointer]:
+            - /url: "#privacy"
+          - link "Пользовательское соглашение" [ref=f58e90] [cursor=pointer]:
+            - /url: "#agreement"
+        - generic [ref=f58e91]:
+          - strong [ref=f58e92]: Напишите нам!
+          - link "+7 (913) 848-35-59" [ref=f58e93] [cursor=pointer]:
+            - /url: tel:+79138483559
+          - generic [ref=f58e94]:
+            - link "Telegram" [ref=f58e95] [cursor=pointer]:
+              - /url: "#telegram"
+            - link "WhatsApp" [ref=f58e96] [cursor=pointer]:
+              - /url: "#whatsapp"
+            - link "ВКонтакте" [ref=f58e97] [cursor=pointer]:
+              - /url: "#vk"
+  - region "Запись на занятие" [ref=f58e98]:
+    - link "Закрыть" [ref=f58e99] [cursor=pointer]:
+      - /url: "#"
+    - generic [ref=f58e100]:
+      - link "Закрыть" [ref=f58e101] [cursor=pointer]:
+        - /url: "#"
+        - text: ×
+      - heading "Запись на занятие" [level=2] [ref=f58e102]
+      - generic [ref=f58e103]:
+        - generic [ref=f58e104]:
+          - heading "Выберите желаемую дату" [level=3] [ref=f58e105]
+          - generic [aria-hidden] [ref=f58e106]:
+            - generic [ref=f58e107]: ПН
+            - generic [ref=f58e108]: ВТ
+            - generic [ref=f58e109]: СР
+            - generic [ref=f58e110]: ЧТ
+            - generic [ref=f58e111]: ПТ
+            - generic [ref=f58e112]: СБ
+            - generic [ref=f58e113]: ВС
+          - paragraph [ref=f58e114]: Ноябрь 2026
+          - group "Ноябрь 2026" [ref=f58e115]:
+            - generic [ref=f58e116]: "26"
+            - generic [ref=f58e117]: "27"
+            - generic [ref=f58e118]: "28"
+            - generic [ref=f58e119]: "29"
+            - generic [ref=f58e120]: "30"
+            - generic [ref=f58e121]: "31"
+            - generic [ref=f58e122]: "1"
+            - generic [ref=f58e123]: "2"
+            - generic [ref=f58e124]: "3"
+            - generic [ref=f58e125]: "4"
+            - generic [ref=f58e126]: "5"
+            - generic [ref=f58e127]: "6"
+            - generic [ref=f58e128]: "7"
+            - generic [ref=f58e129]: "8"
+            - generic [ref=f58e130]: "9"
+            - generic [ref=f58e131]: "10"
+            - generic [ref=f58e132]: "11"
+            - generic [ref=f58e133]: "12"
+            - generic [ref=f58e134]: "13"
+            - generic [ref=f58e135]: "14"
+            - generic [ref=f58e136]: "15"
+            - generic [ref=f58e137]: "16"
+            - generic [ref=f58e138]: "17"
+            - generic [ref=f58e139]: "18"
+            - generic [ref=f58e140]: "19"
+            - generic [ref=f58e141]: "20"
+            - generic [ref=f58e142]: "21"
+            - generic [ref=f58e143]: "22"
+            - generic [ref=f58e144]: "23"
+            - generic [ref=f58e145]: "24"
+            - generic [ref=f58e146]: "25"
+            - generic [ref=f58e147]: "26"
+            - generic [ref=f58e148]: "27"
+            - generic [ref=f58e149]: "28"
+            - generic [ref=f58e150]: "29"
+            - generic [ref=f58e151]: "30"
+        - generic [ref=f58e152]:
+          - heading "Выберите подходящее время" [level=3] [ref=f58e153]
+          - generic [ref=f58e154]:
+            - button "11:00" [ref=f58e155]
+            - button "12:00" [ref=f58e156]
+            - button "13:00" [ref=f58e157]
+            - button "15:00" [ref=f58e158]
+            - button "16:00" [ref=f58e159]
+            - button "17:00" [ref=f58e160]
+            - button "18:00" [ref=f58e161]
+          - generic [ref=f58e162]:
+            - text: Ваше имя
+            - textbox "Ваше имя" [ref=f58e163]:
+              - /placeholder: Имя
+          - generic [ref=f58e164]:
+            - text: Номер телефона
+            - textbox "Номер телефона" [ref=f58e165]
+          - generic [ref=f58e166]:
+            - checkbox "Согласие на обработку персональных данных." [ref=f58e167]
+            - generic [ref=f58e168]: Согласие на обработку персональных данных.
+          - button "Записаться" [ref=f58e169] [cursor=pointer]

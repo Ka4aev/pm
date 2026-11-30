@@ -1,0 +1,542 @@
+<!doctype html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta name="theme-color" content="#202020" />
+        <title>Настройки — Global Fitness</title>
+        <link rel="stylesheet" href="../../css/main.css" />
+        <link rel="stylesheet" href="../../css/profile/main.css" />
+        <link rel="stylesheet" href="../../css/profile/settings/main.css" />
+        <link rel="stylesheet" href="../../css/mobile.css" />
+        <link rel="stylesheet" href="../../css/profile/settings/media.css" />
+        <link rel="stylesheet" href="../../css/footer.css" />
+        <link rel="stylesheet" href="../../css/header.css" />
+        <link rel="stylesheet" href="../../css/button.css" />
+        <link rel="stylesheet" href="../../css/notifications.css" />
+    </head>
+    <body class="page page--profile page--settings page--authenticated">
+        <header class="site-header">
+            <div class="container site-header__inner">
+                <a
+                    class="brand"
+                    href="../home-authenticated.html"
+                    aria-label="Глобал Фитнес — главная"
+                >
+                    <span>ГЛОБАЛ</span> <span class="brand__accent">ФИТНЕС</span>
+                </a>
+                <nav class="site-nav" aria-label="Основная навигация">
+                    <a href="../index.html">Главная</a>
+                    <a href="../membership.html">Абонемент</a>
+                    <a href="../trainers.html">Тренеры</a>
+                    <a href="../contacts.html">Контакты</a>
+                </nav>
+                <div class="site-header__actions site-header__actions--with-drawer">
+                    <a
+                        class="site-header__notification"
+                        href="#notifications"
+                        aria-label="Уведомления"
+                    >
+                        <img class="site-header__bell" src="../../icons/ring.svg" alt="" />
+                    </a>
+                    <a class="profile-menu__link" href="index.html">
+                        <img
+                            src="../../images/menu/maria-avatar.png"
+                            alt=""
+                            width="47"
+                            height="47"
+                        />
+                        <span>Мария</span>
+                    </a>
+                    <a
+                        class="mobile-menu-trigger"
+                        id="mobile-menu-trigger"
+                        href="#mobile-navigation"
+                        aria-label="Открыть меню"
+                        aria-controls="mobile-navigation"
+                    >
+                        <span class="mobile-menu-trigger__icon" aria-hidden="true"></span>
+                    </a>
+                </div>
+            </div>
+        </header>
+        <aside
+            class="mobile-menu--drawer"
+            id="mobile-navigation"
+            aria-label="Мобильное меню"
+            tabindex="-1"
+        >
+            <a
+                class="mobile-menu__shade"
+                href="#mobile-menu-trigger"
+                aria-label="Закрыть меню"
+                tabindex="-1"
+            ></a>
+            <div class="mobile-menu__panel">
+
+                <div class="mobile-menu__identity">
+                    <a
+                        class="mobile-menu__notification"
+                        href="#mobile-notifications"
+                        aria-label="Уведомления"
+                    >
+                        <img src="../../icons/ring.svg" alt="" width="25" height="25" />
+                    </a>
+                    <a class="mobile-menu__user" href="../profile/index.html">
+                        <img
+                            src="../../images/menu/maria-avatar.png"
+                            alt=""
+                            width="40"
+                            height="40"
+                        />
+                        <span><strong>Мария</strong><small>Вы с нами уже год!</small></span>
+                    </a>
+                </div>
+                <nav class="mobile-menu__account" aria-label="Навигация личного кабинета">
+                    <a href="../profile/index.html">
+                        <img src="../../icons/user-profile.svg" alt="" width="22" height="22" />
+                        Профиль
+                    </a>
+                    <a href="../profile/my-membership.html">
+                        <img src="../../icons/star-profile.svg" alt="" width="23" height="23" />
+                        Мой абонемент
+                    </a>
+                    <a href="../profile/visit-history.html">
+                        <img src="../../icons/time-profile.svg" alt="" width="23" height="23" />
+                        История посещений
+                    </a>
+                    <a href="../profile/settings.html" aria-current="page">
+                        <img src="../../icons/setting-profile.svg" alt="" width="23" height="23" />
+                        Настройки
+                    </a>
+                </nav>
+                <nav class="mobile-menu__links" aria-label="Основная навигация">
+                    <a href="../home-authenticated.html">Главная</a>
+                    <a href="../membership.html">Абонемент</a>
+                    <a href="../trainers.html">Тренеры</a>
+                    <a href="../contacts.html">Контакты</a>
+                </nav>
+                <a class="mobile-menu__logout" href="../index.html">
+                    <img src="../../icons/exit-profile.svg" alt="" width="21" height="21" />
+                    Выйти
+                </a>
+            </div>
+        </aside>
+        <main class="page-main">
+            <section class="profile-area">
+                <div class="container">
+                    <h1 class="profile-heading">Настройки</h1>
+                    <div class="profile-layout">
+                        <aside class="profile-sidebar">
+                            <div class="profile-sidebar__user">
+                                <img src="../../images/profile/avatar-user.png" alt="" />
+                                <div><strong>Мария</strong><small>Вы с нами уже год!</small></div>
+                            </div>
+                            <nav class="profile-sidebar__nav" aria-label="Навигация кабинета">
+                                <a href="index.html">
+                                    <img src="../../icons/user-profile.svg" alt="" />
+                                    <span>Профиль</span>
+                                </a>
+                                <a href="my-membership.html">
+                                    <img src="../../icons/star-profile.svg" alt="" />
+                                    <span>Мой абонемент</span>
+                                </a>
+                                <a href="visit-history.html">
+                                    <img src="../../icons/time-profile.svg" alt="" />
+                                    <span>История посещений</span>
+                                </a>
+                                <a class="is-active" href="settings.html">
+                                    <img src="../../icons/setting-profile.svg" alt="" />
+                                    <span>Настройки</span>
+                                </a>
+                            </nav>
+                            <a class="profile-sidebar__logout" href="../index.html">
+                                <img src="../../icons/exit-profile.svg" alt="" />
+                                <span>Выйти</span>
+                            </a>
+                        </aside>
+                        <form class="settings-panel">
+                            <div class="settings-identity">
+                                <label class="settings-identity__avatar">
+                                    <img
+                                        class="settings-identity__photo"
+                                        src="../../images/profile/avatar-user.png"
+                                        alt=""
+                                        width="161"
+                                        height="161"
+                                    />
+                                    <img
+                                        class="settings-identity__edit"
+                                        src="../../icons/edit.svg"
+                                        alt=""
+                                        width="50"
+                                        height="50"
+                                    />
+                                    <input
+                                        class="settings-identity__file"
+                                        type="file"
+                                        name="avatar"
+                                        accept="image/*"
+                                        aria-label="Выбрать фотографию профиля"
+                                    />
+                                </label>
+                                <div><strong>Мария Милютина</strong><span>id: 8923452</span></div>
+                                <div class="achievement-list">
+                                    <img
+                                        src="../../icons/achievements/achievement.svg"
+                                        alt="Медаль"
+                                    />
+                                    <img src="../../icons/kubok.svg" alt="Кубок" />
+                                </div>
+                            </div>
+                            <label class="field"
+                                >Имя<input
+                                    type="text"
+                                    name="first-name"
+                                    autocomplete="given-name"
+                                    value="Мария"
+                            /></label>
+                            <label class="field"
+                                >Фамилия<input
+                                    type="text"
+                                    name="last-name"
+                                    autocomplete="family-name"
+                                    value="Милютина"
+                            /></label>
+                            <button class="button" type="submit">Сохранить</button>
+                        </form>
+                        <section
+                            class="settings-notifications"
+                            aria-labelledby="settings-notifications-title"
+                        >
+                            <h2 id="settings-notifications-title">
+                                Настройки отображения и уведомлений
+                            </h2>
+                            <div class="settings-achievements" aria-hidden="true">
+                                <img src="../../icons/achievements/achievement.svg" alt="" />
+                                <img src="../../icons/kubok.svg" alt="" />
+                                <img src="../../icons/achievements/achievement-12.svg" alt="" />
+                                <img src="../../icons/achievements/achievement-13.svg" alt="" />
+                            </div>
+                            <a class="button" href="#achievements">Смотреть все</a>
+                            <h3>Значки</h3>
+                            <label
+                                ><input class="checkbox" type="checkbox" />Показывать только новые
+                                значки</label
+                            >
+                            <label
+                                ><input class="checkbox" type="checkbox" />Скрыть значки в
+                                профиле</label
+                            >
+                            <h3>Уведомления</h3>
+                            <label
+                                ><input class="checkbox" type="checkbox" />Уведомлять меня о
+                                предстоящих записях</label
+                            >
+                            <label
+                                ><input class="checkbox" type="checkbox" />Уведомлять меня о
+                                событиях клуба</label
+                            >
+                        </section>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <section class="modal" id="achievements" aria-labelledby="achievements-title">
+            <a class="modal__backdrop" href="#" aria-label="Закрыть коллекцию значков"></a>
+            <div class="modal__dialog achievements-modal" role="dialog" aria-modal="true">
+                <a class="modal__close" href="#" aria-label="Закрыть">×</a>
+                <h2 class="achievements-modal__title" id="achievements-title">Коллекция значков</h2>
+                <p class="achievements-modal__description">
+                    Можете выбрать до 2 значков, которые будут отображаться у вас в профиле
+                </p>
+                <div class="achievements-modal__grid" role="group" aria-label="Выбор значков">
+                    <label class="achievement-choice"
+                        ><input
+                            class="checkbox achievement-choice__input"
+                            type="checkbox"
+                            checked
+                            aria-label="Медаль 1" /><img
+                            class="achievement-choice__image"
+                            src="../../icons/achievements/achievement.svg"
+                            alt=""
+                            width="110"
+                            height="110"
+                    /></label>
+                    <label class="achievement-choice"
+                        ><input
+                            class="checkbox achievement-choice__input"
+                            type="checkbox"
+                            checked
+                            aria-label="Кубок 1" /><img
+                            class="achievement-choice__image"
+                            src="../../icons/kubok.svg"
+                            alt=""
+                            width="110"
+                            height="110"
+                    /></label>
+                    <label class="achievement-choice"
+                        ><input
+                            class="checkbox achievement-choice__input"
+                            type="checkbox"
+                            aria-label="Искры 1" /><img
+                            class="achievement-choice__image"
+                            src="../../icons/achievements/achievement-12.svg"
+                            alt=""
+                            width="110"
+                            height="110"
+                    /></label>
+                    <label class="achievement-choice"
+                        ><input
+                            class="checkbox achievement-choice__input"
+                            type="checkbox"
+                            aria-label="Кубок с символом валюты 1" /><img
+                            class="achievement-choice__image"
+                            src="../../icons/achievements/achievement-13.svg"
+                            alt=""
+                            width="110"
+                            height="110"
+                    /></label>
+                    <label class="achievement-choice"
+                        ><input
+                            class="checkbox achievement-choice__input"
+                            type="checkbox"
+                            aria-label="Медаль 2" /><img
+                            class="achievement-choice__image"
+                            src="../../icons/achievements/achievement.svg"
+                            alt=""
+                            width="110"
+                            height="110"
+                    /></label>
+                    <label class="achievement-choice"
+                        ><input
+                            class="checkbox achievement-choice__input"
+                            type="checkbox"
+                            aria-label="Кубок 2" /><img
+                            class="achievement-choice__image"
+                            src="../../icons/kubok.svg"
+                            alt=""
+                            width="110"
+                            height="110"
+                    /></label>
+                    <label class="achievement-choice"
+                        ><input
+                            class="checkbox achievement-choice__input"
+                            type="checkbox"
+                            aria-label="Кубок 3" /><img
+                            class="achievement-choice__image"
+                            src="../../icons/kubok.svg"
+                            alt=""
+                            width="110"
+                            height="110"
+                    /></label>
+                    <label class="achievement-choice"
+                        ><input
+                            class="checkbox achievement-choice__input"
+                            type="checkbox"
+                            aria-label="Медаль 3" /><img
+                            class="achievement-choice__image"
+                            src="../../icons/achievements/achievement.svg"
+                            alt=""
+                            width="110"
+                            height="110"
+                    /></label>
+                    <label class="achievement-choice"
+                        ><input
+                            class="checkbox achievement-choice__input"
+                            type="checkbox"
+                            aria-label="Кубок с символом валюты 2" /><img
+                            class="achievement-choice__image"
+                            src="../../icons/achievements/achievement-13.svg"
+                            alt=""
+                            width="110"
+                            height="110"
+                    /></label>
+                    <label class="achievement-choice"
+                        ><input
+                            class="checkbox achievement-choice__input"
+                            type="checkbox"
+                            aria-label="Искры 2" /><img
+                            class="achievement-choice__image"
+                            src="../../icons/achievements/achievement-12.svg"
+                            alt=""
+                            width="110"
+                            height="110"
+                    /></label>
+                    <label class="achievement-choice"
+                        ><input
+                            class="checkbox achievement-choice__input"
+                            type="checkbox"
+                            aria-label="Кубок 4" /><img
+                            class="achievement-choice__image"
+                            src="../../icons/kubok.svg"
+                            alt=""
+                            width="110"
+                            height="110"
+                    /></label>
+                    <label class="achievement-choice"
+                        ><input
+                            class="checkbox achievement-choice__input"
+                            type="checkbox"
+                            aria-label="Медаль 4" /><img
+                            class="achievement-choice__image"
+                            src="../../icons/achievements/achievement.svg"
+                            alt=""
+                            width="110"
+                            height="110"
+                    /></label>
+                    <label class="achievement-choice"
+                        ><input
+                            class="checkbox achievement-choice__input"
+                            type="checkbox"
+                            aria-label="Искры 3" /><img
+                            class="achievement-choice__image"
+                            src="../../icons/achievements/achievement-12.svg"
+                            alt=""
+                            width="110"
+                            height="110"
+                    /></label>
+                    <label class="achievement-choice"
+                        ><input
+                            class="checkbox achievement-choice__input"
+                            type="checkbox"
+                            aria-label="Кубок 5" /><img
+                            class="achievement-choice__image"
+                            src="../../icons/kubok.svg"
+                            alt=""
+                            width="110"
+                            height="110"
+                    /></label>
+                </div>
+                <a class="button achievements-modal__save" href="#">Сохранить</a>
+            </div>
+        </section>
+        <footer class="site-footer" id="contacts">
+            <div class="container">
+                <div class="footer-cta">
+                    <h2>Готовы начать сегодня?</h2>
+                    <div>
+                        <a class="button" href="../home-authenticated.html#booking">Записаться</a>
+                        <a class="button button--outline" href="contacts.html">Контакты</a>
+                    </div>
+                </div>
+                <div class="footer-main">
+                    <a class="brand brand--footer" href="index.html" aria-label="Глобал фитнес">
+                        <span class="brand__name">ГЛОБАЛ<br />ФИТНЕС</span>
+                    </a>
+                    <p>ИП Логутов Николай Николаевич<br />ИНН: 700203780500</p>
+                    <nav aria-label="Ссылки сайта">
+                        <a href="index.html">Главная</a>
+                        <a href="membership.html">Клубные карты</a>
+                        <a href="trainers.html">Тренеры</a>
+                        <a href="contacts.html">Контакты</a>
+                    </nav>
+                    <p>
+                        <a href="#privacy">Политика конфиденциальности</a><br /><a href="#agreement"
+                            >Пользовательское соглашение</a
+                        >
+                    </p>
+                    <div>
+                        <strong>Напишите нам!</strong>
+                        <a class="footer-phone" href="tel:+79138483559">+7 (913) 848-35-59</a>
+                        <div class="social-links">
+                            <a href="#telegram" aria-label="Telegram"
+                                ><img src="../../icons/telegram.svg" alt=""
+                            /></a>
+                            <a href="#whatsapp" aria-label="WhatsApp"
+                                ><img src="../../icons/whatsapp.svg" alt=""
+                            /></a>
+                            <a href="#vk" aria-label="ВКонтакте"
+                                ><img src="../../icons/vk.svg" alt=""
+                            /></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <span class="notifications-return" id="mobile-notifications" tabindex="-1"></span>
+        <section
+            class="modal modal--notifications"
+            id="notifications"
+            aria-labelledby="notifications-title"
+        >
+            <a class="modal__backdrop" href="#" aria-label="Закрыть уведомления"></a>
+            <a
+                class="modal__backdrop notifications-modal__return"
+                href="#mobile-navigation"
+                aria-label="Вернуться в меню"
+                tabindex="-1"
+            ></a>
+            <div class="notifications-modal__panel" role="dialog" aria-modal="true">
+                <header class="notifications-modal__header">
+                    <h2 class="notifications-modal__title" id="notifications-title">Уведомления</h2>
+                    <a class="notifications-modal__close" href="#" aria-label="Закрыть уведомления">
+                        <img src="../../icons/cross.svg" alt="" />
+                    </a>
+                    <a
+                        class="notifications-modal__close notifications-modal__return"
+                        href="#mobile-navigation"
+                        aria-label="Вернуться в меню"
+                    >
+                        <img src="../../icons/cross.svg" alt="" />
+                    </a>
+                </header>
+                <div class="notifications-modal__list" tabindex="0">
+                    <article class="notification-card">
+                        <div class="notification-card__heading">
+                            <h3>Напоминание о тренировке</h3>
+                            <time datetime="2026-11-26T10:30">5 минут назад</time>
+                        </div>
+                        <p>
+                            Завтра у вас запланировано занятие: Дзямка Дарья Павловна, 11:00–12:00
+                            Растяжка, Зал №1
+                        </p>
+                    </article>
+                    <article class="notification-card">
+                        <div class="notification-card__heading">
+                            <h3>Новое событие клуба</h3>
+                            <time datetime="2026-11-26T08:35">2 часа назад</time>
+                        </div>
+                        <p>
+                            В спортивном клубе стартовало новое событие «Первопроходец». Чтобы
+                            узнать подробности перейдите в профиль или узнайте на стойке у
+                            менеджера.
+                        </p>
+                    </article>
+                    <article class="notification-card">
+                        <div class="notification-card__heading">
+                            <h3>Технические работы</h3>
+                            <time datetime="2026-11-21">5 дней назад</time>
+                        </div>
+                        <p>
+                            Уважаемые посетители! Сегодня с 23:00 до 02:00 в системе клуба будут
+                            проводиться технические работы. В это время личный кабинет и запись на
+                            занятия могут быть недоступны. Приносим извинения за временные
+                            неудобства.
+                        </p>
+                    </article>
+                    <article class="notification-card">
+                        <div class="notification-card__heading">
+                            <h3>Расписание обновлено</h3>
+                            <time datetime="2026-11-19">7 дней назад</time>
+                        </div>
+                        <p>
+                            Добавили новые занятия в вечернее расписание. Выберите удобное время и
+                            запишитесь в личном кабинете.
+                        </p>
+                    </article>
+                    <article class="notification-card">
+                        <div class="notification-card__heading">
+                            <h3>Специальное предложение</h3>
+                            <time datetime="2026-11-14">12 дней назад</time>
+                        </div>
+                        <p>
+                            Для участников клуба действует персональное предложение на продление
+                            абонемента до конца месяца.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </body>
+</html>

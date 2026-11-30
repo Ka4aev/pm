@@ -1,0 +1,111 @@
+- generic [active] [ref=f801e1]:
+  - banner [ref=f801e2]:
+    - generic [ref=f801e3]:
+      - link "Глобал Фитнес — главная" [ref=f801e4] [cursor=pointer]:
+        - /url: ../home-authenticated.html
+        - generic [ref=f801e5]: ГЛОБАЛ
+        - generic [ref=f801e6]: ФИТНЕС
+      - navigation "Основная навигация" [ref=f801e7]:
+        - link "Главная" [ref=f801e8] [cursor=pointer]:
+          - /url: ../index.html
+        - link "Абонемент" [ref=f801e9] [cursor=pointer]:
+          - /url: ../membership.html
+        - link "Тренеры" [ref=f801e10] [cursor=pointer]:
+          - /url: ../trainers.html
+        - link "Контакты" [ref=f801e11] [cursor=pointer]:
+          - /url: ../contacts.html
+      - generic [ref=f801e12]:
+        - link "Уведомления" [ref=f801e13] [cursor=pointer]:
+          - /url: "#notifications"
+        - link [ref=f801e14] [cursor=pointer]:
+          - /url: index.html
+  - main [ref=f801e15]:
+    - generic [ref=f801e17]:
+      - heading "Профиль" [level=1] [ref=f801e18]
+      - generic [ref=f801e19]:
+        - complementary [ref=f801e20]:
+          - generic [ref=f801e22]:
+            - strong [ref=f801e23]: Мария
+            - generic [ref=f801e24]: Вы с нами уже год!
+          - navigation "Навигация кабинета" [ref=f801e25]:
+            - link "Профиль" [ref=f801e26] [cursor=pointer]:
+              - /url: index.html
+            - link "Мой абонемент" [ref=f801e28] [cursor=pointer]:
+              - /url: my-membership.html
+            - link "История посещений" [ref=f801e30] [cursor=pointer]:
+              - /url: visit-history.html
+            - link "Настройки" [ref=f801e32] [cursor=pointer]:
+              - /url: settings.html
+          - link "Выйти" [ref=f801e34] [cursor=pointer]:
+            - /url: ../auth/login.html
+        - generic [ref=f801e36]:
+          - generic [ref=f801e37]:
+            - generic:
+              - strong [ref=f801e38]: Мария Милютина
+              - generic [ref=f801e39]: "id: 8923452"
+            - generic:
+              - img "Медаль"
+              - img "Кубок"
+          - generic [ref=f801e40]:
+            - text: Имя
+            - textbox "Имя" [ref=f801e41]: Мария
+          - generic [ref=f801e42]:
+            - text: Фамилия
+            - textbox "Фамилия" [ref=f801e43]: Милютина
+          - button "Сохранить" [ref=f801e44] [cursor=pointer]
+        - region "Настройки отображения и уведомлений" [ref=f801e45]:
+          - heading "Настройки отображения и уведомлений" [level=2] [ref=f801e46]
+          - button "Смотреть все" [ref=f801e48] [cursor=pointer]
+          - heading "Значки" [level=3] [ref=f801e49]
+          - generic [ref=f801e50]:
+            - checkbox "Показывать только новые значки" [ref=f801e51]
+            - text: Показывать только новые значки
+          - generic [ref=f801e52]:
+            - checkbox "Скрыть значки в профиле" [ref=f801e53]
+            - text: Скрыть значки в профиле
+          - heading "Уведомления" [level=3] [ref=f801e54]
+          - generic [ref=f801e55]:
+            - checkbox "Уведомлять меня о предстоящих записях" [ref=f801e56]
+            - text: Уведомлять меня о предстоящих записях
+          - generic [ref=f801e57]:
+            - checkbox "Уведомлять меня о событиях клуба" [ref=f801e58]
+            - text: Уведомлять меня о событиях клуба
+  - contentinfo [ref=f801e59]:
+    - generic [ref=f801e60]:
+      - generic [ref=f801e61]:
+        - heading "Готовы начать сегодня?" [level=2] [ref=f801e62]
+        - generic [ref=f801e63]:
+          - link "Записаться" [ref=f801e64] [cursor=pointer]:
+            - /url: ../home-authenticated.html#booking
+          - link "Контакты" [ref=f801e65] [cursor=pointer]:
+            - /url: contacts.html
+      - generic [ref=f801e66]:
+        - link "Глобал фитнес" [ref=f801e67] [cursor=pointer]:
+          - /url: index.html
+          - generic [ref=f801e68]: ГЛОБАЛФИТНЕС
+        - paragraph [ref=f801e69]: "ИП Логутов Николай НиколаевичИНН: 700203780500"
+        - navigation "Ссылки сайта" [ref=f801e70]:
+          - link "Главная" [ref=f801e71] [cursor=pointer]:
+            - /url: index.html
+          - link "Клубные карты" [ref=f801e72] [cursor=pointer]:
+            - /url: membership.html
+          - link "Тренеры" [ref=f801e73] [cursor=pointer]:
+            - /url: trainers.html
+          - link "Контакты" [ref=f801e74] [cursor=pointer]:
+            - /url: contacts.html
+        - paragraph [ref=f801e75]:
+          - link "Политика конфиденциальности" [ref=f801e76] [cursor=pointer]:
+            - /url: "#privacy"
+          - link "Пользовательское соглашение" [ref=f801e77] [cursor=pointer]:
+            - /url: "#agreement"
+        - generic [ref=f801e78]:
+          - strong [ref=f801e79]: Напишите нам!
+          - link "+7 (913) 848-35-59" [ref=f801e80] [cursor=pointer]:
+            - /url: tel:+79138483559
+          - generic [ref=f801e81]:
+            - link "Telegram" [ref=f801e82] [cursor=pointer]:
+              - /url: "#telegram"
+            - link "WhatsApp" [ref=f801e83] [cursor=pointer]:
+              - /url: "#whatsapp"
+            - link "ВКонтакте" [ref=f801e84] [cursor=pointer]:
+              - /url: "#vk"

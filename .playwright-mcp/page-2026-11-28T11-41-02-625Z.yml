@@ -1,0 +1,75 @@
+- generic [ref=f153e1]:
+  - banner [ref=f153e2]:
+    - generic [ref=f153e3]:
+      - link "Глобал Фитнес — главная" [ref=f153e4] [cursor=pointer]:
+        - /url: ../index.html
+        - generic [ref=f153e5]: ГЛОБАЛ
+        - generic [ref=f153e6]: ФИТНЕС
+      - button "Открыть меню" [ref=f153e7] [cursor=pointer]
+  - main [ref=f153e11]:
+    - generic [ref=f153e12]:
+      - heading "Регистрация" [level=1] [ref=f153e13]
+      - generic [ref=f153e14]:
+        - generic [ref=f153e15]:
+          - text: Имя
+          - textbox "Имя" [ref=f153e16]:
+            - /placeholder: Введите имя
+        - generic [ref=f153e17]:
+          - text: Телефон
+          - textbox "Телефон" [ref=f153e18]:
+            - /placeholder: +7 (___) ___-__-__
+        - generic [ref=f153e19]:
+          - text: Электронная почта
+          - textbox "Электронная почта" [ref=f153e20]:
+            - /placeholder: Введите почту
+        - generic [ref=f153e21]:
+          - text: Пароль
+          - textbox "Пароль" [ref=f153e22]:
+            - /placeholder: Придумайте пароль
+        - generic [ref=f153e23]:
+          - checkbox "Запомнить меня" [ref=f153e24]
+          - generic [ref=f153e25]: Запомнить меня
+        - button "Зарегистрироваться" [ref=f153e26] [cursor=pointer]
+        - paragraph [ref=f153e27]:
+          - text: Уже есть аккаунт?
+          - link "Войти" [ref=f153e28] [cursor=pointer]:
+            - /url: login.html
+  - contentinfo [ref=f153e29]:
+    - generic [ref=f153e30]:
+      - generic [ref=f153e31]:
+        - heading "Готовы начать сегодня?" [level=2] [ref=f153e32]
+        - generic [ref=f153e33]:
+          - link "Записаться" [ref=f153e34] [cursor=pointer]:
+            - /url: index.html#booking
+          - link "Контакты" [ref=f153e35] [cursor=pointer]:
+            - /url: contacts.html
+      - generic [ref=f153e36]:
+        - link "Глобал фитнес" [ref=f153e37] [cursor=pointer]:
+          - /url: index.html
+          - generic [ref=f153e38]: ГЛОБАЛФИТНЕС
+        - paragraph [ref=f153e39]: "ИП Логутов Николай НиколаевичИНН: 700203780500"
+        - navigation "Ссылки сайта" [ref=f153e40]:
+          - link "Главная" [ref=f153e41] [cursor=pointer]:
+            - /url: index.html
+          - link "Клубные карты" [ref=f153e42] [cursor=pointer]:
+            - /url: membership.html
+          - link "Тренеры" [ref=f153e43] [cursor=pointer]:
+            - /url: trainers.html
+          - link "Контакты" [ref=f153e44] [cursor=pointer]:
+            - /url: contacts.html
+        - paragraph [ref=f153e45]:
+          - link "Политика конфиденциальности" [ref=f153e46] [cursor=pointer]:
+            - /url: "#privacy"
+          - link "Пользовательское соглашение" [ref=f153e47] [cursor=pointer]:
+            - /url: "#agreement"
+        - generic [ref=f153e48]:
+          - strong [ref=f153e49]: Напишите нам!
+          - link "+7 (913) 848-35-59" [ref=f153e50] [cursor=pointer]:
+            - /url: tel:+79138483559
+          - generic [ref=f153e51]:
+            - link "Telegram" [ref=f153e52] [cursor=pointer]:
+              - /url: "#telegram"
+            - link "WhatsApp" [ref=f153e53] [cursor=pointer]:
+              - /url: "#whatsapp"
+            - link "ВКонтакте" [ref=f153e54] [cursor=pointer]:
+              - /url: "#vk"

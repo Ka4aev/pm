@@ -1,0 +1,589 @@
+/* Home page responsive layout — follow-up stage */
+
+@media (max-width: 1100px) {
+    .page--home .site-header__inner {
+        gap: 18px;
+    }
+
+    .page--home .site-nav {
+        gap: 20px;
+    }
+
+    .about-grid {
+        height: auto;
+        min-height: 900px;
+    }
+}
+
+@media (max-width: 760px) {
+    .page.page--home .site-header {
+        position: absolute;
+        top: 40px;
+        right: auto;
+        left: 50%;
+        margin: 0;
+        transform: translateX(-50%);
+    }
+    .page--home .page-main {
+        width: 100%;
+        margin-left: 0;
+        transform: none;
+    }
+
+    .page--home .container {
+        width: calc(100% - 32px);
+    }
+
+    .page--home .site-header .container {
+        width: 100%;
+    }
+
+    .page--home .site-header {
+        right: auto;
+        left: auto;
+        top: auto;
+        width: min(350px, calc(100% - 40px));
+        min-height: 50px;
+        margin: 40px auto 0;
+    }
+
+    .page--home .site-header__inner {
+        min-height: 50px;
+        flex-wrap: nowrap;
+        padding: 0 20px;
+        gap: 8px;
+    }
+
+    .page--home .site-header .brand {
+        flex: 1 1 auto;
+        min-width: 0;
+        overflow: visible;
+    }
+
+    .page--home .brand {
+        font-size: 18px;
+    }
+
+    .page--home .site-nav {
+        display: none;
+    }
+
+    .page--home .site-header__actions {
+        gap: 8px;
+    }
+
+    .page--home .button--small {
+        min-width: 84px;
+        min-height: 40px;
+        padding: 8px 14px;
+    }
+
+    .page--home .hero,
+    .hero__content {
+        min-height: 543px;
+    }
+
+    .page--home .hero {
+        position: relative;
+        overflow: hidden;
+        background: none;
+    }
+
+    .page--home .hero::before {
+        position: absolute;
+        z-index: -1;
+        inset: -18px;
+        background:
+            linear-gradient(180deg, rgba(0, 0, 0, 0.08), rgba(0, 0, 0, 0.1)),
+            url("../../images/home/hero-training-outdoors.png") center / cover no-repeat;
+        filter: blur(14px);
+        content: "";
+    }
+
+    .page--home .hero__content {
+        justify-content: flex-start;
+        padding: 275px 20px 0;
+    }
+
+    .page--home .hero__copy {
+        margin: 0;
+    }
+
+    .hero__copy h1 {
+        max-width: 307px;
+        font-size: 20px;
+        line-height: 1.15;
+    }
+
+    .hero__copy p {
+        max-width: 307px;
+        font-size: 14px;
+    }
+
+    .page--home .hero__actions .button {
+        width: 100%;
+        min-width: 0;
+        min-height: 48px;
+        padding: 12px 16px;
+        font-size: 14px;
+    }
+
+    .page--home .hero__actions {
+        display: none;
+    }
+
+    .about-section {
+        padding: 36px 0 40px;
+    }
+
+    .section-title {
+        margin-bottom: 30px;
+        font-size: 20px;
+    }
+
+    .page--home .about-section .section-title {
+        margin-bottom: 35px;
+    }
+
+    .page--home .about-grid {
+        display: grid;
+        height: auto;
+        min-height: 0;
+        grid-template-columns: repeat(35, minmax(0, 10px));
+        grid-template-rows: 120px 167px 120px 156px 120px 76px 120px 156px;
+        column-gap: 0;
+        row-gap: 10px;
+        overflow: hidden;
+    }
+
+    .about-grid__image,
+    .about-grid__text,
+    .about-grid__decoration,
+    .about-grid__loops {
+        position: static;
+        width: 100%;
+        height: 100%;
+    }
+
+    .page--home .about-grid__text {
+        display: block;
+        height: auto;
+        margin: 0;
+        padding: 0;
+        border-radius: 0;
+        color: #000;
+        background: transparent;
+        font-family: Roboto, Arial, sans-serif;
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: normal;
+        text-align: right;
+        text-transform: uppercase;
+    }
+
+    .page--home .about-grid__text--top-wide {
+        display: block;
+        grid-column: 19 / 36;
+        grid-row: 2;
+        align-self: center;
+    }
+
+    .page--home .about-grid__image--wide {
+        grid-column: 1 / 36;
+        grid-row: 1;
+        object-fit: cover;
+    }
+
+    .page--home .about-grid__image--weights {
+        display: block !important;
+        grid-column: 1 / 18;
+        grid-row: 2;
+        object-fit: cover;
+        border-radius: 0;
+    }
+
+    .page--home .about-grid__text--middle {
+        grid-column: 1 / 18;
+        grid-row: 3;
+        align-self: center;
+        text-align: left;
+    }
+
+    .page--home .about-grid__image--athlete {
+        grid-column: 19 / 36;
+        grid-row: 3;
+        border-radius: 20px;
+        overflow: hidden;
+        object-fit: cover;
+    }
+
+    .page--home .about-grid__image--woman {
+        grid-column: 1 / 36;
+        grid-row: 4;
+        object-fit: cover;
+    }
+
+    .page--home .about-grid__image--yoga {
+        grid-column: 1 / 36;
+        grid-row: 5;
+        object-fit: cover;
+    }
+
+    .page--home .about-grid__text--location {
+        grid-column: 1 / 36;
+        grid-row: 6;
+        align-self: center;
+    }
+
+    .page--home .about-grid__image--stretch {
+        grid-column: 1 / 12;
+        grid-row: 7;
+        width: 110px;
+        height: 120px;
+        object-fit: cover;
+    }
+
+    .page--home .about-grid__text--bonus {
+        grid-column: 13 / 36;
+        grid-row: 7;
+        align-self: center;
+    }
+
+    .page--home .about-grid__loops {
+        display: block;
+        grid-column: 1 / 36;
+        grid-row: 8;
+        border-radius: 0;
+        overflow: hidden;
+    }
+
+    .page--home .about-grid__decoration--loops {
+        width: 100%;
+        max-width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
+        transform: none;
+    }
+
+    .reviews-section,
+    .club-section,
+    .faq-section {
+        padding: 40px 0 30px;
+    }
+
+    .page--home .reviews-section {
+        padding-top: 40px;
+        padding-bottom: 40px;
+    }
+
+    .reviews-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .reviews-section .section-title,
+    .club-section .section-title,
+    .faq-section .section-title {
+        margin-bottom: 30px;
+    }
+
+    .page--home .reviews-section .section-title {
+        margin-bottom: 30px;
+    }
+
+    .review-card {
+        height: 201px;
+        min-height: 0;
+        padding: 16px 14px;
+    }
+
+    .review-card[open] {
+        min-height: 201px;
+    }
+
+    .review-card__header {
+        gap: 10px;
+        margin-bottom: 10px;
+    }
+
+    .review-card__preview {
+        font-size: 15px;
+        -webkit-line-clamp: 7;
+    }
+
+    .review-card__avatar {
+        width: 40px;
+        height: 40px;
+    }
+
+    .review-card__name {
+        font-size: 16px;
+    }
+
+    .review-card__date {
+        font-size: 14px;
+    }
+
+    .review-card__expand {
+        width: 20px;
+        margin-right: 6px;
+    }
+
+    .review-card__text {
+        font-size: 15px;
+    }
+
+    .review-card::after {
+        height: 92px;
+    }
+
+    .club-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-rows: 300px repeat(2, 161px);
+        gap: 12px;
+    }
+
+    .club-card--large {
+        grid-column: 1 / -1;
+        grid-row: 1;
+    }
+
+    .club-card--trainer,
+    .club-card--bar,
+    .club-card--cardio {
+        grid-column: auto;
+        grid-row: auto;
+    }
+
+    .club-card:nth-of-type(3) {
+        grid-column: auto;
+        grid-row: auto;
+    }
+
+    .club-grid__decoration {
+        display: block;
+        width: 100%;
+        height: 161px;
+        grid-column: 1;
+        grid-row: 3;
+    }
+
+    .club-card span {
+        right: 8px;
+        bottom: 8px;
+        left: 8px;
+        font-family: var(--font-family), serif;
+        font-size: 18px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: normal;
+    }
+
+    .faq-item {
+        padding: 18px 20px;
+    }
+
+    .faq-item summary {
+        font-size: 16px;
+    }
+
+    .page--home .faq-section {
+        padding-bottom: 20px;
+    }
+}
+
+@media (min-width: 761px) and (max-width: 900px) {
+    .page--home .site-header {
+        left: 24px;
+        width: calc(100% - 48px);
+    }
+
+    .page--home .site-header__inner {
+        gap: 12px;
+        padding-right: 12px;
+        padding-left: 18px;
+    }
+
+    .page--home .brand {
+        flex-basis: 142px;
+        font-size: 18px;
+    }
+
+    .page--home .site-nav {
+        gap: 14px;
+        font-size: 13px;
+    }
+
+    .page--home .site-header__actions > .button--small {
+        min-width: 86px;
+        font-size: 14px;
+    }
+}
+
+/* Keep the desktop composition in the fluid range without touching mobile. */
+@media (max-width: 1596px) and (width > 760px) {
+    .page--home .hero {
+        min-height: 0;
+        background-position: center;
+    }
+
+    .hero__content {
+        min-height: clamp(540px, 62vw, 920px);
+        gap: clamp(32px, 6vw, 96px);
+        padding-block: 150px 64px;
+    }
+
+    .hero__copy {
+        margin: 0;
+    }
+
+    .hero__actions {
+        position: static;
+        transform: none;
+    }
+
+    .about-section {
+        padding-block: clamp(48px, 5vw, 80px) clamp(32px, 4vw, 64px);
+    }
+
+    .page--home .about-grid {
+        --about-row: clamp(154px, 17vw, 270px);
+        display: grid;
+        height: auto;
+        min-height: 0;
+        grid-template-columns: repeat(10, minmax(0, 1fr));
+        grid-template-rows: none;
+        grid-template-areas:
+            "wide wide wide wide wide weights weights intro intro intro"
+            "middle middle middle athlete athlete athlete woman woman woman woman"
+            "yoga yoga yoga yoga yoga location location location location location"
+            "stretch stretch bonus bonus bonus bonus loops loops loops loops";
+        gap: clamp(12px, 1.3vw, 20px);
+        overflow: visible;
+    }
+
+    .page--home .about-grid__image,
+    .page--home .about-grid__loops {
+        position: static;
+        width: 100%;
+        max-width: 100%;
+        height: var(--about-row);
+        align-self: center;
+    }
+
+    .page--home .about-grid__text {
+        position: static;
+        width: auto;
+        height: auto;
+        min-height: 0;
+        align-self: center;
+        font-size: 18px;
+        overflow-wrap: anywhere;
+    }
+
+    .page--home .about-grid__image--wide {
+        grid-area: wide;
+    }
+    .page--home .about-grid__image--weights {
+        grid-area: weights;
+    }
+    .page--home .about-grid__text--top-wide {
+        grid-area: intro;
+    }
+    .page--home .about-grid__text--middle {
+        grid-area: middle;
+    }
+    .page--home .about-grid__image--athlete {
+        grid-area: athlete;
+    }
+    .page--home .about-grid__image--woman {
+        grid-area: woman;
+    }
+    .page--home .about-grid__image--yoga {
+        grid-area: yoga;
+    }
+    .page--home .about-grid__text--location {
+        grid-area: location;
+    }
+    .page--home .about-grid__image--stretch {
+        grid-area: stretch;
+    }
+    .page--home .about-grid__text--bonus {
+        grid-area: bonus;
+    }
+    .page--home .about-grid__loops {
+        grid-area: loops;
+    }
+
+    .page--home .about-grid__image--weights {
+        display: block;
+        object-fit: contain;
+    }
+
+    .page--home .about-grid__decoration--loops {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        object-position: center;
+        transform: none;
+    }
+
+    .review-card {
+        height: auto;
+        min-height: 0;
+        padding: clamp(18px, 2vw, 30px);
+    }
+
+    .review-card__header {
+        gap: clamp(12px, 1.5vw, 26px);
+    }
+
+    .review-card__identity {
+        min-width: 0;
+        overflow-wrap: anywhere;
+    }
+
+    .page--home .club-grid {
+        grid-template-columns: minmax(0, 1.7fr) minmax(0, 0.75fr) minmax(0, 1fr);
+        grid-template-rows: repeat(2, clamp(180px, 20vw, 313px));
+    }
+
+    .page--home .club-card--large {
+        grid-area: 1 / 1 / 3 / 2;
+    }
+    .page--home .club-card--trainer {
+        grid-area: 1 / 2;
+    }
+    .page--home .club-card--bar {
+        grid-area: 1 / 3;
+    }
+    .page--home .club-card--cardio {
+        grid-area: 2 / 3;
+    }
+
+    .page--home .club-grid__decoration {
+        width: 100%;
+        height: 100%;
+        grid-area: 2 / 2;
+    }
+
+    .club-card span {
+        inset-inline: 16px;
+        bottom: 16px;
+        font-size: 24px;
+        overflow-wrap: anywhere;
+    }
+}
+
+@media (max-width: 900px) and (width > 760px) {
+    .page--home .about-grid__text {
+        font-size: 16px;
+    }
+
+    .club-card span {
+        font-size: 18px;
+    }
+}

@@ -1,0 +1,84 @@
+- generic [active] [ref=f436e1]:
+  - banner [ref=f436e2]:
+    - generic [ref=f436e3]:
+      - link "Глобал Фитнес — главная" [ref=f436e4] [cursor=pointer]:
+        - /url: ../index.html
+        - text: ГЛОБАЛ ФИТНЕС
+      - navigation "Основная навигация" [ref=f436e5]:
+        - link "Главная" [ref=f436e6] [cursor=pointer]:
+          - /url: ../index.html
+        - link "Абонемент" [ref=f436e7] [cursor=pointer]:
+          - /url: ../membership.html
+        - link "Тренеры" [ref=f436e8] [cursor=pointer]:
+          - /url: ../trainers.html
+        - link "Контакты" [ref=f436e9] [cursor=pointer]:
+          - /url: ../contacts.html
+      - link "Войти" [ref=f436e11] [cursor=pointer]:
+        - /url: ../auth/login.html
+  - main [ref=f436e12]:
+    - generic [ref=f436e13]:
+      - heading "Регистрация" [level=1] [ref=f436e14]
+      - generic [ref=f436e15]:
+        - generic [ref=f436e16]:
+          - text: Имя
+          - textbox "Имя" [ref=f436e17]:
+            - /placeholder: Введите имя
+        - generic [ref=f436e18]:
+          - text: Телефон
+          - textbox "Телефон" [ref=f436e19]:
+            - /placeholder: +7 (___) ___-__-__
+        - generic [ref=f436e20]:
+          - text: Электронная почта
+          - textbox "Электронная почта" [ref=f436e21]:
+            - /placeholder: Введите почту
+        - generic [ref=f436e22]:
+          - text: Пароль
+          - textbox "Пароль" [ref=f436e23]:
+            - /placeholder: Придумайте пароль
+        - generic [ref=f436e24]:
+          - checkbox "Запомнить меня" [ref=f436e25]
+          - generic [ref=f436e26]: Запомнить меня
+        - button "Зарегистрироваться" [ref=f436e27] [cursor=pointer]
+        - paragraph [ref=f436e28]:
+          - text: Уже есть аккаунт?
+          - link "Войти" [ref=f436e29] [cursor=pointer]:
+            - /url: login.html
+  - contentinfo [ref=f436e30]:
+    - generic [ref=f436e31]:
+      - generic [ref=f436e32]:
+        - heading "Готовы начать сегодня?" [level=2] [ref=f436e33]
+        - generic [ref=f436e34]:
+          - link "Записаться" [ref=f436e35] [cursor=pointer]:
+            - /url: ../index.html#booking
+          - link "Контакты" [ref=f436e36] [cursor=pointer]:
+            - /url: ../contacts.html
+      - generic [ref=f436e37]:
+        - link "Глобал фитнес" [ref=f436e38] [cursor=pointer]:
+          - /url: ../index.html
+          - generic [ref=f436e39]: ГЛОБАЛФИТНЕС
+        - paragraph [ref=f436e40]: "ИП Погутов НиколайНиколаевичИНН: 700203780500"
+        - navigation "Ссылки сайта" [ref=f436e41]:
+          - link "Главная" [ref=f436e42] [cursor=pointer]:
+            - /url: ../index.html
+          - link "Клубные карты" [ref=f436e43] [cursor=pointer]:
+            - /url: ../membership.html
+          - link "Тренеры" [ref=f436e44] [cursor=pointer]:
+            - /url: ../trainers.html
+          - link "Контакты" [ref=f436e45] [cursor=pointer]:
+            - /url: ../contacts.html
+        - paragraph [ref=f436e46]:
+          - link "Политика конфиденциальности" [ref=f436e47] [cursor=pointer]:
+            - /url: "#privacy"
+          - link "Пользовательское соглашение" [ref=f436e48] [cursor=pointer]:
+            - /url: "#agreement"
+        - generic [ref=f436e49]:
+          - strong [ref=f436e50]: Напишите нам!
+          - link "+7 (913) 848-35-59" [ref=f436e51] [cursor=pointer]:
+            - /url: tel:+79138483559
+          - generic [ref=f436e52]:
+            - link "Telegram" [ref=f436e53] [cursor=pointer]:
+              - /url: "#telegram"
+            - link "WhatsApp" [ref=f436e54] [cursor=pointer]:
+              - /url: "#whatsapp"
+            - link "ВКонтакте" [ref=f436e55] [cursor=pointer]:
+              - /url: "#vk"

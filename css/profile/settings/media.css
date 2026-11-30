@@ -1,0 +1,138 @@
+@media (max-width: 1600px) {
+    .page--settings .profile-layout {
+        grid-template-columns: 260px repeat(2, minmax(0, 1fr));
+    }
+
+    .page--settings .settings-identity {
+        grid-template-columns: minmax(90px, 161px) minmax(0, 1fr);
+        gap: 8px 20px;
+    }
+
+    .settings-identity__avatar {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 1;
+    }
+}
+
+@media (max-width: 1279px) {
+    .page--settings .profile-layout {
+        grid-template-columns: 240px minmax(0, 1fr);
+    }
+    .page--settings .profile-layout {
+        grid-template-columns: 240px minmax(0, 1fr);
+    }
+
+    .page--settings .settings-panel,
+    .page--settings .settings-notifications {
+        grid-column: 2;
+        min-height: 0;
+    }
+
+    .page--settings .settings-achievements {
+        flex-wrap: wrap;
+        justify-content: flex-start;
+    }
+}
+
+@media (max-width: 1200px) {
+    .page--settings .profile-layout {
+        grid-template-columns: 240px minmax(0, 1fr);
+    }
+}
+
+@media (max-width: 767px) {
+    .page--settings .profile-layout {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .modal__dialog.achievements-modal {
+        padding: 35px 20px 24px;
+    }
+
+    .modal__dialog .achievements-modal__title {
+        font-size: 22px;
+    }
+
+    .achievements-modal__description {
+        margin-bottom: 24px;
+        font-size: 14px;
+    }
+
+    .achievements-modal__grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .achievements-modal__save {
+        margin-top: 24px;
+        font-size: 18px;
+    }
+    .page--settings .profile-layout {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 10px;
+    }
+
+    .page--settings .settings-panel,
+    .page--settings .settings-notifications {
+        grid-column: 1;
+        padding: 26px 21px;
+        border-radius: 20px;
+    }
+
+    .page--settings .settings-identity {
+        grid-template-columns: 128px minmax(0, 1fr);
+        gap: 8px 10px;
+    }
+
+    .settings-identity__avatar {
+        width: 128px;
+        height: 128px;
+    }
+
+    .page--settings .settings-identity > div strong {
+        font-size: 20px;
+    }
+    .page--settings .settings-identity > div span {
+        font-size: 16px;
+    }
+
+    .page--settings .settings-identity .achievement-list {
+        gap: 5px;
+    }
+
+    .page--settings .settings-identity .achievement-list img {
+        width: 77px;
+        height: 77px;
+    }
+
+    .page--settings .settings-panel .field {
+        margin-top: 14px;
+        font-size: 14px;
+    }
+
+    .page--settings .settings-panel .field input {
+        min-height: 50px;
+        padding: 12px 18px;
+        font-size: 14px;
+    }
+
+    .page--settings .settings-panel > .button,
+    .page--settings .settings-notifications .button {
+        min-height: 48px;
+    }
+
+    .page--settings .settings-notifications h2,
+    .page--settings .settings-notifications h3 {
+        font-size: 20px;
+    }
+
+    .page--settings .settings-achievements img {
+        width: 67px;
+        height: 67px;
+    }
+
+    .page--settings .settings-notifications label {
+        font-size: 14px;
+    }
+}

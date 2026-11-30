@@ -1,0 +1,70 @@
+- generic [active] [ref=f475e1]:
+  - banner [ref=f475e2]:
+    - generic [ref=f475e3]:
+      - link "Глобал Фитнес — главная" [ref=f475e4] [cursor=pointer]:
+        - /url: ../index.html
+        - text: ГЛОБАЛ ФИТНЕС
+      - navigation "Основная навигация" [ref=f475e5]:
+        - link "Главная" [ref=f475e6] [cursor=pointer]:
+          - /url: ../index.html
+        - link "Абонемент" [ref=f475e7] [cursor=pointer]:
+          - /url: ../membership.html
+        - link "Тренеры" [ref=f475e8] [cursor=pointer]:
+          - /url: ../trainers.html
+        - link "Контакты" [ref=f475e9] [cursor=pointer]:
+          - /url: ../contacts.html
+      - link "Войти" [ref=f475e11] [cursor=pointer]:
+        - /url: ../auth/login.html
+  - main [ref=f475e12]:
+    - generic [ref=f475e13]:
+      - heading "Восстановление пароля" [level=1] [ref=f475e14]
+      - paragraph [ref=f475e15]: Придумайте новый пароль для своего аккаунта.
+      - generic [ref=f475e16]:
+        - generic [ref=f475e17]:
+          - text: Новый пароль
+          - textbox "Новый пароль" [ref=f475e18]:
+            - /placeholder: Введите новый пароль
+        - generic [ref=f475e19]:
+          - text: Повторите пароль
+          - textbox "Повторите пароль" [ref=f475e20]:
+            - /placeholder: Повторите новый пароль
+        - button "Сохранить пароль" [ref=f475e21] [cursor=pointer]
+  - contentinfo [ref=f475e22]:
+    - generic [ref=f475e23]:
+      - generic [ref=f475e24]:
+        - heading "Готовы начать сегодня?" [level=2] [ref=f475e25]
+        - generic [ref=f475e26]:
+          - link "Записаться" [ref=f475e27] [cursor=pointer]:
+            - /url: ../index.html#booking
+          - link "Контакты" [ref=f475e28] [cursor=pointer]:
+            - /url: ../contacts.html
+      - generic [ref=f475e29]:
+        - link "Глобал фитнес" [ref=f475e30] [cursor=pointer]:
+          - /url: ../index.html
+          - generic [ref=f475e31]: ГЛОБАЛФИТНЕС
+        - paragraph [ref=f475e32]: "ИП Погутов НиколайНиколаевичИНН: 700203780500"
+        - navigation "Ссылки сайта" [ref=f475e33]:
+          - link "Главная" [ref=f475e34] [cursor=pointer]:
+            - /url: ../index.html
+          - link "Клубные карты" [ref=f475e35] [cursor=pointer]:
+            - /url: ../membership.html
+          - link "Тренеры" [ref=f475e36] [cursor=pointer]:
+            - /url: ../trainers.html
+          - link "Контакты" [ref=f475e37] [cursor=pointer]:
+            - /url: ../contacts.html
+        - paragraph [ref=f475e38]:
+          - link "Политика конфиденциальности" [ref=f475e39] [cursor=pointer]:
+            - /url: "#privacy"
+          - link "Пользовательское соглашение" [ref=f475e40] [cursor=pointer]:
+            - /url: "#agreement"
+        - generic [ref=f475e41]:
+          - strong [ref=f475e42]: Напишите нам!
+          - link "+7 (913) 848-35-59" [ref=f475e43] [cursor=pointer]:
+            - /url: tel:+79138483559
+          - generic [ref=f475e44]:
+            - link "Telegram" [ref=f475e45] [cursor=pointer]:
+              - /url: "#telegram"
+            - link "WhatsApp" [ref=f475e46] [cursor=pointer]:
+              - /url: "#whatsapp"
+            - link "ВКонтакте" [ref=f475e47] [cursor=pointer]:
+              - /url: "#vk"

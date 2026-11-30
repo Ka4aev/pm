@@ -1,0 +1,88 @@
+- generic [active] [ref=f144e1]:
+  - banner [ref=f144e2]:
+    - generic [ref=f144e3]:
+      - link "Глобал Фитнес — главная" [ref=f144e4] [cursor=pointer]:
+        - /url: ../index.html
+        - generic [ref=f144e5]: ГЛОБАЛ
+        - generic [ref=f144e6]: ФИТНЕС
+      - generic [ref=f144e7]:
+        - link "Уведомления" [ref=f144e8] [cursor=pointer]:
+          - /url: ../home-authenticated.html#notifications
+        - link "Личный кабинет Марии" [ref=f144e10] [cursor=pointer]:
+          - /url: index.html
+  - main [ref=f144e11]:
+    - generic [ref=f144e13]:
+      - heading "Профиль" [level=1] [ref=f144e14]
+      - generic [ref=f144e16]:
+        - heading "История посещений" [level=2] [ref=f144e17]
+        - generic [ref=f144e18]:
+          - button "Все" [ref=f144e19]
+          - button "Hot Nuts" [ref=f144e20]
+          - button "Растяжка" [ref=f144e21]
+          - button "Проблемные зоны" [ref=f144e22]
+          - button "Здоровая спина" [ref=f144e23]
+          - button "Индивидуальное занятие" [ref=f144e24]
+        - article [ref=f144e25]:
+          - strong [aria-hidden] [ref=f144e26]: ✱
+          - generic [ref=f144e27]:
+            - text: Растяжка Зал №1
+            - generic [ref=f144e28]: 16.10.2026 11:00 - 12:00
+          - generic [ref=f144e29]: Дзямка Дарья Павловна
+        - article [ref=f144e30]:
+          - strong [aria-hidden] [ref=f144e31]: ✱
+          - generic [ref=f144e32]:
+            - text: Свободное посещение
+            - generic [ref=f144e33]: 12.10.2026 11:00 - 12:00
+        - article [ref=f144e34]:
+          - strong [aria-hidden] [ref=f144e35]: ✱
+          - generic [ref=f144e36]:
+            - text: Hot Nuts Зал №1
+            - generic [ref=f144e37]: 07.09.2026 15:30 - 17:00
+          - generic [ref=f144e38]: Дзямка Дарья Павловна
+        - article [ref=f144e39]:
+          - strong [aria-hidden] [ref=f144e40]: ✱
+          - generic [ref=f144e41]:
+            - text: Свободное посещение
+            - generic [ref=f144e42]: 02.09.2026 11:00 - 12:00
+        - article [ref=f144e43]:
+          - strong [aria-hidden] [ref=f144e44]: ✱
+          - generic [ref=f144e45]:
+            - text: Индивидуальное занятие
+            - generic [ref=f144e46]: 31.08.2026 11:00 - 12:00
+          - generic [ref=f144e47]: Маслюк Богдан Олегович
+        - button "Показать еще⌄" [ref=f144e48] [cursor=pointer]
+  - contentinfo [ref=f144e49]:
+    - generic [ref=f144e50]:
+      - generic [ref=f144e51]:
+        - heading "Готовы начать сегодня?" [level=2] [ref=f144e52]
+        - generic [ref=f144e53]:
+          - link "Записаться" [ref=f144e54] [cursor=pointer]:
+            - /url: ../index.html#booking
+          - link "Контакты" [ref=f144e55] [cursor=pointer]:
+            - /url: ../contacts.html
+      - generic [ref=f144e56]:
+        - link "Глобал фитнес" [ref=f144e57] [cursor=pointer]:
+          - /url: ../index.html
+          - generic [ref=f144e58]: ГЛОБАЛФИТНЕС
+        - paragraph [ref=f144e59]: "ИП Погутов НиколайНиколаевичИНН: 700203780500"
+        - navigation "Ссылки сайта" [ref=f144e60]:
+          - link "Главная" [ref=f144e61] [cursor=pointer]:
+            - /url: ../index.html
+          - link "Клубные карты" [ref=f144e62] [cursor=pointer]:
+            - /url: ../membership.html
+          - link "Тренеры" [ref=f144e63] [cursor=pointer]:
+            - /url: ../trainers.html
+          - link "Контакты" [ref=f144e64] [cursor=pointer]:
+            - /url: ../contacts.html
+        - paragraph [ref=f144e65]: Политика конфиденциальностиПользовательское соглашение
+        - generic [ref=f144e66]:
+          - strong [ref=f144e67]: Напишите нам!
+          - link "+7 (913) 848-35-59" [ref=f144e68] [cursor=pointer]:
+            - /url: tel:+79138483559
+          - generic [ref=f144e69]:
+            - link "Telegram" [ref=f144e70] [cursor=pointer]:
+              - /url: "#telegram"
+            - link "WhatsApp" [ref=f144e71] [cursor=pointer]:
+              - /url: "#whatsapp"
+            - link "ВКонтакте" [ref=f144e72] [cursor=pointer]:
+              - /url: "#vk"
