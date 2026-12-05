@@ -1,6 +1,0 @@
-[      20ms] [ERROR] Failed to load resource: the server responded with a status of 404 (File not found) @ http://127.0.0.1:4173/css/profile/visit-history/main.css?v=stage4-20261126:1
-[      20ms] [ERROR] Failed to load resource: the server responded with a status of 404 (File not found) @ http://127.0.0.1:4173/css/profile/main.css?v=profile-layout-20261202:1
-[   64717ms] [ERROR] Failed to load resource: the server responded with a status of 404 (File not found) @ http://127.0.0.1:4173/css/profile/visit-history/main.css?v=stage4-20261126:1
-[   65569ms] [ERROR] Failed to load resource: the server responded with a status of 404 (File not found) @ http://127.0.0.1:4173/css/profile/visit-history/main.css?v=stage4-20261126:1
-[   66814ms] [ERROR] Failed to load resource: the server responded with a status of 404 (File not found) @ http://127.0.0.1:4173/css/profile/visit-history/main.css?v=stage4-20261126:1
-[   66869ms] [ERROR] Failed to load resource: the server responded with a status of 404 (File not found) @ http://127.0.0.1:4173/favicon.ico:1
