@@ -117,10 +117,6 @@
         font-size: 14px;
     }
 
-    .page--settings .settings-panel > .button,
-    .page--settings .settings-notifications .button {
-        min-height: 48px;
-    }
 
     .page--settings .settings-notifications h2,
     .page--settings .settings-notifications h3 {

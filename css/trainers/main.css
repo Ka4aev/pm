@@ -12,12 +12,12 @@
 }
 
 .page--trainers .page-intro {
-    padding: 8px 0 16px;
+
     background: transparent;
 }
 
 .page--trainers .page-intro h1 {
-    margin: 40px 0;
+    margin: 0;
     font-size: 38px;
     letter-spacing: -0.025em;
 }
@@ -161,7 +161,12 @@
     list-style: none;
     cursor: pointer;
 }
-
+.profile-menu__link img {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    object-fit: cover;
+}
 .trainer-review-card__summary::-webkit-details-marker {
     display: none;
 }

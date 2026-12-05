@@ -46,10 +46,9 @@
 .plan-card {
     position: relative;
     display: grid;
-    height: 290px;
-    min-height: 0;
+    min-height: 290px;
     grid-template-columns: minmax(0, 1fr) auto;
-    grid-template-rows: 23px 47px 1fr;
+    grid-template-rows: auto auto 1fr auto;
     align-items: start;
     gap: 10px 20px;
     padding: 30px 40px 30px 36px;
@@ -176,11 +175,10 @@
 }
 
 .plan-card ul {
-    grid-column: 1;
+    grid-column: 1 / -1;
     grid-row: 3;
     gap: 2px;
     margin: 0;
-    transform: translateY(5px);
     padding-left: 22px;
     color: var(--color-black);
     font-size: 20px;
@@ -193,7 +191,7 @@
 
 .plan-card__term {
     grid-column: 2;
-    grid-row: 3;
+    grid-row: 4;
     align-self: end;
     margin: 0;
     font-size: 20px;
@@ -201,7 +199,6 @@
     font-weight: 500;
     justify-self: end;
     width: 100%;
-    transform: translateY(3px);
     text-align: right;
 }
 
@@ -215,15 +212,8 @@
     padding: 0 0 100px;
 }
 
-.membership-extra .plan-card {
-    height: 290px;
-    min-height: 0;
-    grid-template-rows: 23px 47px 1fr;
-}
-
 .membership-extra .plan-card:nth-child(3) {
     grid-column: 1;
-    grid-template-rows: 23px 94px 1fr;
     background: #d9efff;
 }
 
@@ -268,7 +258,7 @@
 }
 
 .membership-extra .plan-card:nth-child(3) h2 {
-    width: 313px;
+    max-width: 313px;
 }
 
 .membership-extra__grid {
@@ -291,11 +281,6 @@
     margin-bottom: 40px;
     font-size: 40px;
     line-height: 47px;
-}
-
-.membership-extra__card {
-    height: 290px;
-    min-height: 0;
 }
 
 .membership-extra__card:nth-child(3) {

@@ -126,7 +126,7 @@
     min-width: 0;
 }
 .history-entry__fio {
-    display: inline !important;
+    display: none;
     color: #000;
     margin-top: 10px;
     font-family: Roboto, serif;

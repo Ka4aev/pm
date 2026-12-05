@@ -1,3 +1,34 @@
+@media (max-width: 1467px) and (width > 1200px) {
+    .trainer-card {
+        height: auto;
+        grid-template-columns: minmax(0, 0.85fr) minmax(0, 1fr);
+        grid-template-rows: auto 1fr auto;
+        gap: clamp(12px, 1.2vw, 20px);
+    }
+
+    .trainer-card img {
+        height: 100%;
+        min-height: 0;
+        align-self: stretch;
+    }
+
+    .trainer-card h2 {
+        font-size: clamp(26px, 2.15vw, 32px);
+        overflow-wrap: anywhere;
+    }
+
+    .trainer-card p {
+        font-size: clamp(16px, 1.3vw, 20px);
+        overflow-wrap: anywhere;
+    }
+
+    .trainer-card .text-link {
+        min-height: 48px;
+        padding: 8px 12px;
+        font-size: 18px;
+    }
+}
+
 @media (max-width: 900px) {
     .trainer-grid {
         grid-template-columns: 1fr;
@@ -66,21 +97,22 @@
     .trainer-review-card__name {
         font-size: 16px;
     }
-    .trainer-review-card__date{
+    .trainer-review-card__date {
         font-size: 14px;
     }
-    .trainer-review-card__identity{
+    .trainer-review-card__identity {
         gap: 1px;
     }
-    .trainer-review-card__avatar{
+    .trainer-review-card__avatar {
         width: 40px;
         height: 40px;
     }
-    .trainer-review-card__expand{
+    .trainer-review-card__expand {
         width: 20px;
         height: 8px;
     }
-    .trainer-review-card__preview, .trainer-review-card__text{
+    .trainer-review-card__preview,
+    .trainer-review-card__text {
         font-size: 15px;
     }
     .page--trainers {
@@ -150,10 +182,10 @@
     }
     .page--profile {
         background:
-                radial-gradient(ellipse at 85% 20%, rgba(157, 204, 239, 0.48), transparent 30%),
-                radial-gradient(ellipse at 13% 45%, rgba(157, 204, 239, 0.48), transparent 36%),
-                radial-gradient(ellipse at 86% 40%, rgba(255, 138, 42, 0.48), transparent 36%),
-                var(--color-white);
+            radial-gradient(ellipse at 85% 20%, rgba(157, 204, 239, 0.48), transparent 30%),
+            radial-gradient(ellipse at 13% 45%, rgba(157, 204, 239, 0.48), transparent 36%),
+            radial-gradient(ellipse at 86% 40%, rgba(255, 138, 42, 0.48), transparent 36%),
+            var(--color-white);
     }
     .modal {
         padding: 16px;

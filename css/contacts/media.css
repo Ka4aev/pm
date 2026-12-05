@@ -156,6 +156,14 @@
 }
 
 @media (max-width: 680px) {
+    .contacts-grid > .contacts-map {
+        height: auto;
+    }
+
+    .contacts-map > .contacts-map__frame {
+        flex: 1 0 auto;
+    }
+
     .contacts-rating__stars img {
         display: none;
     }

@@ -1608,6 +1608,145 @@ p {
     font-size: 32px;
 }
 
+/* ===== Trial session form ===== */
+
+.trial-dialog {
+    padding: 56px 53px 74px;
+    border-radius: 20px;
+}
+
+.trial-dialog .trial-dialog__title {
+    margin: 0 0 28px;
+    padding: 0;
+    font-size: 36px;
+    font-weight: 500;
+    letter-spacing: 0;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.trial-form {
+    display: grid;
+    gap: 20px;
+}
+
+.trial-form .field {
+    color: var(--color-black);
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.trial-form .trial-form__control {
+    width: 100%;
+    min-width: 0;
+    min-height: 70px;
+    padding: 12px 30px;
+    border: 0;
+    border-radius: 20px;
+    color: var(--color-black);
+    background-color: var(--color-gray-border);
+    font: inherit;
+}
+
+.trial-form__control::placeholder,
+.trial-form__select:invalid {
+    color: var(--color-gray-muted);
+}
+
+.trial-form .trial-form__select {
+    appearance: none;
+    padding-inline-end: 68px;
+    background-image: url("../icons/trial-select-arrow.svg");
+    background-position: right 30px center;
+    background-repeat: no-repeat;
+}
+
+.trial-form__option {
+    color: var(--color-black);
+}
+
+.trial-form .trial-form__control:focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+}
+
+.trial-form__consent {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-size: 20px;
+    line-height: 1.3;
+}
+
+.trial-form__submit {
+    min-height: 62px;
+    margin-top: 30px;
+    font-size: 24px;
+}
+
+@supports (appearance: base-select) {
+    .trial-form .trial-form__select,
+    .trial-form__select::picker(select) {
+        appearance: base-select;
+    }
+
+    .trial-form__select::picker-icon {
+        display: none;
+    }
+
+    /* само выпадающее меню */
+    .trial-form__select::picker(select) {
+        position-area: block-end span-inline-end;
+        position-try-fallbacks: none;
+        position-try-order: normal;
+        min-width: anchor-size(width);
+        max-block-size: 100%;
+        margin: 5px 0 0;
+        padding: 0;
+        border: 0;
+        border-radius: 20px;
+        overflow: auto;
+        color: var(--color-black);
+        background: var(--color-gray-border);
+        box-shadow: none;
+    }
+    .trial-form .trial-form__select {
+        display: flex;
+        align-items: center;
+    }
+
+
+
+    /* пункты */
+    .trial-form__option {
+        position: relative;
+        min-height: 53px;
+        margin: 0;
+        padding: 10px 30px;
+        color: var(--color-black);
+        background: transparent;
+    }
+
+    /* галочка у выбранного пункта, на макете её нет */
+    .trial-form__option::checkmark {
+        display: none;
+    }
+
+    /* линии между пунктами с отступом 30px по бокам */
+    .trial-form__option + .trial-form__option::before {
+        content: "";
+        position: absolute;
+        inset: 0 30px auto;
+        border-top: 1px solid var(--color-gray-light);
+    }
+
+    /* подсветка строки на всю ширину меню */
+    .trial-form__option:is(:hover, :focus-visible) {
+        outline: 0;
+        background: var(--color-gray-surface);
+    }
+}
+
 .modal__dialog--booking {
     width: min(100%, 1200px);
     min-height: 726px;
@@ -1869,12 +2008,28 @@ p {
     margin-top: 33px;
 }
 
+.trainer-booking .modal__dialog--booking {
+    max-height: calc(100dvh - 64px);
+    min-height: 0;
+}
+
+.trainer-booking .modal__dialog--booking > h2 {
+    padding: 0;
+}
+
+.trainer-booking .booking-form--user {
+    min-height: 0;
+    gap: 44px;
+}
+
+.trainer-booking .booking-time__slots {
+    display: grid;
+    max-width: 414px;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
 .modal__dialog .form-card {
     padding: 0;
     border: 0;
     box-shadow: none;
 }
-
-
-
-

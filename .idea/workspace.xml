@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="ce340121-876c-4799-a3cb-ac1f4f378b3e" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/icons/trial-select-arrow.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pages/trainers-auth.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/after/trial-and-layout/auth-email-confirmation-1440.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/after/trial-and-layout/auth-email-confirmation-1920.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/after/trial-and-layout/auth-email-confirmation-390.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/after/trial-and-layout/auth-login-1440.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/after/trial-and-layout/auth-login-1920.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/after/trial-and-layout/auth-login-390.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/after/trial-and-layout/auth-password-recovery-1440.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/after/trial-and-layout/auth-password-recovery-1920.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/after/trial-and-layout/auth-password-recovery-390.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/after/trial-and-layout/auth-password-reset-1440.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/after/trial-and-layout/auth-password-reset-1920.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/after/trial-and-layout/auth-password-reset-390.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/after/trial-and-layout/auth-registration-1440.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/after/trial-and-layout/auth-registration-1920.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/after/trial-and-layout/auth-registration-390.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/after/trial-and-layout/contacts-1440.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/after/trial-and-layout/contacts-1920.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/after/trial-and-layout/contacts-390.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/after/trial-and-layout/home-authenticated-1440.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/after/trial-and-layout/home-authenticated-1920.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/after/trial-and-layout/home-authenticated-390.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/after/trial-and-layout/index-1440.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/after/trial-and-layout/index-1920.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/after/trial-and-layout/index-390.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/after/trial-and-layout/index-form-1440.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/after/trial-and-layout/index-form-1920.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/after/trial-and-layout/index-form-390.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/after/trial-and-layout/membership-1440.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/after/trial-and-layout/membership-1920.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/after/trial-and-layout/membership-390.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/after/trial-and-layout/profile-index-1440.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/after/trial-and-layout/profile-index-1920.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/after/trial-and-layout/profile-index-390.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/after/trial-and-layout/profile-my-membership-1440.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/after/trial-and-layout/profile-my-membership-1920.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/after/trial-and-layout/profile-my-membership-390.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/after/trial-and-layout/profile-settings-1440.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/after/trial-and-layout/profile-settings-1920.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/after/trial-and-layout/profile-settings-390.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/after/trial-and-layout/profile-visit-history-1440.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/after/trial-and-layout/profile-visit-history-1920.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/after/trial-and-layout/profile-visit-history-390.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/after/trial-and-layout/trainers-1200.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/after/trial-and-layout/trainers-1201.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/after/trial-and-layout/trainers-1440.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/after/trial-and-layout/trainers-1467.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/after/trial-and-layout/trainers-1468.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/after/trial-and-layout/trainers-1920.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/after/trial-and-layout/trainers-390.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/after/trial-and-layout/trainers-auth-1200.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/after/trial-and-layout/trainers-auth-1201.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/after/trial-and-layout/trainers-auth-1440.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/after/trial-and-layout/trainers-auth-1467.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/after/trial-and-layout/trainers-auth-1468.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/after/trial-and-layout/trainers-auth-1920.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/after/trial-and-layout/trainers-auth-390.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/after/trial-and-layout/trainers-auth-form-1200.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/after/trial-and-layout/trainers-auth-form-1201.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/after/trial-and-layout/trainers-auth-form-1440.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/after/trial-and-layout/trainers-auth-form-1467.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/after/trial-and-layout/trainers-auth-form-1468.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/after/trial-and-layout/trainers-auth-form-1920.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/after/trial-and-layout/trainers-auth-form-390.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/baseline/trial-and-layout/auth-email-confirmation-1440.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/baseline/trial-and-layout/auth-email-confirmation-1920.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/baseline/trial-and-layout/auth-email-confirmation-390.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/baseline/trial-and-layout/auth-login-1440.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/baseline/trial-and-layout/auth-login-1920.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/baseline/trial-and-layout/auth-login-390.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/baseline/trial-and-layout/auth-password-recovery-1440.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/baseline/trial-and-layout/auth-password-recovery-1920.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/baseline/trial-and-layout/auth-password-recovery-390.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/baseline/trial-and-layout/auth-password-reset-1440.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/baseline/trial-and-layout/auth-password-reset-1920.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/baseline/trial-and-layout/auth-password-reset-390.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/baseline/trial-and-layout/auth-registration-1440.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/baseline/trial-and-layout/auth-registration-1920.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/baseline/trial-and-layout/auth-registration-390.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/baseline/trial-and-layout/contacts-1440.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/baseline/trial-and-layout/contacts-1920.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/baseline/trial-and-layout/contacts-390.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/baseline/trial-and-layout/home-authenticated-1440.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/baseline/trial-and-layout/home-authenticated-1920.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/baseline/trial-and-layout/home-authenticated-390.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/baseline/trial-and-layout/index-1440.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/baseline/trial-and-layout/index-1920.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/baseline/trial-and-layout/index-390.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/baseline/trial-and-layout/membership-1440.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/baseline/trial-and-layout/membership-1920.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/baseline/trial-and-layout/membership-390.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/baseline/trial-and-layout/profile-index-1440.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/baseline/trial-and-layout/profile-index-1920.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/baseline/trial-and-layout/profile-index-390.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/baseline/trial-and-layout/profile-my-membership-1440.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/baseline/trial-and-layout/profile-my-membership-1920.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/baseline/trial-and-layout/profile-my-membership-390.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/baseline/trial-and-layout/profile-settings-1440.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/baseline/trial-and-layout/profile-settings-1920.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/baseline/trial-and-layout/profile-settings-390.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/baseline/trial-and-layout/profile-visit-history-1440.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/baseline/trial-and-layout/profile-visit-history-1920.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/baseline/trial-and-layout/profile-visit-history-390.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/baseline/trial-and-layout/trainers-1200.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/baseline/trial-and-layout/trainers-1201.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/baseline/trial-and-layout/trainers-1440.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/baseline/trial-and-layout/trainers-1467.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/baseline/trial-and-layout/trainers-1468.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/baseline/trial-and-layout/trainers-1920.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/baseline/trial-and-layout/trainers-390.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/baseline/trial-and-layout/trainers-auth-1200.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/baseline/trial-and-layout/trainers-auth-1201.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/baseline/trial-and-layout/trainers-auth-1440.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/baseline/trial-and-layout/trainers-auth-1467.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/baseline/trial-and-layout/trainers-auth-1468.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/baseline/trial-and-layout/trainers-auth-1920.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/baseline/trial-and-layout/trainers-auth-390.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/ref-crops/membership-progress-2042-2589.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/ref-crops/trial-form-889-1223.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/qa/ref-crops/trial-options-921-3689.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/button.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/button.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/contacts/media.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/contacts/media.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/footer.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/footer.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/main.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/main.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/membership/main.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/membership/main.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/mobile.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/mobile.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/profile/settings/main.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/profile/settings/main.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/profile/settings/media.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/profile/settings/media.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/profile/visit-history/main.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/profile/visit-history/main.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/profile/visit-history/media.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/profile/visit-history/media.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/trainers/main.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/trainers/main.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/trainers/media.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/trainers/media.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/auth/email-confirmation.html" beforeDir="false" afterPath="$PROJECT_DIR$/pages/auth/email-confirmation.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/auth/login.html" beforeDir="false" afterPath="$PROJECT_DIR$/pages/auth/login.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/auth/password-recovery.html" beforeDir="false" afterPath="$PROJECT_DIR$/pages/auth/password-recovery.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/auth/password-reset.html" beforeDir="false" afterPath="$PROJECT_DIR$/pages/auth/password-reset.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/auth/registration.html" beforeDir="false" afterPath="$PROJECT_DIR$/pages/auth/registration.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/contacts.html" beforeDir="false" afterPath="$PROJECT_DIR$/pages/contacts.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/home-authenticated.html" beforeDir="false" afterPath="$PROJECT_DIR$/pages/home-authenticated.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/pages/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/membership.html" beforeDir="false" afterPath="$PROJECT_DIR$/pages/membership.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/profile/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/pages/profile/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/profile/my-membership.html" beforeDir="false" afterPath="$PROJECT_DIR$/pages/profile/my-membership.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/profile/settings.html" beforeDir="false" afterPath="$PROJECT_DIR$/pages/profile/settings.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/profile/visit-history.html" beforeDir="false" afterPath="$PROJECT_DIR$/pages/profile/visit-history.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/trainers.html" beforeDir="false" afterPath="$PROJECT_DIR$/pages/trainers.html" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3ManIo1fJTtrORRaNC4Gte1lcVD" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;JavaScript Debug.index.html.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;javascript.preferred.runtime.type.id&quot;: &quot;node&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/home/stasik/WebstormProjects/praktika-milutina/pages&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/pages" />
+      <recent name="$PROJECT_DIR$/figma/icons" />
+      <recent name="$PROJECT_DIR$/figma/new" />
+      <recent name="$PROJECT_DIR$" />
+      <recent name="$PROJECT_DIR$/pages/auth" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/figma/new" />
+      <recent name="$PROJECT_DIR$/icons" />
+      <recent name="$PROJECT_DIR$/figma/icons" />
+      <recent name="$PROJECT_DIR$" />
+      <recent name="$PROJECT_DIR$/qa" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="index.html" type="JavascriptDebugType" temporary="true" nameIsGenerated="true" uri="http://localhost:63342/praktika-milutina/pages/index.html" useBuiltInWebServerPort="true">
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JavaScript Debug.index.html" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-WS-262.10968.77" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="ce340121-876c-4799-a3cb-ac1f4f378b3e" name="Changes" comment="" />
+      <created>1795597468689</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1795597468689</updated>
+      <workItem from="1795597469855" duration="16931000" />
+      <workItem from="1795684012065" duration="11248000" />
+      <workItem from="1795718341956" duration="684000" />
+      <workItem from="1795719288616" duration="29000" />
+      <workItem from="1795779013677" duration="21674000" />
+      <workItem from="1795859358233" duration="29051000" />
+      <workItem from="1795893869614" duration="2569000" />
+      <workItem from="1795932590912" duration="16998000" />
+      <workItem from="1795961168618" duration="8273000" />
+      <workItem from="1795977696377" duration="19000" />
+      <workItem from="1796030292750" duration="18584000" />
+      <workItem from="1796293447879" duration="318000" />
+      <workItem from="1796402471125" duration="714000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>

@@ -153,9 +153,6 @@
     .page--auth.page--password-reset .auth-panel {
         height: 351px;
     }
-    .page--auth.page--password-recovery .auth-panel {
-        height: 351px;
-    }
     .page--auth.page--email-confirmation .auth-panel {
         height: 367px;
     }
@@ -304,7 +301,6 @@
         font-size: 14px;
     }
     .page--profile .profile-identity__details strong {
-
         font-size: 20px;
     }
 
@@ -471,10 +467,6 @@
         min-height: 50px;
         padding: 12px 18px;
     }
-    .page--settings .settings-panel > .button,
-    .page--settings .settings-notifications .button {
-        min-height: 48px;
-    }
     .page--settings .settings-notifications {
         padding: 20px;
     }
@@ -520,14 +512,16 @@
         padding: 22px 25px;
     }
 
-    .modal:not(.modal--notifications) .modal__dialog:not(.modal__dialog--booking) {
+    .modal:not(.modal--notifications, .modal--trial) .modal__dialog:not(.modal__dialog--booking) {
         width: min(350px, calc(100% - 40px));
         min-height: 500px;
         padding: 22px 25px 40px;
         border-radius: 20px;
     }
 
-    .modal:not(.modal--notifications) .modal__dialog:not(.modal__dialog--booking) h2 {
+    .modal:not(.modal--notifications, .modal--trial)
+        .modal__dialog:not(.modal__dialog--booking)
+        h2 {
         margin: 0 0 20px;
         padding-right: 24px;
         font-size: 20px;
@@ -541,19 +535,26 @@
         gap: 20px;
     }
 
-    .modal:not(.modal--notifications) .modal__dialog:not(.modal__dialog--booking) .field {
+    .modal:not(.modal--notifications, .modal--trial)
+        .modal__dialog:not(.modal__dialog--booking)
+        .field {
         gap: 10px;
         font-size: 14px;
     }
 
-    .modal:not(.modal--notifications) .modal__dialog:not(.modal__dialog--booking) .field input {
+    .modal:not(.modal--notifications, .modal--trial)
+        .modal__dialog:not(.modal__dialog--booking)
+        .field
+        input {
         min-height: 50px;
         padding: 12px 20px;
         border-radius: 12px;
         font-size: 14px;
     }
 
-    .modal:not(.modal--notifications) .modal__dialog:not(.modal__dialog--booking) .button {
+    .modal:not(.modal--notifications, .modal--trial)
+        .modal__dialog:not(.modal__dialog--booking)
+        .button {
         min-height: 40px;
         margin-top: 10px;
         padding: 8px 10px;
@@ -618,6 +619,56 @@
         width: 100%;
         min-height: 48px;
     }
+
+    .modal--booking-user.trainer-booking {
+        align-items: center;
+        padding: 20px;
+    }
+
+    .trainer-booking .modal__dialog--booking {
+        width: min(100%, 350px);
+        max-height: calc(100dvh - 40px);
+        padding: 22px 25px 35px;
+        border-radius: 25px;
+    }
+
+    .trainer-booking .modal__dialog--booking > h2 {
+        font-size: 20px;
+        text-align: center;
+    }
+
+    .trainer-booking .modal__close {
+        top: 4px;
+        right: 8px;
+    }
+
+    .trainer-booking .booking-form--user {
+        gap: 14px;
+    }
+
+    .trainer-booking .booking-calendar h3,
+    .trainer-booking .booking-time h3,
+    .trainer-booking .booking-calendar__weekdays,
+    .trainer-booking .booking-calendar__month,
+    .trainer-booking .booking-calendar__day {
+        font-size: 16px;
+    }
+
+    .trainer-booking .booking-time__slots {
+        gap: 10px 8px;
+    }
+
+    .trainer-booking .booking-time__slot {
+        min-width: 0;
+        min-height: 30px;
+        padding: 4px 0;
+    }
+
+    .trainer-booking .booking-form__submit {
+        min-height: 40px;
+        margin-top: 30px;
+        font-size: 16px;
+    }
     /* Notifications are defined once in css/notifications.css. */
     .page--membership .page-main {
         padding-top: 0;
@@ -643,7 +694,7 @@
         height: auto;
         min-height: 216px;
         grid-template-columns: minmax(0, 1fr) auto;
-        grid-template-rows: auto auto 1fr;
+        grid-template-rows: auto auto 1fr auto;
         gap: 8px 12px;
         padding: 15px 20px;
     }
@@ -669,11 +720,45 @@
         padding-left: 24px;
     }
 
-    /* The three inclusions in the starter tariff are a single-line list in Figma. */
-    .page--membership .membership-section .plan-card:first-child ul {
-        grid-column: 1 / 3;
-        white-space: nowrap;
+    .modal--trial {
+        padding: 20px;
     }
+
+    .trial-dialog {
+        max-height: calc(100dvh - 40px);
+        padding: 42px 20px 26px;
+    }
+
+    .trial-dialog .trial-dialog__title {
+        margin-bottom: 20px;
+        font-size: 24px;
+    }
+
+    .trial-form {
+        gap: 14px;
+    }
+
+    .trial-form .field,
+    .trial-form__consent {
+        font-size: 16px;
+    }
+
+    .trial-form .trial-form__control {
+        min-height: 50px;
+        padding-inline: 16px;
+    }
+
+    .trial-form .trial-form__select {
+        padding-inline-end: 52px;
+        background-position: right 16px center;
+    }
+
+    .trial-form__submit {
+        min-height: 48px;
+        margin-top: 4px;
+        font-size: 18px;
+    }
+
     .page--membership .membership-extra {
         padding-bottom: 38px;
     }
@@ -696,7 +781,7 @@
         width: auto;
     }
     .page--membership .membership-extra .plan-card:nth-child(3) {
-        grid-template-rows: auto auto 1fr;
+        grid-template-rows: auto auto 1fr auto;
     }
     .page--membership .plan-card--featured::before {
         top: -25px;
